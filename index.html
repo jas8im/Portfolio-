@@ -8,10 +8,10 @@
   <meta name="color-scheme" content="light" />
   <meta
     name="description"
-    content="Md Jasim Akhatar — Aspiring Civil Engineer & Creative Explorer. Scroll-driven vintage editorial personal portfolio featuring Diploma in Civil Engineering studies, L&T Construction and Raneshwar Canal internship exposure, and creative digital experiments."
+    content="Md Jasim Akhatar — Aspiring Civil Engineer & Creative Explorer. Personal portfolio featuring Diploma in Civil Engineering studies, practical infrastructure exposure with L&T Construction and Jharkhand Jal Sansadhan Vibhag, and independent creative projects."
   />
   <meta name="author" content="Md Jasim Akhatar" />
-  <title>Md Jasim Akhatar — Cinematic Editorial Portfolio</title>
+  <title>Md Jasim Akhatar — Civil Engineering &amp; Creative Portfolio</title>
 
   <!-- =========================================================================
        EDITORIAL TYPOGRAPHY — Google Fonts with Refined Print Fallbacks
@@ -26,7 +26,6 @@
 
   <!-- =========================================================================
        MOTION & 3D ENGINES (Pinned CDNs — Full Fallbacks Included)
-       GSAP 3 + ScrollTrigger for Null-Object Choreography | Three.js r128
        ========================================================================= -->
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
@@ -179,7 +178,7 @@
       background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='grain'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23grain)'/%3E%3C/svg%3E");
     }
 
-    /* Top Film-Reel Scroll Progress Rule */
+    /* Top Reading Progress Rule */
     .reading-progress {
       position: fixed;
       top: 0;
@@ -259,7 +258,7 @@
     }
 
     /* =========================================================================
-       4. CINEMATIC ANALOG FILM LEADER INTRO CURTAIN
+       4. INTRO CURTAIN
        ========================================================================= */
     .intro-curtain {
       position: fixed;
@@ -552,7 +551,7 @@
     }
 
     /* =========================================================================
-       6. SHARED EDITORIAL LAYOUT UTILITIES (AUDITED 360px -> 1920px)
+       6. SHARED EDITORIAL LAYOUT UTILITIES
        ========================================================================= */
     .container {
       width: min(100%, var(--max-w));
@@ -701,8 +700,7 @@
     }
 
     /* =========================================================================
-       7. SCENE 01 — CINEMATIC PORTRAIT INTRODUCTION (NULL-OBJECT CAMERA RIG)
-       Cleanly balanced at 360px, 390px, 430px, 768px, 1024px, 1366px & 1920px
+       7. HERO SECTION
        ========================================================================= */
     .hero-cinema {
       position: relative;
@@ -721,7 +719,6 @@
       overflow: hidden;
     }
 
-    /* Subtle Editorial Registration Crosshairs */
     .hero-registration {
       position: absolute;
       inset: calc(var(--nav-h) + 1.5rem) var(--gutter) 2.5rem;
@@ -798,7 +795,6 @@
       transform: scaleX(0.08);
     }
 
-    /* Monumental Background Ghost Typography (Parented to Camera Null) */
     .hero-bg-wordmark {
       position: absolute;
       inset: 0;
@@ -829,7 +825,6 @@
       color: rgba(120, 63, 66, 0.06);
     }
 
-    /* Core Choreographed Stage Grid */
     .hero__grid {
       position: relative;
       z-index: 4;
@@ -870,7 +865,6 @@
       flex-shrink: 0;
     }
 
-    /* Audited Fluid Hero Display Scale: Crisp from 360px -> 1920px */
     .hero__title {
       font-family: var(--font-serif);
       font-size: clamp(2.75rem, 4.9vw + 1.35rem, 6.25rem);
@@ -929,7 +923,6 @@
       will-change: transform, opacity;
     }
 
-    /* Real Portrait Stage — Proportionally Locked 4:5 Analog Plate */
     .hero__portrait-col {
       order: 1;
       position: relative;
@@ -988,7 +981,7 @@
       box-shadow: inset 0 0 42px rgba(41, 36, 31, 0.14);
     }
 
-    /* Live Preview Fallback Picker */
+    /* Portrait Fallback Picker (Only appears if portrait file is absent) */
     .portrait-fallback {
       display: none;
       position: absolute;
@@ -1183,8 +1176,7 @@
     }
 
     /* =========================================================================
-       8. SCENE 02 — "LEARNING. CREATING. BECOMING." TYPOGRAPHY SEQUENCE
-       Alight Motion Null-Object Coordinated Kinetic Act
+       8. LEARNING. CREATING. BECOMING. SECTION
        ========================================================================= */
     .manifesto-scene {
       position: relative;
@@ -1205,7 +1197,6 @@
       overflow: hidden;
     }
 
-    /* Decorative Survey Horizon Ring Driven by Scene 02 Null Controller */
     .manifesto-orbit {
       position: absolute;
       top: 50%;
@@ -1352,7 +1343,7 @@
     }
 
     /* =========================================================================
-       9. SCENE 03 — ABOUT ME & ENGINEERING JOURNEY (+ THREE.JS 3D INSTRUMENT)
+       9. ABOUT SECTION
        ========================================================================= */
     .about-grid {
       display: grid;
@@ -1408,7 +1399,6 @@
       gap: 1.5rem;
     }
 
-    /* Genuine Lightweight Three.js 3D Vintage Brass Surveying Instrument */
     .instrument-plate {
       background: var(--cream);
       border: 1px solid var(--rule-strong);
@@ -1548,7 +1538,7 @@
     }
 
     /* =========================================================================
-       10. SCENE 04 — EDUCATION (SCROLL-DRAWN BENCHMARK LEDGER)
+       10. EDUCATION SECTION
        ========================================================================= */
     .edu-wrap {
       position: relative;
@@ -1651,8 +1641,7 @@
     }
 
     /* =========================================================================
-       11. SCENES 05 & 06 — DEDICATED VISUAL INTERNSHIP STORY CHAPTERS
-       L&T Construction (Scene 05) & Raneshwar Main Canal (Scene 06)
+       11. INTERNSHIP EXPOSURE SECTIONS
        ========================================================================= */
     .story-spread {
       display: grid;
@@ -1796,7 +1785,6 @@
       color: var(--ink-muted);
     }
 
-    /* Sequential Canal Field Stages Strip */
     .stage-sequence {
       width: 100%;
       display: flex;
@@ -1882,7 +1870,7 @@
     }
 
     /* =========================================================================
-       12. SCENE 07 — TECHNICAL SKILLS (HONEST SWISS TYPOGRAPHIC INDEX)
+       12. TECHNICAL SKILLS SECTION
        ========================================================================= */
     .skills-index {
       border-top: 1px solid var(--rule-strong);
@@ -1943,7 +1931,7 @@
     }
 
     /* =========================================================================
-       13. SCENE 08 — CREATIVE INTERESTS & PERSONAL PROJECTS (DARK ESPRESSO SPREAD)
+       13. CREATIVE PROJECTS & PERSONAL INTERESTS SECTION
        ========================================================================= */
     .creative-lab-card {
       display: grid;
@@ -2066,8 +2054,7 @@
     }
 
     /* =========================================================================
-       14. SCENE 09 — SOCIAL LINKS & CINEMATIC CLOSING
-       Functional Email, Instagram (@ja88i.m) & GitHub (jas8im) with Animated Icons
+       14. CONTACT & CLOSING SECTION
        ========================================================================= */
     .contact-layout {
       display: grid;
@@ -2112,7 +2099,6 @@
       gap: 0.5rem 1.4rem;
     }
 
-    /* Premium Animated Social & Email Channel Cards */
     .social-stack {
       display: flex;
       flex-direction: column;
@@ -2337,7 +2323,7 @@
     }
 
     /* =========================================================================
-       15. EDITORIAL CASE STUDY READER MODAL & STATUS TOAST
+       15. PROJECT DETAILS READER MODAL & STATUS TOAST
        ========================================================================= */
     .case-modal {
       position: fixed;
@@ -2507,8 +2493,7 @@
     }
 
     /* =========================================================================
-       16. RESPONSIVE DESIGN AUDIT BREAKPOINTS
-       Verified for 360px, 390px, 430px, 768px, 1024px, 1366px & 1920px
+       16. RESPONSIVE BREAKPOINTS (360px -> 1920px)
        ========================================================================= */
     @media (min-width: 768px) {
       .section-header {
@@ -2634,7 +2619,7 @@
   <a href="#main-content" class="skip-link">Skip to main content</a>
   <div class="film-grain" aria-hidden="true"></div>
 
-  <!-- Top Film Reading Progress Rule -->
+  <!-- Top Reading Progress Rule -->
   <div class="reading-progress" aria-hidden="true">
     <div class="reading-progress__fill" id="reading-progress-fill"></div>
   </div>
@@ -2644,22 +2629,22 @@
     <span class="editorial-cursor__label" id="editorial-cursor-label">VIEW</span>
   </div>
 
-  <!-- Hidden File Input for Live Preview of User's Real Portrait -->
+  <!-- Hidden File Input for Local Portrait Fallback -->
   <input
     type="file"
     id="portrait-file-input"
     class="sr-only"
     accept="image/*"
-    aria-label="Choose your portrait photograph from device"
+    aria-label="Choose portrait photograph"
   />
 
   <!-- =========================================================================
-       CINEMATIC ANALOG FILM LEADER INTRO CURTAIN
+       INTRO CURTAIN
        ========================================================================= -->
-  <div class="intro-curtain" id="intro-curtain" role="status" aria-live="polite" aria-label="Loading editorial film">
+  <div class="intro-curtain" id="intro-curtain" role="status" aria-live="polite" aria-label="Loading portfolio">
     <div class="intro-curtain__frame">
       <div class="intro-curtain__top">
-        <span>REEL NO. 01 // 9 SCENES</span>
+        <span>PORTFOLIO // EDITION 01</span>
         <span id="intro-counter">00%</span>
       </div>
       <div class="intro-curtain__title">
@@ -2679,14 +2664,14 @@
        EDITORIAL MASTHEAD NAVIGATION
        ========================================================================= -->
   <header class="masthead" id="masthead" role="banner">
-    <a href="#hero" class="masthead__brand" aria-label="Md Jasim Akhatar — Scene 01">
+    <a href="#hero" class="masthead__brand" aria-label="Md Jasim Akhatar — Home">
       <span class="masthead__name">Md Jasim Akhatar</span>
-      <span class="masthead__issue">Reel 01 • Civil Eng.</span>
+      <span class="masthead__issue">Civil Eng. • Sem 05</span>
     </a>
 
     <nav aria-label="Primary Navigation">
       <ul class="masthead__nav" id="desktop-nav">
-        <li><a href="#manifesto">Manifesto</a></li>
+        <li><a href="#manifesto">Approach</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#education">Education</a></li>
         <li><a href="#lt-story">L&amp;T</a></li>
@@ -2698,7 +2683,7 @@
     </nav>
 
     <div class="masthead__right">
-      <span class="masthead__chapter" id="active-chapter-label">01 // PORTRAIT</span>
+      <span class="masthead__chapter" id="active-chapter-label">01 // PROFILE</span>
       <button
         type="button"
         class="menu-btn"
@@ -2712,18 +2697,18 @@
   </header>
 
   <!-- Full-Screen Mobile Index Drawer -->
-  <div class="mobile-menu" id="mobile-menu" aria-hidden="true" role="dialog" aria-label="Film Scene Index">
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true" role="dialog" aria-label="Portfolio Navigation">
     <nav aria-label="Mobile Navigation">
       <ul class="mobile-menu__list">
-        <li><a href="#hero" class="mobile-menu__link"><span class="mobile-menu__title">Portrait Cover</span><span class="mobile-menu__num">01</span></a></li>
+        <li><a href="#hero" class="mobile-menu__link"><span class="mobile-menu__title">Profile</span><span class="mobile-menu__num">01</span></a></li>
         <li><a href="#manifesto" class="mobile-menu__link"><span class="mobile-menu__title">Learning. Creating. Becoming.</span><span class="mobile-menu__num">02</span></a></li>
-        <li><a href="#about" class="mobile-menu__link"><span class="mobile-menu__title">About &amp; 3D Instrument</span><span class="mobile-menu__num">03</span></a></li>
+        <li><a href="#about" class="mobile-menu__link"><span class="mobile-menu__title">About Me</span><span class="mobile-menu__num">03</span></a></li>
         <li><a href="#education" class="mobile-menu__link"><span class="mobile-menu__title">Education</span><span class="mobile-menu__num">04</span></a></li>
-        <li><a href="#lt-story" class="mobile-menu__link"><span class="mobile-menu__title">L&amp;T Lift Irrigation</span><span class="mobile-menu__num">05</span></a></li>
+        <li><a href="#lt-story" class="mobile-menu__link"><span class="mobile-menu__title">L&amp;T Construction</span><span class="mobile-menu__num">05</span></a></li>
         <li><a href="#canal-story" class="mobile-menu__link"><span class="mobile-menu__title">Raneshwar Main Canal</span><span class="mobile-menu__num">06</span></a></li>
         <li><a href="#skills" class="mobile-menu__link"><span class="mobile-menu__title">Technical Skills</span><span class="mobile-menu__num">07</span></a></li>
-        <li><a href="#projects" class="mobile-menu__link"><span class="mobile-menu__title">Interests &amp; Lab</span><span class="mobile-menu__num">08</span></a></li>
-        <li><a href="#contact" class="mobile-menu__link"><span class="mobile-menu__title">Social &amp; Contact</span><span class="mobile-menu__num">09</span></a></li>
+        <li><a href="#projects" class="mobile-menu__link"><span class="mobile-menu__title">Creative &amp; Interests</span><span class="mobile-menu__num">08</span></a></li>
+        <li><a href="#contact" class="mobile-menu__link"><span class="mobile-menu__title">Contact</span><span class="mobile-menu__num">09</span></a></li>
       </ul>
     </nav>
 
@@ -2734,35 +2719,34 @@
   </div>
 
   <!-- =========================================================================
-       MAIN 9-SCENE SCROLL-DRIVEN EDITORIAL FILM
+       MAIN PORTFOLIO CONTENT
        ========================================================================= -->
   <main id="main-content">
     <!-- =======================================================================
-         SCENE 01 — CINEMATIC PORTRAIT INTRODUCTION
-         Null-Object Camera Rig coordinates Portrait Zoom, Crop & Typography
+         01 — INTRODUCTION & PORTRAIT
          ======================================================================= -->
-    <section class="hero-cinema" id="hero" data-chapter="01 // PORTRAIT" aria-label="Scene 01 — Cinematic Portrait Introduction">
+    <section class="hero-cinema" id="hero" data-chapter="01 // PROFILE" aria-label="Introduction">
       <div class="hero-stage" id="hero-stage">
         <div class="hero-registration" aria-hidden="true"></div>
 
-        <!-- Counter-Gliding Monumental Background Serif -->
+        <!-- Subtle Background Editorial Typography -->
         <div class="hero-bg-wordmark" aria-hidden="true">
           <div class="hero-bg-wordmark__line" id="hero-bg-top">MD JASIM AKHATAR</div>
           <div class="hero-bg-wordmark__line" id="hero-bg-bottom"><em>Civil</em> &amp; Creative</div>
         </div>
 
-        <!-- Top Archival Meta Strip & Live Film Counter -->
+        <!-- Top Archival Meta Strip -->
         <div class="hero__meta-strip">
-          <span><strong>SCENE 01</strong> — DUMKA, JHARKHAND</span>
+          <span><strong>PORTFOLIO</strong> — DUMKA, JHARKHAND</span>
           <span class="hero-reel-meter" aria-hidden="true">
-            <span id="hero-reel-text">FRAME 01 // 00%</span>
+            <span id="hero-reel-text">01 / 03 • 00%</span>
             <span class="hero-reel-meter__track">
               <span class="hero-reel-meter__fill" id="hero-reel-fill"></span>
             </span>
           </span>
         </div>
 
-        <!-- Core Choreographed Stage -->
+        <!-- Main Hero Layout -->
         <div class="hero__grid">
           <div class="hero__copy" id="hero-copy">
             <div class="hero__kicker" id="hero-kicker">Aspiring Civil Engineer &amp; Creative Explorer</div>
@@ -2775,17 +2759,18 @@
             <p class="hero__tagline" id="hero-tagline">“Learning. Creating. Becoming.”</p>
 
             <p class="hero__intro" id="hero-intro">
-              Exploring the intersection of civil infrastructure, engineering technology, and
-              creative web storytelling. Scroll to direct this nine-scene editorial film.
+              I am an aspiring Civil Engineer with an interest in infrastructure, construction
+              technology and creative digital experiences. I enjoy learning through practical
+              exposure and exploring new ways to bring ideas to life.
             </p>
 
             <div class="hero__actions" id="hero-actions">
-              <a href="#lt-story" class="ed-btn ed-btn--solid" data-cursor="STORY">
-                <span>Explore Field Stories</span>
+              <a href="#lt-story" class="ed-btn ed-btn--solid" data-cursor="VIEW">
+                <span>Field Exposure</span>
                 <span aria-hidden="true">&rarr;</span>
               </a>
               <a href="#contact" class="ed-btn ed-btn--outline" data-cursor="CONNECT">
-                <span>Connect With Me</span>
+                <span>Contact Me</span>
               </a>
             </div>
           </div>
@@ -2794,8 +2779,8 @@
           <figure class="hero__portrait-col" id="hero-portrait-col">
             <div class="portrait-plate" id="hero-portrait-plate" data-cursor="PORTRAIT">
               <div class="portrait-plate__top">
-                <span>FRAME 01A // NATURAL LIGHT</span>
-                <span>35MM PORTRAIT</span>
+                <span>PORTRAIT // 01</span>
+                <span>DUMKA, JHARKHAND</span>
               </div>
 
               <div class="portrait-frame" id="hero-portrait-frame">
@@ -2803,23 +2788,23 @@
                   id="hero-portrait-img"
                   class="portrait-frame__img"
                   src="assets/images/profile.jpg"
-                  alt="Portrait photograph of Md Jasim Akhatar outdoors at dusk"
+                  alt="Portrait photograph of Md Jasim Akhatar"
                   width="800"
                   height="1000"
                   fetchpriority="high"
                   decoding="async"
                 />
 
-                <!-- Live Preview Fallback Picker (Only shown when local assets/images/profile.jpg isn't mounted) -->
+                <!-- Portrait Fallback Picker (Only appears if portrait file is absent) -->
                 <div class="portrait-fallback" id="hero-portrait-fallback" aria-live="polite">
-                  <span class="portrait-fallback__tag">Live Preview Mode</span>
-                  <p class="portrait-fallback__msg">Tap below to preview your real portrait photo:</p>
+                  <span class="portrait-fallback__tag">Portrait Preview</span>
+                  <p class="portrait-fallback__msg">Select your portrait photograph to preview:</p>
                   <button type="button" class="portrait-upload-btn" id="portrait-upload-trigger">
-                    <span>Select Your Photo</span>
+                    <span>Select Portrait</span>
                     <span aria-hidden="true">+</span>
                   </button>
                   <p class="portrait-fallback__hint">
-                    On GitHub Pages, keep your photo at <code>assets/images/profile.jpg</code> and it loads automatically.
+                    Default path: <code>assets/images/profile.jpg</code>
                   </p>
                 </div>
 
@@ -2834,44 +2819,43 @@
               </figcaption>
 
               <div class="portrait-plate__stamp-row">
-                <span class="portrait-plate__beat" id="hero-beat-caption">SCROLL TO DIRECT CAMERA</span>
+                <span class="portrait-plate__beat" id="hero-beat-caption">ASPIRING CIVIL ENGINEER</span>
                 <span class="editorial-stamp" aria-hidden="true">Exp. 2027</span>
               </div>
             </div>
           </figure>
         </div>
 
-        <!-- Bottom Film Cue -->
+        <!-- Bottom Cue -->
         <div class="hero__footer">
           <span>DIPLOMA IN CIVIL ENGINEERING • 5TH SEMESTER</span>
           <a href="#manifesto" class="scroll-cue" data-cursor="SCROLL">
             <span class="scroll-cue__rule" aria-hidden="true"></span>
-            <span>Scroll to Begin Film</span>
+            <span>Explore Portfolio</span>
           </a>
         </div>
       </div>
     </section>
 
     <!-- =======================================================================
-         SCENE 02 — "LEARNING. CREATING. BECOMING." TYPOGRAPHY SEQUENCE
-         Coordinated Null-Object Rotation, Scale & Staggered Scroll Illumination
+         02 — LEARNING. CREATING. BECOMING.
          ======================================================================= -->
-    <section class="manifesto-scene" id="manifesto" data-chapter="02 // MANIFESTO" aria-label="Scene 02 — Learning. Creating. Becoming.">
+    <section class="manifesto-scene" id="manifesto" data-chapter="02 // APPROACH" aria-label="Learning. Creating. Becoming.">
       <div class="manifesto-stage" id="manifesto-stage">
         <div class="manifesto-orbit" id="manifesto-orbit" aria-hidden="true"></div>
 
         <div class="manifesto-head">
-          <span><strong>SCENE 02</strong> // KINETIC TYPOGRAPHY SEQUENCE</span>
-          <span id="manifesto-phase-label">ACT 01 / 03 — LEARNING</span>
+          <span><strong>02</strong> // PERSONAL APPROACH</span>
+          <span id="manifesto-phase-label">01 / 03 — LEARNING</span>
         </div>
 
         <div class="manifesto-rig" id="manifesto-rig">
           <div class="manifesto-act" id="manifesto-act-1">
-            <span class="manifesto-act__idx">01 // DISCIPLINE</span>
+            <span class="manifesto-act__idx">01 // FOUNDATION</span>
             <h2 class="manifesto-act__word">Learning<em>.</em></h2>
             <p class="manifesto-act__sub">
-              Observing real-world irrigation networks, surveying alignment, and RCC construction
-              with beginner humility and attention to detail.
+              Building a strong engineering foundation through diploma coursework, surveying
+              practice, and real-world construction site observation.
             </p>
           </div>
 
@@ -2879,17 +2863,17 @@
             <span class="manifesto-act__idx">02 // EXPRESSION</span>
             <h2 class="manifesto-act__word"><em>Creating.</em></h2>
             <p class="manifesto-act__sub">
-              Shaping editorial web interfaces, scroll choreography, and analog-inspired digital
-              stories directly from my Android phone.
+              Exploring digital design, interactive storytelling and creative technology alongside
+              my engineering studies.
             </p>
           </div>
 
           <div class="manifesto-act" id="manifesto-act-3">
-            <span class="manifesto-act__idx">03 // DIRECTION</span>
+            <span class="manifesto-act__idx">03 // GROWTH</span>
             <h2 class="manifesto-act__word">Becoming<em>.</em></h2>
             <p class="manifesto-act__sub">
-              Growing step by step toward a future where grounded civil infrastructure and modern
-              technology work hand in hand.
+              Steadily developing the discipline, technical awareness, and creative curiosity needed
+              to contribute meaningfully to infrastructure and technology.
             </p>
           </div>
         </div>
@@ -2904,57 +2888,55 @@
     </section>
 
     <!-- =======================================================================
-         SCENE 03 — ABOUT ME & ENGINEERING JOURNEY (+ THREE.JS 3D INSTRUMENT)
+         03 — ABOUT ME
          ======================================================================= -->
     <section class="section section--paper" id="about" data-chapter="03 // ABOUT" aria-labelledby="about-heading">
       <div class="container">
         <header class="section-header reveal-editorial">
           <div>
-            <span class="eyebrow">Scene 03 — About &amp; Journey</span>
+            <span class="eyebrow">03 — About Me</span>
             <h2 class="section-title" id="about-heading">
               Grounded in <em>structure</em>,<br />curious about craft.
             </h2>
           </div>
           <p class="section-note">
-            Scroll illuminates my statement word by word while rotating the interactive vintage
-            brass surveying instrument—a tribute to precision levelling and creative web craft.
+            Combining civil engineering education and practical field exposure with a genuine
+            interest in modern digital design.
           </p>
         </header>
 
         <div class="about-grid">
           <div>
             <p class="kinetic-statement" id="kinetic-statement">
-              I believe great civil engineering and thoughtful digital design share one timeless discipline: <em>quiet precision, honest materials, and patience for every millimeter.</em>
+              Good engineering and thoughtful design share the same foundation: <em>careful observation, honest structure, and attention to detail.</em>
             </p>
 
             <div class="about-body reveal-editorial">
               <p>
-                I am Md Jasim Akhatar, currently studying in the 5th semester of my Diploma in
-                Civil Engineering at Government Polytechnic Dumka, Jharkhand. My curiosity begins on
-                physical ground—watching how water is lifted across hundreds of kilometers, how
-                canals are surveyed and RCC-lined, and how engineering teams coordinate safely to
-                serve entire communities.
+                I am Md Jasim Akhatar, a Diploma in Civil Engineering student at Government
+                Polytechnic Dumka, Jharkhand. My academic journey and field exposure have helped me
+                develop an interest in infrastructure development, surveying and construction
+                practices.
               </p>
               <p>
-                Outside the classroom and field sites, I enjoy exploring technology and digital
-                creativity directly from my Android phone—experimenting with editorial typography,
-                Null-Object style scroll motion, and interactive web code. I represent myself
-                honestly as a student learner building a genuine foundation one semester, one site
-                visit, and one experiment at a time.
+                Through industrial training on major irrigation and canal projects, I have observed
+                how civil works progress from initial surveying and levelling to reinforcement,
+                concreting, and site safety coordination. Alongside my engineering studies, I enjoy
+                exploring digital design and interactive technology to express ideas visually.
               </p>
             </div>
           </div>
 
           <aside class="about-aside">
-            <!-- Lightweight Three.js 3D Vintage Brass Surveying Instrument -->
+            <!-- Interactive Brass Surveying Instrument -->
             <div class="instrument-plate reveal-editorial">
               <div class="instrument-plate__head">
-                <span>FIG. 03 // 3D SURVEYING INSTRUMENT</span>
-                <span>SCROLL &amp; DRAG TO ORBIT</span>
+                <span>SURVEYING &amp; LEVELLING</span>
+                <span>DRAG TO ROTATE</span>
               </div>
 
-              <div class="instrument-plate__stage" id="survey-3d-stage" data-cursor="ORBIT">
-                <canvas id="survey-3d-canvas" aria-label="Interactive 3D vintage brass surveying instrument driven by scroll"></canvas>
+              <div class="instrument-plate__stage" id="survey-3d-stage" data-cursor="DRAG">
+                <canvas id="survey-3d-canvas" aria-label="Interactive brass surveying instrument"></canvas>
 
                 <div class="instrument-fallback" id="survey-3d-fallback" aria-hidden="true">
                   <svg viewBox="0 0 320 240" width="260" xmlns="http://www.w3.org/2000/svg">
@@ -2968,24 +2950,24 @@
               </div>
 
               <div class="instrument-plate__foot">
-                <span>THREE.JS // REAL-TIME WEBGL</span>
+                <span>BRASS COMPASS STUDY</span>
                 <span class="instrument-plate__telemetry" id="instrument-telemetry">AZ 000° // EL +14°</span>
               </div>
             </div>
 
-            <!-- Masked Scroll-Reveal Contact Sheet 01B -->
+            <!-- Secondary Portrait Frame -->
             <div class="contact-print" id="about-contact-print">
               <div class="contact-print__frame" id="about-contact-frame">
                 <img
                   id="about-portrait-img"
                   src="assets/images/profile.jpg"
-                  alt="Editorial contact sheet portrait of Md Jasim Akhatar"
+                  alt="Md Jasim Akhatar outdoor portrait"
                   loading="lazy"
                   decoding="async"
                 />
               </div>
               <div class="contact-print__meta">
-                <span>CONTACT SHEET // 01B</span>
+                <span>PORTRAIT // 02</span>
                 <span>DUMKA, JHARKHAND</span>
               </div>
             </div>
@@ -3018,20 +3000,20 @@
     </section>
 
     <!-- =======================================================================
-         SCENE 04 — EDUCATION (SCROLL-DRAWN BENCHMARK LEDGER)
+         04 — EDUCATION
          ======================================================================= -->
     <section class="section" id="education" data-chapter="04 // EDUCATION" aria-labelledby="education-heading">
       <div class="container">
         <header class="section-header reveal-editorial">
           <div>
-            <span class="eyebrow">Scene 04 — Academic Record</span>
+            <span class="eyebrow">04 — Education</span>
             <h2 class="section-title" id="education-heading">
               Foundations in <em>Civil</em><br />Engineering.
             </h2>
           </div>
           <p class="section-note">
-            Ongoing diploma coursework paired with industrial site training, building core fluency
-            in surveying, construction materials, hydraulics, and structural fundamentals.
+            Academic progression from secondary schooling to ongoing diploma studies in Civil
+            Engineering, paired with practical site training.
           </p>
         </header>
 
@@ -3050,9 +3032,8 @@
                 <h3 class="edu-entry__degree">Diploma in Civil Engineering</h3>
                 <p class="edu-entry__inst">Government Polytechnic Dumka, Jharkhand, India</p>
                 <p class="edu-entry__desc">
-                  Currently studying in the 5th semester with academic focus on Civil Engineering
-                  fundamentals, surveying &amp; levelling practices, irrigation and canal systems,
-                  concrete technology, and hands-on industrial field observation.
+                  Studying civil engineering fundamentals, surveying and levelling, construction
+                  materials, concrete technology, and water resources, supported by field exposure.
                 </p>
               </div>
               <div class="edu-entry__metric">Expected: 2027</div>
@@ -3067,8 +3048,8 @@
                 <h3 class="edu-entry__degree">Secondary Education (Class 10)</h3>
                 <p class="edu-entry__inst">Jharkhand Academic Council (JAC Board)</p>
                 <p class="edu-entry__desc">
-                  Completed secondary schooling with strong performance across mathematics and
-                  sciences, laying the analytical groundwork for technical diploma studies.
+                  Completed secondary schooling with strong performance in mathematics and science,
+                  building the analytical foundation for technical diploma studies.
                 </p>
               </div>
               <div class="edu-entry__metric">Result: 88%</div>
@@ -3079,21 +3060,20 @@
     </section>
 
     <!-- =======================================================================
-         SCENE 05 — L&T CONSTRUCTION INTERNSHIP STORY
-         Scroll-Controlled Hydraulic Profile + Coordinated Metrics & Field Notes
+         05 — L&T CONSTRUCTION INTERNSHIP EXPOSURE
          ======================================================================= -->
-    <section class="section section--paper" id="lt-story" data-chapter="05 // L&T STORY" aria-labelledby="lt-heading">
+    <section class="section section--paper" id="lt-story" data-chapter="05 // L&T EXPOSURE" aria-labelledby="lt-heading">
       <div class="container">
         <header class="section-header reveal-editorial">
           <div>
-            <span class="eyebrow">Scene 05 — Internship Story 01</span>
+            <span class="eyebrow">05 — Industrial Training</span>
             <h2 class="section-title" id="lt-heading">
               L&amp;T Construction <em>Lift</em><br />Irrigation Exposure.
             </h2>
           </div>
           <p class="section-note">
-            Six-week industrial training observing large-scale water infrastructure executed by
-            L&amp;T Construction in Dumka, Jharkhand—documented honestly from a student trainee perspective.
+            Six-week industrial training observing large-scale lift irrigation infrastructure
+            executed by L&amp;T Construction in Dumka, Jharkhand.
           </p>
         </header>
 
@@ -3103,11 +3083,11 @@
             role="button"
             tabindex="0"
             data-project="irrigation"
-            data-cursor="DOSSIER"
-            aria-label="Open full case study for Masaliya-Raniswar Mega Lift Irrigation Project"
+            data-cursor="OPEN"
+            aria-label="View details for Masaliya-Raniswar Mega Lift Irrigation Project"
           >
             <div class="story-plate__art scroll-mask-art" id="lt-art-frame">
-              <svg viewBox="0 0 800 550" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Editorial hydraulic elevation diagram of Masaliya-Raniswar Mega Lift Irrigation Project">
+              <svg viewBox="0 0 800 550" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hydraulic elevation diagram of Masaliya-Raniswar Mega Lift Irrigation Project">
                 <rect width="800" height="550" fill="#25201B" />
                 <g stroke="#E8DDC9" stroke-opacity="0.1" stroke-width="1">
                   <path d="M0 110 H800 M0 220 H800 M0 330 H800 M0 440 H800" />
@@ -3126,20 +3106,20 @@
                   <circle cx="710" cy="210" r="7" />
                 </g>
                 <g fill="#E8DDC9" font-family="IBM Plex Mono, monospace" font-size="12" letter-spacing="2">
-                  <text x="52" y="64" opacity="0.68">PLATE 05 // HYDRAULIC PROFILE</text>
-                  <text x="572" y="64" opacity="0.68">SCALE: ~1,000 KM</text>
+                  <text x="52" y="64" opacity="0.68">HYDRAULIC PROFILE</text>
+                  <text x="548" y="64" opacity="0.68">PIPELINE: ~1,000 KM</text>
                   <text x="64" y="445" font-size="10" opacity="0.82">BARRAGE</text>
                   <text x="195" y="445" font-size="10" opacity="0.82">INTAKE</text>
                   <text x="275" y="290" font-size="10" opacity="0.82">IPS-01</text>
                   <text x="455" y="290" font-size="10" opacity="0.82">IPS-02</text>
                   <text x="525" y="188" font-size="10" opacity="0.82">DELIVERY CHAMBERS (05)</text>
-                  <text x="52" y="505" opacity="0.58">L&amp;T CONSTRUCTION — INTERNSHIP EXPOSURE</text>
+                  <text x="52" y="505" opacity="0.58">L&amp;T CONSTRUCTION — INDUSTRIAL TRAINING</text>
                 </g>
               </svg>
             </div>
             <div class="story-plate__meta">
-              <span>PLATE 05 // DUMKA, JHARKHAND</span>
-              <span>TAP FOR FULL CASE STUDY</span>
+              <span>DUMKA, JHARKHAND</span>
+              <span>VIEW PROJECT DETAILS</span>
             </div>
           </div>
 
@@ -3152,9 +3132,9 @@
             <p class="story-org">L&amp;T Construction • Dumka, Jharkhand, India</p>
             <h3 class="story-title">Masaliya-Raniswar Mega Lift Irrigation Project</h3>
             <p class="story-summary">
-              Observed the multi-stage lift irrigation architecture designed to bring planned water
-              supply coverage to 229 villages. Gained real-site familiarity with pumping stations,
-              large-scale pipeline laying, engineering coordination, and on-site construction safety.
+              Observed a multi-stage lift irrigation network planned to provide water supply
+              coverage across 229 villages. Gained on-site exposure to pumping stations, pipeline
+              laying, engineering coordination, and construction safety practices.
             </p>
 
             <div class="exp-metrics" aria-label="L&T Lift Irrigation project scope">
@@ -3178,7 +3158,7 @@
 
             <div class="story-actions">
               <button type="button" class="ed-btn ed-btn--outline" data-project="irrigation" data-cursor="OPEN">
-                <span>Open Full Dossier</span>
+                <span>View Project Details</span>
                 <span aria-hidden="true">&rarr;</span>
               </button>
 
@@ -3198,9 +3178,9 @@
               <div class="exp-notes-panel__inner">
                 <ul class="exp-notes-list">
                   <li>Project components: 1 Barrage, 1 Intake Pump House, 2 Intermediate Pumping Stations, and 5 Delivery Chambers</li>
-                  <li>Exposure to mega lift irrigation infrastructure layout and water conveyance systems</li>
-                  <li>Observation of pumping station operations and pipeline laying corridors</li>
-                  <li>Understanding site engineering coordination, execution sequencing, and construction safety</li>
+                  <li>Exposure to lift irrigation infrastructure layout and water conveyance systems</li>
+                  <li>Observation of pumping station operations and pipeline laying activities</li>
+                  <li>Familiarity with site engineering coordination, execution workflow, and construction safety</li>
                 </ul>
               </div>
             </div>
@@ -3210,21 +3190,20 @@
     </section>
 
     <!-- =======================================================================
-         SCENE 06 — RANESHWAR CANAL PROJECT STORY
-         Scroll-Controlled RCC Cross-Section + Sequential Civil Workflow
+         06 — RANESHWAR MAIN CANAL INTERNSHIP EXPOSURE
          ======================================================================= -->
-    <section class="section section--cream-card" id="canal-story" data-chapter="06 // CANAL STORY" aria-labelledby="canal-heading">
+    <section class="section section--cream-card" id="canal-story" data-chapter="06 // CANAL EXPOSURE" aria-labelledby="canal-heading">
       <div class="container">
         <header class="section-header reveal-editorial">
           <div>
-            <span class="eyebrow">Scene 06 — Internship Story 02</span>
+            <span class="eyebrow">06 — Field Internship</span>
             <h2 class="section-title" id="canal-heading">
               Raneshwar Main <em>Canal</em><br />Field Exposure.
             </h2>
           </div>
           <p class="section-note">
-            Hands-on field observation under Jharkhand Jal Sansadhan Vibhag along an approximately
-            8.2 km RCC-lined main canal—following construction from surveying to curing.
+            Field observation under Jharkhand Jal Sansadhan Vibhag along an approximately 8.2 km
+            RCC-lined main canal, following construction from surveying to curing.
           </p>
         </header>
 
@@ -3234,11 +3213,11 @@
             role="button"
             tabindex="0"
             data-project="canal"
-            data-cursor="DOSSIER"
-            aria-label="Open full case study for Raneshwar Vistariya Main Canal Project"
+            data-cursor="OPEN"
+            aria-label="View details for Raneshwar Vistariya Main Canal Project"
           >
             <div class="story-plate__art scroll-mask-art" id="canal-art-frame">
-              <svg viewBox="0 0 800 550" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Editorial architectural cross-section diagram of RCC-lined Raneshwar Main Canal">
+              <svg viewBox="0 0 800 550" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cross-section diagram of RCC-lined Raneshwar Main Canal">
                 <rect width="800" height="550" fill="#2A2621" />
                 <g stroke="#F2EBDD" stroke-opacity="0.09" stroke-width="1">
                   <path d="M0 137 H800 M0 275 H800 M0 412 H800" />
@@ -3255,17 +3234,17 @@
                   <line x1="505" y1="417" x2="505" y2="433" />
                 </g>
                 <g fill="#E8DDC9" font-family="IBM Plex Mono, monospace" font-size="12" letter-spacing="2">
-                  <text x="52" y="64" opacity="0.68">PLATE 06 // CANAL CROSS-SECTION</text>
+                  <text x="52" y="64" opacity="0.68">CANAL CROSS-SECTION</text>
                   <text x="572" y="64" opacity="0.68">LENGTH: ~8.2 KM</text>
                   <text x="332" y="452" font-size="10" opacity="0.82">RCC BED &amp; SLOPE LINING</text>
                   <text x="348" y="274" font-size="10" fill="#D9A87E">DESIGN WATER DATUM</text>
-                  <text x="52" y="505" opacity="0.58">JHARKHAND JAL SANSADHAN VIBHAG — INTERNSHIP EXPOSURE</text>
+                  <text x="52" y="505" opacity="0.58">JHARKHAND JAL SANSADHAN VIBHAG — FIELD INTERNSHIP</text>
                 </g>
               </svg>
             </div>
             <div class="story-plate__meta">
-              <span>PLATE 06 // JHARKHAND, INDIA</span>
-              <span>TAP FOR FULL CASE STUDY</span>
+              <span>JHARKHAND, INDIA</span>
+              <span>VIEW PROJECT DETAILS</span>
             </div>
           </div>
 
@@ -3278,9 +3257,9 @@
             <p class="story-org">Jharkhand Jal Sansadhan Vibhag • Jharkhand, India</p>
             <h3 class="story-title">Raneshwar Vistariya Main Canal Project</h3>
             <p class="story-summary">
-              Followed active civil engineering site operations across an approximately 8.2 km
-              RCC-lined main canal stretch—observing surveying, levelling, excavation, steel
-              reinforcement, shuttering, RCC concreting, curing, quality checks, and machinery.
+              Observed active site construction across an approximately 8.2 km RCC-lined main canal
+              stretch—covering surveying, levelling, excavation, steel reinforcement, shuttering,
+              RCC concreting, curing, and site machinery operations.
             </p>
 
             <div class="exp-metrics" aria-label="Raneshwar Canal project overview">
@@ -3312,7 +3291,7 @@
 
             <div class="story-actions">
               <button type="button" class="ed-btn ed-btn--outline" data-project="canal" data-cursor="OPEN">
-                <span>Open Full Dossier</span>
+                <span>View Project Details</span>
                 <span aria-hidden="true">&rarr;</span>
               </button>
 
@@ -3334,7 +3313,7 @@
                   <li>Practical field exposure to surveying and levelling for alignment and canal grade</li>
                   <li>Observation of earthwork excavation and channel sub-grade preparation</li>
                   <li>Reinforcement bar layout, shuttering alignment, and formwork observation</li>
-                  <li>Witnessing RCC concreting, curing practices, quality &amp; safety checks, and machinery</li>
+                  <li>Observing RCC concreting, curing practices, quality &amp; safety checks, and machinery</li>
                 </ul>
               </div>
             </div>
@@ -3344,20 +3323,20 @@
     </section>
 
     <!-- =======================================================================
-         SCENE 07 — TECHNICAL SKILLS (HONEST SWISS TYPOGRAPHIC INDEX)
+         07 — TECHNICAL SKILLS
          ======================================================================= -->
     <section class="section section--paper" id="skills" data-chapter="07 // SKILLS" aria-labelledby="skills-heading">
       <div class="container">
         <header class="section-header reveal-editorial">
           <div>
-            <span class="eyebrow">Scene 07 — Capabilities</span>
+            <span class="eyebrow">07 — Technical Skills</span>
             <h2 class="section-title" id="skills-heading">
-              Honest <em>technical</em><br />foundations.
+              Technical <em>skills</em><br />&amp; exposure.
             </h2>
           </div>
           <p class="section-note">
-            No inflated percentages or false claims—transparent beginner-level indicators reflecting
-            my current diploma coursework and real field exposure.
+            Current student-level proficiency and practical field exposure built through diploma
+            coursework and industrial training.
           </p>
         </header>
 
@@ -3365,35 +3344,35 @@
           <div class="skill-row reveal-editorial">
             <span class="skill-row__num">01</span>
             <h3 class="skill-row__name">AutoCAD</h3>
-            <p class="skill-row__context">2D technical drafting fundamentals, basic plan reading, and introductory drawing commands.</p>
+            <p class="skill-row__context">Basic 2D technical drafting, plan reading, and introductory drawing commands.</p>
             <span class="skill-row__level">Basic</span>
           </div>
 
           <div class="skill-row reveal-editorial">
             <span class="skill-row__num">02</span>
             <h3 class="skill-row__name">MS Excel</h3>
-            <p class="skill-row__context">Structured data tables, basic engineering formulas, and simple quantity calculation sheets.</p>
+            <p class="skill-row__context">Structured data tables, basic formulas, and introductory quantity sheets.</p>
             <span class="skill-row__level">Basic</span>
           </div>
 
           <div class="skill-row reveal-editorial">
             <span class="skill-row__num">03</span>
             <h3 class="skill-row__name">Total Station</h3>
-            <p class="skill-row__context">Hands-on instrument familiarity and field surveying observation during academic &amp; canal training.</p>
+            <p class="skill-row__context">Instrument familiarity and surveying observation during academic and field training.</p>
             <span class="skill-row__level">Practical Exposure</span>
           </div>
 
           <div class="skill-row reveal-editorial">
             <span class="skill-row__num">04</span>
             <h3 class="skill-row__name">Levelling</h3>
-            <p class="skill-row__context">Practical exposure to elevation readings, benchmark checks, and canal grade verification.</p>
+            <p class="skill-row__context">Elevation readings, benchmark checks, and canal grade observation on site.</p>
             <span class="skill-row__level">Practical Exposure</span>
           </div>
 
           <div class="skill-row reveal-editorial">
             <span class="skill-row__num">05</span>
             <h3 class="skill-row__name">Civil Engineering Fundamentals</h3>
-            <p class="skill-row__context">Core diploma curriculum across construction materials, RCC basics, irrigation structures, and site safety.</p>
+            <p class="skill-row__context">Core diploma studies in construction materials, RCC basics, irrigation structures, and site safety.</p>
             <span class="skill-row__level">Academic Foundation</span>
           </div>
         </div>
@@ -3401,25 +3380,24 @@
     </section>
 
     <!-- =======================================================================
-         SCENE 08 — CREATIVE INTERESTS & PERSONAL PROJECTS
-         Dark Espresso Spread Separating Independent Web Lab & Curiosities
+         08 — CREATIVE PROJECTS & PERSONAL INTERESTS
          ======================================================================= -->
-    <section class="section section--espresso" id="projects" data-chapter="08 // CREATIVE LAB" aria-labelledby="creative-heading">
+    <section class="section section--espresso" id="projects" data-chapter="08 // CREATIVE" aria-labelledby="creative-heading">
       <div class="container">
         <header class="section-header reveal-editorial">
           <div>
-            <span class="eyebrow">Scene 08 — Interests &amp; Lab</span>
+            <span class="eyebrow">08 — Creative Work &amp; Interests</span>
             <h2 class="section-title" id="creative-heading">
-              Creative <em>experiments</em><br />&amp; curiosities.
+              Creative <em>projects</em><br />&amp; interests.
             </h2>
           </div>
           <p class="section-note">
-            Clearly distinct from my civil engineering internships—here is my independent digital
-            sandbox alongside the core curiosities that keep me learning every day.
+            Independent creative explorations alongside my civil engineering studies, and the areas
+            that keep me curious every day.
           </p>
         </header>
 
-        <!-- Personal Digital Project Showcase Card -->
+        <!-- Personal Creative Exploration Card -->
         <article class="creative-lab-card reveal-editorial">
           <div
             class="creative-lab-card__media"
@@ -3427,10 +3405,10 @@
             tabindex="0"
             data-project="digital"
             data-cursor="OPEN"
-            aria-label="Open full case study for Personal Editorial Web and Scroll-Film Experiments"
+            aria-label="View details for Digital Design and Interactive Web Experiments"
           >
             <div class="creative-lab-card__art scroll-mask-art">
-              <svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Editorial Swiss typography grid representing personal web experiments">
+              <svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Editorial typography and visual grid composition">
                 <rect width="800" height="500" fill="#1F1B17" />
                 <rect x="56" y="76" width="688" height="348" fill="none" stroke="#E8DDC9" stroke-opacity="0.24" stroke-width="1" />
                 <line x1="296" y1="76" x2="296" y2="424" stroke="#E8DDC9" stroke-opacity="0.18" />
@@ -3440,63 +3418,62 @@
                 <circle cx="604" cy="344" r="22" fill="#E8DDC9" fill-opacity="0.16" />
                 <text x="84" y="208" fill="#F2EBDD" font-family="Cormorant Garamond, Georgia, serif" font-size="82" font-style="italic">Aa</text>
                 <g fill="#E8DDC9" font-family="IBM Plex Mono, monospace" font-size="12" letter-spacing="2">
-                  <text x="56" y="50" opacity="0.7">PLATE 08 // PERSONAL WEB LAB</text>
-                  <text x="524" y="50" opacity="0.7">ANDROID-BUILT CODE</text>
-                  <text x="84" y="318" font-size="11" opacity="0.82">HTML5 / CSS3 / JS / GSAP / 3D</text>
-                  <text x="84" y="346" font-size="10" opacity="0.6">NULL-OBJECT SCROLL STORYTELLING</text>
-                  <text x="56" y="468" opacity="0.58">INDEPENDENT PERSONAL EXPLORATION — MD JASIM AKHATAR</text>
+                  <text x="56" y="50" opacity="0.7">CREATIVE EXPLORATION</text>
+                  <text x="560" y="50" opacity="0.7">DIGITAL DESIGN</text>
+                  <text x="84" y="318" font-size="11" opacity="0.82">VISUAL DESIGN &amp; INTERACTION</text>
+                  <text x="84" y="346" font-size="10" opacity="0.6">MOTION &amp; STORYTELLING</text>
+                  <text x="56" y="468" opacity="0.58">INDEPENDENT CREATIVE WORK — MD JASIM AKHATAR</text>
                 </g>
               </svg>
             </div>
           </div>
 
           <div class="creative-lab-card__content">
-            <span class="creative-lab-card__badge">Personal Exploration • Independent Project</span>
-            <h3 class="creative-lab-card__title">Editorial Web &amp; Scroll-Film Experiments</h3>
+            <span class="creative-lab-card__badge">Independent Exploration</span>
+            <h3 class="creative-lab-card__title">Digital Design &amp; Interactive Web Projects</h3>
             <p class="creative-lab-card__text">
-              Independent creative explorations in vintage editorial typography, Alight Motion–style
-              Null-Object scroll choreography, and lightweight Three.js WebGL—built directly on my
-              Samsung Galaxy M35 using QuickEdit and deployed via GitHub Pages.
+              Independent explorations in digital design, interactive web experiences and
+              motion-based storytelling.
             </p>
             <div class="creative-lab-card__tags">
-              <span class="dark-tag">HTML5 &amp; CSS3</span>
-              <span class="dark-tag">GSAP ScrollTrigger</span>
-              <span class="dark-tag">Three.js WebGL</span>
-              <span class="dark-tag">GitHub Pages</span>
+              <span class="dark-tag">Digital Design</span>
+              <span class="dark-tag">Interactive Web</span>
+              <span class="dark-tag">Motion Storytelling</span>
+              <span class="dark-tag">Typography</span>
             </div>
             <button type="button" class="ed-btn ed-btn--cream" data-project="digital" data-cursor="OPEN">
-              <span>Inspect Lab Dossier</span>
+              <span>View Project Details</span>
               <span aria-hidden="true">&rarr;</span>
             </button>
           </div>
         </article>
 
-        <!-- Curated Personal Interests -->
+        <!-- Personal Interests -->
         <div class="interests-grid">
           <div class="interest-item reveal-editorial">
             <span class="interest-item__num">I.</span>
             <h3 class="interest-item__title">Infrastructure &amp; Engineering</h3>
             <p class="interest-item__desc">
               Understanding how irrigation networks, canals, concrete structures, and disciplined
-              site execution improve everyday life across rural and urban communities.
+              site execution improve everyday life across communities.
             </p>
           </div>
 
           <div class="interest-item reveal-editorial">
             <span class="interest-item__num">II.</span>
-            <h3 class="interest-item__title">Technology &amp; Modern Web</h3>
+            <h3 class="interest-item__title">Technology &amp; Interactive Web</h3>
             <p class="interest-item__desc">
-              Exploring how clean code, scroll-controlled motion design, and purposeful 3D turn a
-              browser screen into an unforgettable storytelling medium.
+              Exploring modern web interfaces, clean digital layouts, and creative ways to present
+              ideas clearly online.
             </p>
           </div>
 
           <div class="interest-item reveal-editorial">
             <span class="interest-item__num">III.</span>
-            <h3 class="interest-item__title">Digital Creativity &amp; Visual Editorial</h3>
+            <h3 class="interest-item__title">Digital Creativity &amp; Visual Design</h3>
             <p class="interest-item__desc">
-              Appreciating analog photography aesthetics, magazine typography, quiet color
-              harmony, and human-centered composition over noisy templates.
+              Appreciating analog photography aesthetics, editorial typography, balanced color
+              palettes, and thoughtful composition.
             </p>
           </div>
 
@@ -3504,8 +3481,8 @@
             <span class="interest-item__num">IV.</span>
             <h3 class="interest-item__title">Continuous Learning</h3>
             <p class="interest-item__desc">
-              Staying humble as a student, asking questions on construction sites, practicing new
-              tools step by step, and documenting honest progress.
+              Developing practical knowledge step by step through coursework, site observation, and
+              hands-on exploration of new tools.
             </p>
           </div>
         </div>
@@ -3513,21 +3490,19 @@
     </section>
 
     <!-- =======================================================================
-         SCENE 09 — SOCIAL LINKS & CINEMATIC CLOSING
-         Exact Functional Links: Email, Instagram (@ja88i.m) & GitHub (jas8im)
+         09 — CONTACT & SOCIAL LINKS
          ======================================================================= -->
     <section class="section" id="contact" data-chapter="09 // CONTACT" aria-labelledby="contact-heading">
       <div class="container">
         <div class="contact-layout">
           <div class="reveal-editorial">
-            <span class="eyebrow">Scene 09 — Correspondence &amp; Closing</span>
+            <span class="eyebrow">09 — Contact</span>
             <h2 class="contact-headline" id="contact-heading">
               Let’s start a<br /><em>conversation.</em>
             </h2>
             <p class="contact-lead">
-              Open to civil engineering learning opportunities, industrial training discussions,
-              student collaborations, and creative digital conversations. Reach out directly through
-              any channel below.
+              Open to civil engineering learning opportunities, industrial training discussions, and
+              creative collaborations. Feel free to reach out through any of the channels below.
             </p>
 
             <div class="contact-signature">
@@ -3548,7 +3523,7 @@
                   </svg>
                 </span>
                 <div class="social-card__info">
-                  <span class="social-card__label">Electronic Mail</span>
+                  <span class="social-card__label">Email</span>
                   <span class="social-card__handle" id="contact-email-display">Jasimmr079@gmail.com</span>
                   <span class="social-card__url">Direct Email Inquiry</span>
                 </div>
@@ -3644,7 +3619,7 @@
   </main>
 
   <!-- =========================================================================
-       COLOPHON FOOTER
+       FOOTER
        ========================================================================= -->
   <footer class="colophon" role="contentinfo">
     <div class="colophon__inner">
@@ -3657,14 +3632,14 @@
       </div>
 
       <a href="#hero" class="top-link" data-cursor="TOP">
-        <span>Back to Scene 01</span>
+        <span>Back to Top</span>
         <span aria-hidden="true">&uarr;</span>
       </a>
     </div>
   </footer>
 
   <!-- =========================================================================
-       CASE STUDY EDITORIAL READER MODAL
+       PROJECT DETAILS READER MODAL
        ========================================================================= -->
   <div
     class="case-modal"
@@ -3676,20 +3651,20 @@
   >
     <div class="case-modal__sheet" id="case-modal-sheet">
       <div class="case-modal__bar">
-        <span class="case-modal__kicker" id="case-modal-kicker">CASE STUDY</span>
+        <span class="case-modal__kicker" id="case-modal-kicker">PROJECT DETAILS</span>
         <button type="button" class="case-modal__close" id="case-modal-close">Close [Esc]</button>
       </div>
       <h3 class="case-modal__title" id="case-modal-title"></h3>
       <p class="case-modal__sub" id="case-modal-sub"></p>
       <div class="case-modal__disclaimer" id="case-modal-disclaimer"></div>
 
-      <h4 class="case-modal__section-h">Overview &amp; Context</h4>
+      <h4 class="case-modal__section-h">Overview</h4>
       <p class="case-modal__text" id="case-modal-overview"></p>
 
-      <h4 class="case-modal__section-h">Project Scope &amp; Technical Particulars</h4>
+      <h4 class="case-modal__section-h">Project Scope &amp; Details</h4>
       <ul class="case-modal__list" id="case-modal-scope"></ul>
 
-      <h4 class="case-modal__section-h">My Role &amp; Practical Learning Exposure</h4>
+      <h4 class="case-modal__section-h">Learning Exposure</h4>
       <ul class="case-modal__list" id="case-modal-learning"></ul>
     </div>
   </div>
@@ -3698,14 +3673,14 @@
   <div class="status-toast" id="status-toast" role="status" aria-live="polite"></div>
 
   <!-- =========================================================================
-       CINEMATIC ENGINE — SITE_CONFIG, NULL-OBJECT RIGS, THREE.JS & GSAP
+       PORTFOLIO INTERACTION, THREE.JS & GSAP SCRIPT
        ========================================================================= -->
   <script>
     (function () {
       "use strict";
 
       /* =======================================================================
-         1. CENTRALIZED SITE CONFIGURATION (EXACT VERIFIED CONTACT LINKS)
+         1. SITE CONFIGURATION (VERIFIED CONTACT LINKS)
          ======================================================================= */
       const SITE_CONFIG = {
         portraitCandidates: [
@@ -3739,7 +3714,6 @@
       const yearEl = $("#footer-year");
       if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 
-      // Shared progress state linking GSAP ScrollTrigger -> Three.js 3D Instrument
       const scroll3DState = { progress: 0 };
 
       /* =======================================================================
@@ -3757,8 +3731,7 @@
       }
 
       /* =======================================================================
-         3. SMART REAL-PORTRAIT LOADER + LIVE PREVIEW GALLERY PICKER
-         Automatically loads assets/images/profile.jpg on GitHub Pages / QuickEdit.
+         3. PORTRAIT LOADER
          ======================================================================= */
       function initPortraitImages() {
         const heroImg = $("#hero-portrait-img");
@@ -3805,7 +3778,7 @@
               const dataUrl = e.target && e.target.result;
               if (typeof dataUrl !== "string") return;
               applyPortraitSrc(dataUrl, true);
-              showToast("Portrait loaded in Scene 01 & Contact Sheet");
+              showToast("Portrait updated");
               try {
                 if (dataUrl.length < 3500000) sessionStorage.setItem(STORAGE_KEY, dataUrl);
               } catch (err) {
@@ -3930,17 +3903,17 @@
       }
 
       /* =======================================================================
-         6. EDITORIAL CASE STUDY MODAL CONTROLLER
+         6. PROJECT DETAILS MODAL CONTROLLER
          ======================================================================= */
       const CASE_STUDIES = {
         irrigation: {
-          kicker: "SCENE 05 // INDUSTRIAL TRAINING EXPOSURE",
+          kicker: "INDUSTRIAL TRAINING EXPOSURE",
           title: "Masaliya-Raniswar Mega Lift Irrigation Project",
           sub: "L&T Construction • Dumka, Jharkhand • 05 June 2025 – 18 July 2025",
           disclaimer:
-            "Transparency Note: This infrastructure project is executed by L&T Construction. I participated strictly as a Diploma Civil Engineering student intern for industrial training and field observation.",
+            "Role Note: This infrastructure project is executed by L&T Construction. My involvement was as a Diploma in Civil Engineering student intern for industrial training and site observation.",
           overview:
-            "A large-scale regional lift irrigation network engineered to convey water from source structures to agricultural and rural areas across Dumka. During my six-week summer training, I observed real-world execution workflows across pumping stations and pipeline corridors.",
+            "A regional lift irrigation network designed to convey water across Dumka district. During my six-week summer industrial training, I observed site execution workflows across pumping structures and pipeline corridors.",
           scope: [
             "1 Barrage and 1 Intake Pump House at the primary source",
             "2 Intermediate Pumping Stations (IPS) for staged hydraulic lift",
@@ -3951,50 +3924,50 @@
           ],
           learning: [
             "Understanding multi-stage lift irrigation systems and hydraulic flow hierarchy",
-            "Observing pumping station construction layout and electromechanical coordination",
+            "Observing pumping station layout and site-level engineering coordination",
             "Exposure to pipeline trenching, laying alignment, and site logistics",
-            "Learning site safety discipline, PPE compliance, and engineering team coordination"
+            "Familiarity with construction safety discipline and standard site practices"
           ]
         },
         canal: {
-          kicker: "SCENE 06 // FIELD INTERNSHIP EXPOSURE",
+          kicker: "FIELD INTERNSHIP EXPOSURE",
           title: "Raneshwar Vistariya Main Canal Project",
           sub: "Jharkhand Jal Sansadhan Vibhag • Jharkhand • 01 May 2026 – 12 July 2026",
           disclaimer:
-            "Transparency Note: This public water-resources project is undertaken under Jharkhand Jal Sansadhan Vibhag. My involvement was strictly as a civil engineering student intern observing site activities.",
+            "Role Note: This water-resources project is undertaken by Jharkhand Jal Sansadhan Vibhag. My involvement was as a civil engineering student intern observing construction activities on site.",
           overview:
-            "An approximately 8.2 km reinforced cement concrete (RCC)-lined main canal designed for efficient irrigation conveyance with reduced seepage loss. This internship provided direct, step-by-step exposure to civil earthwork and structural concreting in the field.",
+            "An approximately 8.2 km reinforced cement concrete (RCC)-lined main canal built for irrigation conveyance. This internship offered direct field exposure to earthwork preparation and structural canal lining.",
           scope: [
             "Approximately 8.2 km total RCC-lined main canal stretch",
-            "Trapezoidal channel profiling, earth excavation, and embankment preparation",
+            "Channel profiling, earth excavation, and sub-grade preparation",
             "Reinforcement steel placement, shuttering, and formwork alignment",
-            "Cast-in-situ RCC canal lining, surface finishing, and controlled curing"
+            "Cast-in-situ RCC canal lining, finishing, and controlled curing"
           ],
           learning: [
             "Practical field exposure to surveying and levelling for alignment and bed slope",
             "Observing excavation procedures and sub-grade preparation prior to lining",
-            "Understanding reinforcement checking, shuttering support, and formwork stability",
-            "Witnessing RCC concreting sequences, curing practices, quality checks, safety, and construction machinery"
+            "Understanding reinforcement checks, shuttering support, and formwork setup",
+            "Observing RCC concreting, curing practices, quality & safety checks, and site machinery"
           ]
         },
         digital: {
-          kicker: "SCENE 08 // PERSONAL EXPLORATION",
-          title: "Editorial Web & Scroll-Film Experiments",
-          sub: "Independent Personal Work • Built on Android (Samsung Galaxy M35)",
+          kicker: "INDEPENDENT EXPLORATION",
+          title: "Digital Design & Interactive Web Projects",
+          sub: "Personal Creative Work • Ongoing",
           disclaimer:
-            "Authorship Note: Unlike the civil engineering internships above, these web design and code experiments are independent personal learning projects created for creative exploration.",
+            "Project Note: Unlike my civil engineering internships, these are independent personal projects created to explore digital design and interactive web storytelling.",
           overview:
-            "Driven by curiosity for how thoughtful typography, analog photography aesthetics, and scroll-controlled motion work on the modern web, I build and iterate on personal portfolio experiences directly from my Android phone using QuickEdit and GitHub Pages.",
+            "Independent explorations in digital design, interactive web experiences and motion-based storytelling. Alongside my engineering studies, I enjoy experimenting with editorial layouts, typography, and thoughtful visual presentation.",
           scope: [
-            "Single-file HTML5, CSS3, and modular vanilla JavaScript architecture",
-            "Alight Motion–inspired Null-Object GSAP ScrollTrigger coordinated timelines",
-            "Lightweight Three.js WebGL surveying instrument synced to scroll & drag",
-            "Zero-backend static deployment optimized for mobile touchscreens and GitHub Pages"
+            "Editorial visual layouts inspired by print magazines and photography journals",
+            "Interactive web interfaces with responsive typography and balanced pacing",
+            "Exploration of motion-based storytelling and visual hierarchy",
+            "Ongoing personal portfolio design and creative refinement"
           ],
           learning: [
-            "Responsive fluid typography audited from 360px mobile to 1920px desktop",
-            "Accessible navigation drawers, reduced-motion respect, and semantic HTML",
-            "Balancing cinematic motion with smooth performance on mobile GPUs"
+            "Building practical familiarity with web structure, styling, and visual layout",
+            "Designing responsive reading experiences across mobile and desktop screens",
+            "Combining structured technical information with clean visual storytelling"
           ]
         }
       };
@@ -4128,7 +4101,7 @@
         if (masthead) masthead.classList.toggle("is-scrolled", y > 24);
 
         let currentId = "hero";
-        let currentChapter = "01 // PORTRAIT";
+        let currentChapter = "01 // PROFILE";
         for (let i = 0; i < sections.length; i++) {
           const rect = sections[i].getBoundingClientRect();
           if (rect.top <= window.innerHeight * 0.45) {
@@ -4204,7 +4177,6 @@
 
       /* =======================================================================
          9. LIGHTWEIGHT THREE.JS 3D VINTAGE BRASS SURVEYING INSTRUMENT
-         Scroll-controlled + Interactive Touch/Mouse Drag + Auto-Pause Offscreen
          ======================================================================= */
       function initVintage3DInstrument() {
         const stage = $("#survey-3d-stage");
@@ -4383,9 +4355,7 @@
       }
 
       /* =======================================================================
-         10. ALIGHT MOTION-INSPIRED NULL-OBJECT MOTION ENGINE (GSAP + SCROLLTRIGGER)
-         Parent Null Objects drive coordinated children (zoom, rotation, parallax,
-         masked reveals & subtle velocity-reactive blur on capable desktop GPUs).
+         10. COORDINATED MOTION ENGINE (GSAP + SCROLLTRIGGER)
          ======================================================================= */
       function initNullObjectMotionEngine() {
         if (prefersReducedMotion || typeof window.gsap === "undefined" || typeof window.ScrollTrigger === "undefined") {
@@ -4398,19 +4368,12 @@
           gsap.registerPlugin(ScrollTrigger);
           ScrollTrigger.config({ ignoreMobileResize: true });
 
-          // -------------------------------------------------------------------
-          // A. SUBTLE VELOCITY-REACTIVE DIRECTIONAL BLUR (DESKTOP FINE POINTER ONLY)
-          // Never runs on Samsung Galaxy M35 / mobile to protect frame rate.
-          // -------------------------------------------------------------------
           const applyVelocityBlur = (el, velocity, maxPx = 2.2) => {
             if (!isFinePointer || isLowPowerDevice || !el) return;
             const blurVal = Math.min(Math.abs(velocity) / 1400, maxPx);
             el.style.filter = blurVal > 0.15 ? `blur(${blurVal.toFixed(2)}px)` : "";
           };
 
-          // -------------------------------------------------------------------
-          // B. SCENE 03 — WORD-BY-WORD KINETIC STATEMENT ILLUMINATION
-          // -------------------------------------------------------------------
           const kineticEl = $("#kinetic-statement");
           if (kineticEl && !kineticEl.dataset.splitDone) {
             kineticEl.dataset.splitDone = "true";
@@ -4458,7 +4421,6 @@
             }
           }
 
-          // Link About Scene scroll directly to Three.js 3D Instrument
           ScrollTrigger.create({
             trigger: "#about",
             start: "top bottom",
@@ -4469,9 +4431,6 @@
             }
           });
 
-          // -------------------------------------------------------------------
-          // C. MASKED EDITORIAL ARTWORK & CONTACT SHEET REVEALS
-          // -------------------------------------------------------------------
           const contactFrame = $("#about-contact-frame");
           const contactImg = $("#about-portrait-img");
           if (contactFrame) {
@@ -4508,7 +4467,6 @@
             );
           }
 
-          // Scenes 05, 06, 08 Masked SVG Plates + Scroll-Drawn Engineering Paths
           $$(".scroll-mask-art").forEach((art) => {
             gsap.fromTo(
               art,
@@ -4562,7 +4520,6 @@
             );
           }
 
-          // Scene 04 Vertical Benchmark Axis
           const eduAxisFill = $("#edu-axis-fill");
           if (eduAxisFill) {
             gsap.fromTo(
@@ -4581,7 +4538,6 @@
             );
           }
 
-          // Editorial Weighted Entrances
           $$(".reveal-editorial").forEach((el) => {
             gsap.fromTo(
               el,
@@ -4600,14 +4556,9 @@
             );
           });
 
-          // -------------------------------------------------------------------
-          // D. RESPONSIVE NULL-OBJECT CAMERA RIGS VIA ScrollTrigger.matchMedia()
-          // Desktop (>= 1024px): Selected Pinned Scenes (Scene 01 + Scene 02)
-          // Mobile (< 1024px): Smooth Touch-Scrubbed Rigs (Zero Pin Hijacking)
-          // -------------------------------------------------------------------
           const mm = gsap.matchMedia();
 
-          // DESKTOP CINEMA (>= 1024px)
+          // DESKTOP (>= 1024px)
           mm.add("(min-width: 1024px)", () => {
             const heroReelFill = $("#hero-reel-fill");
             const heroReelText = $("#hero-reel-text");
@@ -4621,7 +4572,6 @@
             const heroTitle1 = $("#hero-title-1");
             const heroTitle2 = $("#hero-title-2");
 
-            // SCENE 01 NULL OBJECT CONTROLLER (Shared Camera State)
             const heroNull = { zoom: 1.08, tilt: -1.6, panX: 0, reveal: 0 };
 
             const syncHeroChildren = () => {
@@ -4674,14 +4624,14 @@
                   const pct = Math.round(p * 100);
                   const frameNum = pct < 34 ? "01" : pct < 68 ? "02" : "03";
                   if (heroReelFill) heroReelFill.style.transform = `scaleX(${Math.max(0.08, p)})`;
-                  if (heroReelText) heroReelText.textContent = `FRAME ${frameNum} // ${String(pct).padStart(2, "0")}%`;
+                  if (heroReelText) heroReelText.textContent = `${frameNum} / 03 • ${String(pct).padStart(2, "0")}%`;
                   if (heroBeatCaption) {
                     heroBeatCaption.textContent =
                       pct < 34
-                        ? "01 // CAMERA LOCKED ON PORTRAIT"
+                        ? "ASPIRING CIVIL ENGINEER"
                         : pct < 70
-                        ? "02 // OPTICAL CROP & PARALLAX"
-                        : "03 // ENTERING MANIFESTO";
+                        ? "DIPLOMA • 5TH SEMESTER"
+                        : "DUMKA, JHARKHAND";
                   }
                   applyVelocityBlur(heroBgTop, self.getVelocity(), 2.2);
                   applyVelocityBlur(heroBgBottom, self.getVelocity(), 2.2);
@@ -4695,7 +4645,6 @@
               onUpdate: syncHeroChildren
             });
 
-            // SCENE 02 NULL OBJECT CONTROLLER — "Learning. Creating. Becoming."
             const manifestoNull = { p: 0, rot: -14, scale: 0.94 };
             const manifestoOrbit = $("#manifesto-orbit");
             const manifestoRig = $("#manifesto-rig");
@@ -4719,10 +4668,10 @@
               if (manifestoLabel) {
                 manifestoLabel.textContent =
                   p < 0.34
-                    ? "ACT 01 / 03 — LEARNING"
+                    ? "01 / 03 — LEARNING"
                     : p < 0.68
-                    ? "ACT 02 / 03 — CREATING"
-                    : "ACT 03 / 03 — BECOMING";
+                    ? "02 / 03 — CREATING"
+                    : "03 / 03 — BECOMING";
               }
             };
 
@@ -4749,7 +4698,7 @@
             };
           });
 
-          // MOBILE & TABLET TOUCH CINEMA (< 1024px) — Natural Touch Momentum, Zero Pin Trap
+          // MOBILE & TABLET (< 1024px)
           mm.add("(max-width: 1023px)", () => {
             const heroReelFill = $("#hero-reel-fill");
             const heroReelText = $("#hero-reel-text");
@@ -4766,10 +4715,10 @@
                     const pct = Math.round(self.progress * 100);
                     const frameNum = pct < 34 ? "01" : pct < 68 ? "02" : "03";
                     if (heroReelFill) heroReelFill.style.transform = `scaleX(${Math.max(0.08, self.progress)})`;
-                    if (heroReelText) heroReelText.textContent = `FRAME ${frameNum} // ${String(pct).padStart(2, "0")}%`;
+                    if (heroReelText) heroReelText.textContent = `${frameNum} / 03 • ${String(pct).padStart(2, "0")}%`;
                     if (heroBeatCaption) {
                       heroBeatCaption.textContent =
-                        pct < 45 ? "01 // NATURAL PORTRAIT" : "02 // SCROLL TRANSITION";
+                        pct < 45 ? "ASPIRING CIVIL ENGINEER" : "DUMKA, JHARKHAND";
                     }
                   }
                 }
@@ -4780,7 +4729,6 @@
               .to("#hero-bg-top", { xPercent: 9, ease: "none" }, 0)
               .to("#hero-bg-bottom", { xPercent: -9, ease: "none" }, 0);
 
-            // Scene 02 Smooth Scrubbed Acts on Mobile
             const manifestoBar = $("#manifesto-bar-fill");
             const manifestoLabel = $("#manifesto-phase-label");
 
@@ -4796,10 +4744,10 @@
                   if (manifestoLabel) {
                     manifestoLabel.textContent =
                       p < 0.34
-                        ? "ACT 01 / 03 — LEARNING"
+                        ? "01 / 03 — LEARNING"
                         : p < 0.68
-                        ? "ACT 02 / 03 — CREATING"
-                        : "ACT 03 / 03 — BECOMING";
+                        ? "02 / 03 — CREATING"
+                        : "03 / 03 — BECOMING";
                   }
                 }
               }
@@ -4815,7 +4763,7 @@
       }
 
       /* =======================================================================
-         11. CINEMATIC ANALOG FILM LEADER INTRO CURTAIN (FAILSAFE PROTECTED)
+         11. INTRO CURTAIN CONTROLLER
          ======================================================================= */
       function initIntroCurtain(onComplete) {
         const curtain = $("#intro-curtain");
@@ -4864,7 +4812,7 @@
       }
 
       /* =======================================================================
-         12. BOOTSTRAP SEQUENCE (FONT-AWARE SCROLLTRIGGER REFRESH)
+         12. BOOTSTRAP SEQUENCE
          ======================================================================= */
       window.addEventListener("DOMContentLoaded", () => {
         initPortraitImages();
@@ -4894,4 +4842,3 @@
   </script>
 </body>
 </html>
-```
