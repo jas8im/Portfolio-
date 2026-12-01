@@ -8,10 +8,10 @@
   <meta name="color-scheme" content="light" />
   <meta
     name="description"
-    content="Md Jasim Akhatar — Aspiring Civil Engineer & Creative Explorer. Scroll-driven vintage editorial personal portfolio featuring Diploma in Civil Engineering studies and infrastructure internship exposure."
+    content="Md Jasim Akhatar — Aspiring Civil Engineer & Creative Explorer. Scroll-driven vintage editorial personal portfolio featuring Diploma in Civil Engineering studies, L&T Construction and Raneshwar Canal internship exposure, and creative digital experiments."
   />
   <meta name="author" content="Md Jasim Akhatar" />
-  <title>Md Jasim Akhatar — Scroll-Driven Editorial Portfolio</title>
+  <title>Md Jasim Akhatar — Cinematic Editorial Portfolio</title>
 
   <!-- =========================================================================
        EDITORIAL TYPOGRAPHY — Google Fonts with Refined Print Fallbacks
@@ -25,8 +25,8 @@
   />
 
   <!-- =========================================================================
-       CINEMATIC MOTION & 3D ENGINES (Pinned CDNs — Graceful Fallbacks Included)
-       GSAP 3 + ScrollTrigger for Scrubbed Storytelling | Three.js r128 for 3D Instrument
+       MOTION & 3D ENGINES (Pinned CDNs — Full Fallbacks Included)
+       GSAP 3 + ScrollTrigger for Null-Object Choreography | Three.js r128
        ========================================================================= -->
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
@@ -34,8 +34,8 @@
 
   <style>
     /* =========================================================================
-       1. VINTAGE EDITORIAL × ANALOG 35MM FILM DESIGN TOKENS
-       Warm Paper Surfaces, Espresso Ink, Muted Olive & Vintage Burgundy
+       1. VINTAGE EDITORIAL × ANALOG 35MM FILM DESIGN SYSTEM
+       Warm Cream, Aged Paper, Deep Espresso, Muted Olive & Vintage Burgundy
        ========================================================================= */
     :root {
       --cream: #f2ebdd;
@@ -52,12 +52,12 @@
       --rule: rgba(41, 36, 31, 0.16);
       --rule-strong: rgba(41, 36, 31, 0.34);
 
-      --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
-      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-serif: "Cormorant Garamond", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-      --max-w: 1360px;
-      --gutter: clamp(1.1rem, 3.8vw, 3.5rem);
+      --max-w: 1320px;
+      --gutter: clamp(1.1rem, 3.6vw, 3.5rem);
       --nav-h: 66px;
 
       --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
@@ -168,13 +168,13 @@
       top: 1rem;
     }
 
-    /* Subtle Organic 35mm Analog Film Grain */
+    /* Subtle Organic 35mm Film Grain */
     .film-grain {
       position: fixed;
       inset: 0;
       pointer-events: none;
       z-index: var(--z-grain);
-      opacity: 0.044;
+      opacity: 0.042;
       mix-blend-mode: multiply;
       background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='grain'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23grain)'/%3E%3C/svg%3E");
     }
@@ -303,7 +303,7 @@
 
     .intro-curtain__title {
       font-family: var(--font-serif);
-      font-size: clamp(2.1rem, 7vw, 3.6rem);
+      font-size: clamp(2.1rem, 6vw, 3.5rem);
       font-weight: 500;
       line-height: 0.98;
       letter-spacing: -0.02em;
@@ -354,7 +354,8 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      background: rgba(242, 235, 221, 0.88);
+      gap: 1rem;
+      background: rgba(242, 235, 221, 0.9);
       border-bottom: 1px solid transparent;
       backdrop-filter: blur(10px);
       -webkit-backdrop-filter: blur(10px);
@@ -371,40 +372,44 @@
       align-items: center;
       gap: 0.65rem;
       min-height: 44px;
+      flex-shrink: 0;
     }
 
     .masthead__name {
       font-family: var(--font-serif);
-      font-size: 1.32rem;
+      font-size: clamp(1.2rem, 1.5vw, 1.4rem);
       font-weight: 600;
       letter-spacing: -0.01em;
       color: var(--espresso);
+      white-space: nowrap;
     }
 
     .masthead__issue {
       display: none;
       font-family: var(--font-mono);
-      font-size: 0.65rem;
-      letter-spacing: 0.14em;
+      font-size: 0.64rem;
+      letter-spacing: 0.13em;
       text-transform: uppercase;
       color: var(--olive);
+      white-space: nowrap;
     }
 
     .masthead__nav {
       display: none;
       align-items: center;
-      gap: 1.55rem;
+      gap: clamp(0.9rem, 1.4vw, 1.65rem);
       list-style: none;
     }
 
     .masthead__nav a {
       position: relative;
       font-family: var(--font-mono);
-      font-size: 0.7rem;
+      font-size: 0.68rem;
       letter-spacing: 0.12em;
       text-transform: uppercase;
       color: var(--charcoal);
       padding: 0.35rem 0;
+      white-space: nowrap;
       transition: color 0.25s ease;
     }
 
@@ -436,17 +441,19 @@
       display: flex;
       align-items: center;
       gap: 0.85rem;
+      flex-shrink: 0;
     }
 
     .masthead__chapter {
       display: none;
       font-family: var(--font-mono);
-      font-size: 0.66rem;
+      font-size: 0.64rem;
       letter-spacing: 0.13em;
       text-transform: uppercase;
       color: var(--ink-muted);
-      padding: 0.3rem 0.7rem;
+      padding: 0.3rem 0.68rem;
       border: 1px solid var(--rule);
+      white-space: nowrap;
     }
 
     .menu-btn {
@@ -482,7 +489,7 @@
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      padding: calc(var(--nav-h) + 2.2rem) var(--gutter) max(2rem, env(safe-area-inset-bottom));
+      padding: calc(var(--nav-h) + 1.8rem) var(--gutter) max(2rem, env(safe-area-inset-bottom));
       opacity: 0;
       visibility: hidden;
       pointer-events: none;
@@ -507,7 +514,7 @@
       display: flex;
       align-items: baseline;
       justify-content: space-between;
-      padding: 0.85rem 0;
+      padding: 0.72rem 0;
       border-bottom: 1px solid rgba(242, 235, 221, 0.16);
       transition: padding-left 0.3s var(--ease-editorial), color 0.25s ease;
     }
@@ -520,32 +527,32 @@
 
     .mobile-menu__title {
       font-family: var(--font-serif);
-      font-size: clamp(1.85rem, 7vw, 2.6rem);
+      font-size: clamp(1.65rem, 6.2vw, 2.35rem);
       font-weight: 500;
       line-height: 1.05;
     }
 
     .mobile-menu__num {
       font-family: var(--font-mono);
-      font-size: 0.72rem;
+      font-size: 0.7rem;
       letter-spacing: 0.14em;
       color: rgba(242, 235, 221, 0.58);
     }
 
     .mobile-menu__colophon {
-      padding-top: 1.8rem;
+      padding-top: 1.5rem;
       display: flex;
       flex-direction: column;
       gap: 0.3rem;
       font-family: var(--font-mono);
-      font-size: 0.7rem;
+      font-size: 0.68rem;
       letter-spacing: 0.1em;
       text-transform: uppercase;
       color: rgba(242, 235, 221, 0.64);
     }
 
     /* =========================================================================
-       6. SHARED EDITORIAL LAYOUT UTILITIES
+       6. SHARED EDITORIAL LAYOUT UTILITIES (AUDITED 360px -> 1920px)
        ========================================================================= */
     .container {
       width: min(100%, var(--max-w));
@@ -554,7 +561,7 @@
 
     .section {
       position: relative;
-      padding: clamp(4.2rem, 8.5vw, 7.8rem) var(--gutter);
+      padding: clamp(4rem, 7.5vw, 7.2rem) var(--gutter);
       border-top: 1px solid var(--rule);
       scroll-margin-top: var(--nav-h);
     }
@@ -572,8 +579,8 @@
     .section-header {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 1.25rem;
-      margin-bottom: clamp(2.4rem, 5.5vw, 4.2rem);
+      gap: 1.2rem clamp(2rem, 4vw, 4.5rem);
+      margin-bottom: clamp(2.3rem, 5vw, 4rem);
       padding-bottom: 1.35rem;
       border-bottom: 1px solid var(--rule);
     }
@@ -584,13 +591,14 @@
 
     .eyebrow {
       font-family: var(--font-mono);
-      font-size: 0.72rem;
+      font-size: clamp(0.67rem, 0.8vw, 0.74rem);
       letter-spacing: 0.16em;
       text-transform: uppercase;
       color: var(--burgundy);
       display: inline-flex;
       align-items: center;
       gap: 0.65rem;
+      margin-bottom: 0.55rem;
     }
 
     .section--espresso .eyebrow {
@@ -599,17 +607,20 @@
 
     .eyebrow::before {
       content: "";
-      width: 24px;
+      width: 22px;
       height: 1px;
       background: currentColor;
+      flex-shrink: 0;
     }
 
     .section-title {
       font-family: var(--font-serif);
-      font-size: clamp(2.35rem, 6vw, 4.65rem);
+      font-size: clamp(2.15rem, 3.6vw + 1.15rem, 4.35rem);
       font-weight: 500;
-      line-height: 0.98;
-      letter-spacing: -0.025em;
+      line-height: 1.01;
+      letter-spacing: -0.024em;
+      text-wrap: balance;
+      max-width: 18ch;
     }
 
     .section-title em {
@@ -623,28 +634,29 @@
     }
 
     .section-note {
-      font-size: 0.96rem;
+      font-size: clamp(0.92rem, 1.1vw, 1.02rem);
       color: var(--ink-muted);
-      max-width: 44ch;
-      line-height: 1.72;
+      max-width: 46ch;
+      line-height: 1.74;
     }
 
     .section--espresso .section-note {
-      color: rgba(242, 235, 221, 0.72);
+      color: rgba(242, 235, 221, 0.74);
     }
 
     .ed-btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 0.7rem;
+      gap: 0.65rem;
       min-height: 46px;
-      padding: 0.75rem 1.45rem;
+      padding: 0.72rem 1.4rem;
       font-family: var(--font-mono);
-      font-size: 0.72rem;
+      font-size: 0.71rem;
       letter-spacing: 0.14em;
       text-transform: uppercase;
       border: 1px solid var(--espresso);
+      white-space: nowrap;
       transition:
         background-color 0.3s var(--ease-editorial),
         color 0.3s var(--ease-editorial),
@@ -672,13 +684,25 @@
       color: var(--cream);
     }
 
+    .ed-btn--cream {
+      background: transparent;
+      color: var(--cream);
+      border-color: rgba(242, 235, 221, 0.48);
+    }
+
+    .ed-btn--cream:hover {
+      background: var(--cream);
+      color: var(--espresso);
+      border-color: var(--cream);
+    }
+
     .ed-btn:active {
       transform: scale(0.98);
     }
 
     /* =========================================================================
-       7. SCENE 01 — PINNED SCROLL-DRIVEN HERO FILM
-       Portrait scales, crops, repositions & reveals narrative synced to scroll
+       7. SCENE 01 — CINEMATIC PORTRAIT INTRODUCTION (NULL-OBJECT CAMERA RIG)
+       Cleanly balanced at 360px, 390px, 430px, 768px, 1024px, 1366px & 1920px
        ========================================================================= */
     .hero-cinema {
       position: relative;
@@ -689,7 +713,7 @@
     .hero-stage {
       position: relative;
       min-height: 100svh;
-      padding: calc(var(--nav-h) + 0.9rem) var(--gutter) 1.35rem;
+      padding: calc(var(--nav-h) + 0.85rem) var(--gutter) 1.35rem;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -697,7 +721,36 @@
       overflow: hidden;
     }
 
-    /* Top Archival Meta Strip & Live Scroll Film Counter */
+    /* Subtle Editorial Registration Crosshairs */
+    .hero-registration {
+      position: absolute;
+      inset: calc(var(--nav-h) + 1.5rem) var(--gutter) 2.5rem;
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    .hero-registration::before,
+    .hero-registration::after {
+      content: "";
+      position: absolute;
+      width: 14px;
+      height: 14px;
+      border-color: rgba(120, 63, 66, 0.35);
+      border-style: solid;
+    }
+
+    .hero-registration::before {
+      top: 0;
+      left: 0;
+      border-width: 1px 0 0 1px;
+    }
+
+    .hero-registration::after {
+      bottom: 0;
+      right: 0;
+      border-width: 0 1px 1px 0;
+    }
+
     .hero__meta-strip {
       position: relative;
       z-index: 6;
@@ -708,7 +761,7 @@
       justify-content: space-between;
       align-items: center;
       gap: 0.45rem 1.2rem;
-      padding-bottom: 0.75rem;
+      padding-bottom: 0.72rem;
       border-bottom: 1px solid var(--rule);
       font-family: var(--font-mono);
       font-size: 0.65rem;
@@ -745,7 +798,7 @@
       transform: scaleX(0.08);
     }
 
-    /* Monumental Background Ghost Typography (Glides with Scroll) */
+    /* Monumental Background Ghost Typography (Parented to Camera Null) */
     .hero-bg-wordmark {
       position: absolute;
       inset: 0;
@@ -761,22 +814,22 @@
 
     .hero-bg-wordmark__line {
       font-family: var(--font-serif);
-      font-size: clamp(5rem, 17vw, 15.5rem);
+      font-size: clamp(4.6rem, 13.5vw, 13.5rem);
       font-weight: 500;
-      line-height: 0.84;
+      line-height: 0.85;
       letter-spacing: -0.04em;
       text-transform: uppercase;
-      color: rgba(41, 36, 31, 0.055);
+      color: rgba(41, 36, 31, 0.05);
       white-space: nowrap;
       will-change: transform;
     }
 
     .hero-bg-wordmark__line em {
       font-style: italic;
-      color: rgba(120, 63, 66, 0.065);
+      color: rgba(120, 63, 66, 0.06);
     }
 
-    /* Core Interactive Stage Grid */
+    /* Core Choreographed Stage Grid */
     .hero__grid {
       position: relative;
       z-index: 4;
@@ -784,7 +837,7 @@
       margin: auto;
       display: grid;
       grid-template-columns: 1fr;
-      gap: clamp(1.35rem, 3.6vw, 3.4rem);
+      gap: clamp(1.35rem, 3.2vw, 3.8rem);
       align-items: center;
     }
 
@@ -792,14 +845,15 @@
       display: flex;
       flex-direction: column;
       align-items: flex-start;
-      gap: clamp(0.85rem, 2vw, 1.3rem);
+      gap: clamp(0.85rem, 1.6vw, 1.25rem);
       order: 2;
+      min-width: 0;
       will-change: transform, opacity;
     }
 
     .hero__kicker {
       font-family: var(--font-mono);
-      font-size: 0.7rem;
+      font-size: clamp(0.65rem, 0.85vw, 0.74rem);
       letter-spacing: 0.16em;
       text-transform: uppercase;
       color: var(--burgundy);
@@ -816,14 +870,16 @@
       flex-shrink: 0;
     }
 
+    /* Audited Fluid Hero Display Scale: Crisp from 360px -> 1920px */
     .hero__title {
       font-family: var(--font-serif);
-      font-size: clamp(2.85rem, 10.6vw, 7.2rem);
+      font-size: clamp(2.75rem, 4.9vw + 1.35rem, 6.25rem);
       font-weight: 500;
-      line-height: 0.88;
+      line-height: 0.9;
       letter-spacing: -0.03em;
       text-transform: uppercase;
       color: var(--espresso);
+      max-width: 100%;
     }
 
     .hero__title em {
@@ -834,6 +890,12 @@
       letter-spacing: -0.02em;
     }
 
+    .hero-title-line {
+      display: block;
+      overflow: hidden;
+      padding-bottom: 0.04em;
+    }
+
     .hero-title-word {
       display: inline-block;
       will-change: transform, opacity;
@@ -842,9 +904,9 @@
     .hero__tagline {
       font-family: var(--font-serif);
       font-style: italic;
-      font-size: clamp(1.28rem, 3.2vw, 1.98rem);
+      font-size: clamp(1.24rem, 1.5vw + 0.7rem, 1.95rem);
       font-weight: 500;
-      line-height: 1.2;
+      line-height: 1.22;
       color: var(--charcoal);
       padding-left: 0.95rem;
       border-left: 2px solid var(--olive);
@@ -852,10 +914,10 @@
     }
 
     .hero__intro {
-      font-size: clamp(0.92rem, 1.9vw, 1.05rem);
+      font-size: clamp(0.92rem, 1.05vw, 1.04rem);
       color: var(--ink-muted);
       max-width: 46ch;
-      line-height: 1.72;
+      line-height: 1.74;
       will-change: transform, opacity;
     }
 
@@ -863,16 +925,16 @@
       display: flex;
       flex-wrap: wrap;
       gap: 0.75rem;
-      padding-top: 0.2rem;
+      padding-top: 0.25rem;
       will-change: transform, opacity;
     }
 
-    /* Real Portrait Stage — Scales, Crops & Repositions on Scroll */
+    /* Real Portrait Stage — Proportionally Locked 4:5 Analog Plate */
     .hero__portrait-col {
       order: 1;
       position: relative;
       width: 100%;
-      max-width: min(440px, 86vw);
+      max-width: min(410px, 86vw);
       margin-inline: auto;
       will-change: transform;
     }
@@ -880,10 +942,10 @@
     .portrait-plate {
       position: relative;
       background: var(--paper);
-      padding: clamp(0.65rem, 1.8vw, 1.05rem);
+      padding: clamp(0.65rem, 1.4vw, 1rem);
       border: 1px solid var(--rule);
-      box-shadow: 0 26px 64px rgba(41, 36, 31, 0.13);
-      will-change: transform, box-shadow;
+      box-shadow: 0 24px 58px rgba(41, 36, 31, 0.13);
+      will-change: transform;
     }
 
     .portrait-plate__top {
@@ -893,7 +955,7 @@
       gap: 0.5rem;
       margin-bottom: 0.55rem;
       font-family: var(--font-mono);
-      font-size: 0.61rem;
+      font-size: 0.6rem;
       letter-spacing: 0.13em;
       text-transform: uppercase;
       color: var(--olive);
@@ -902,7 +964,6 @@
     .portrait-frame {
       position: relative;
       aspect-ratio: 4 / 5;
-      max-height: 46svh;
       width: 100%;
       overflow: hidden;
       background: var(--paper-deep);
@@ -911,7 +972,7 @@
 
     .portrait-frame__img {
       width: 100%;
-      height: 114%;
+      height: 112%;
       object-fit: cover;
       object-position: 50% 14%;
       filter: contrast(1.03) saturate(0.93) sepia(0.06);
@@ -927,7 +988,7 @@
       box-shadow: inset 0 0 42px rgba(41, 36, 31, 0.14);
     }
 
-    /* Instant Portrait Picker Overlay (Live Preview Fallback) */
+    /* Live Preview Fallback Picker */
     .portrait-fallback {
       display: none;
       position: absolute;
@@ -1033,7 +1094,7 @@
       padding-top: 0.6rem;
       border-top: 1px solid var(--rule);
       font-family: var(--font-mono);
-      font-size: 0.61rem;
+      font-size: 0.6rem;
       letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--ink-muted);
@@ -1048,13 +1109,13 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-top: 0.6rem;
+      margin-top: 0.55rem;
       gap: 0.5rem;
     }
 
     .portrait-plate__beat {
       font-family: var(--font-mono);
-      font-size: 0.6rem;
+      font-size: 0.59rem;
       letter-spacing: 0.12em;
       text-transform: uppercase;
       color: var(--olive);
@@ -1064,11 +1125,12 @@
       display: inline-block;
       background: var(--burgundy);
       color: var(--cream);
-      padding: 0.38rem 0.8rem;
+      padding: 0.36rem 0.76rem;
       font-family: var(--font-mono);
-      font-size: 0.6rem;
+      font-size: 0.59rem;
       letter-spacing: 0.14em;
       text-transform: uppercase;
+      white-space: nowrap;
     }
 
     .hero__footer {
@@ -1076,7 +1138,7 @@
       z-index: 6;
       width: min(100%, var(--max-w));
       margin-inline: auto;
-      padding-top: 0.8rem;
+      padding-top: 0.78rem;
       border-top: 1px solid var(--rule);
       display: flex;
       flex-wrap: wrap;
@@ -1084,7 +1146,7 @@
       align-items: center;
       gap: 0.75rem;
       font-family: var(--font-mono);
-      font-size: 0.66rem;
+      font-size: 0.65rem;
       letter-spacing: 0.13em;
       text-transform: uppercase;
       color: var(--ink-muted);
@@ -1121,41 +1183,176 @@
     }
 
     /* =========================================================================
-       8. SCROLL-SCRUBBED ARCHIVAL PRINT BAND (KINETIC TRANSITION)
+       8. SCENE 02 — "LEARNING. CREATING. BECOMING." TYPOGRAPHY SEQUENCE
+       Alight Motion Null-Object Coordinated Kinetic Act
        ========================================================================= */
-    .print-band {
-      overflow: hidden;
-      border-top: 1px solid var(--rule);
-      border-bottom: 1px solid var(--rule);
+    .manifesto-scene {
+      position: relative;
       background: var(--espresso);
       color: var(--cream);
-      padding: clamp(0.9rem, 2.2vw, 1.35rem) 0;
-      user-select: none;
+      border-top: 1px solid rgba(242, 235, 221, 0.14);
+      overflow: hidden;
+      scroll-margin-top: var(--nav-h);
     }
 
-    .print-band__track {
+    .manifesto-stage {
+      position: relative;
+      min-height: clamp(540px, 92svh, 860px);
+      padding: clamp(3.5rem, 7vw, 5.5rem) var(--gutter);
       display: flex;
-      gap: 2.2rem;
-      white-space: nowrap;
-      will-change: transform;
-      font-family: var(--font-serif);
-      font-size: clamp(1.35rem, 3.2vw, 2.2rem);
-      font-style: italic;
-      letter-spacing: 0.01em;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
     }
 
-    .print-band__track span.mono-sep {
+    /* Decorative Survey Horizon Ring Driven by Scene 02 Null Controller */
+    .manifesto-orbit {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: clamp(280px, 46vw, 620px);
+      height: clamp(280px, 46vw, 620px);
+      border-radius: 50%;
+      border: 1px solid rgba(242, 235, 221, 0.1);
+      transform: translate(-50%, -50%);
+      pointer-events: none;
+      will-change: transform;
+    }
+
+    .manifesto-orbit::before {
+      content: "";
+      position: absolute;
+      inset: 14%;
+      border-radius: 50%;
+      border: 1px dashed rgba(214, 182, 152, 0.18);
+    }
+
+    .manifesto-orbit::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: -12%;
+      right: -12%;
+      height: 1px;
+      background: rgba(242, 235, 221, 0.08);
+    }
+
+    .manifesto-head {
+      position: relative;
+      z-index: 3;
+      width: min(100%, var(--max-w));
+      margin-inline: auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid rgba(242, 235, 221, 0.16);
       font-family: var(--font-mono);
-      font-style: normal;
-      font-size: 0.72rem;
-      letter-spacing: 0.18em;
+      font-size: 0.66rem;
+      letter-spacing: 0.16em;
       text-transform: uppercase;
+      color: rgba(242, 235, 221, 0.68);
+    }
+
+    .manifesto-head strong {
       color: #d6b698;
-      align-self: center;
+      font-weight: 500;
+    }
+
+    .manifesto-rig {
+      position: relative;
+      z-index: 3;
+      width: min(100%, var(--max-w));
+      margin: auto;
+      padding: clamp(2rem, 5vw, 3.5rem) 0;
+      display: flex;
+      flex-direction: column;
+      gap: clamp(1.25rem, 3vw, 2.2rem);
+      will-change: transform;
+    }
+
+    .manifesto-act {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.4rem 2rem;
+      align-items: baseline;
+      padding-bottom: clamp(1rem, 2.2vw, 1.6rem);
+      border-bottom: 1px solid rgba(242, 235, 221, 0.12);
+      will-change: transform, opacity;
+    }
+
+    .manifesto-act:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .manifesto-act__idx {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.16em;
+      color: #d6b698;
+    }
+
+    .manifesto-act__word {
+      font-family: var(--font-serif);
+      font-size: clamp(2.8rem, 6.2vw + 0.8rem, 6.6rem);
+      font-weight: 500;
+      line-height: 0.92;
+      letter-spacing: -0.03em;
+      color: var(--cream);
+    }
+
+    .manifesto-act__word em {
+      font-style: italic;
+      color: #d6b698;
+      font-weight: 400;
+    }
+
+    .manifesto-act__sub {
+      font-size: clamp(0.88rem, 1.05vw, 0.98rem);
+      color: rgba(242, 235, 221, 0.72);
+      max-width: 38ch;
+      line-height: 1.65;
+    }
+
+    .manifesto-foot {
+      position: relative;
+      z-index: 3;
+      width: min(100%, var(--max-w));
+      margin-inline: auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      padding-top: 1rem;
+      border-top: 1px solid rgba(242, 235, 221, 0.16);
+      font-family: var(--font-mono);
+      font-size: 0.65rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: rgba(242, 235, 221, 0.6);
+    }
+
+    .manifesto-bar {
+      width: min(180px, 42vw);
+      height: 2px;
+      background: rgba(242, 235, 221, 0.16);
+      overflow: hidden;
+    }
+
+    .manifesto-bar__fill {
+      width: 100%;
+      height: 100%;
+      background: #d6b698;
+      transform-origin: left center;
+      transform: scaleX(0.15);
     }
 
     /* =========================================================================
-       9. SCENE 02 — ABOUT (KINETIC WORD-BY-WORD STORYTELLING + THREE.JS 3D INSTRUMENT)
+       9. SCENE 03 — ABOUT ME & ENGINEERING JOURNEY (+ THREE.JS 3D INSTRUMENT)
        ========================================================================= */
     .about-grid {
       display: grid;
@@ -1166,18 +1363,18 @@
 
     .kinetic-statement {
       font-family: var(--font-serif);
-      font-size: clamp(1.9rem, 4.4vw, 3.25rem);
+      font-size: clamp(1.75rem, 2.8vw + 0.9rem, 3.05rem);
       font-weight: 500;
-      line-height: 1.14;
+      line-height: 1.18;
       letter-spacing: -0.02em;
       color: var(--espresso);
-      margin-bottom: 2rem;
+      margin-bottom: 1.9rem;
+      max-width: 28ch;
     }
 
     .kinetic-statement .k-word {
       display: inline-block;
       margin-right: 0.22em;
-      transition: color 0.25s ease;
     }
 
     .kinetic-statement em {
@@ -1189,18 +1386,18 @@
       display: flex;
       flex-direction: column;
       gap: 1.25rem;
-      font-size: 1.01rem;
+      font-size: clamp(0.96rem, 1.05vw, 1.04rem);
       color: var(--charcoal);
       line-height: 1.82;
-      max-width: 58ch;
+      max-width: 56ch;
     }
 
     .about-body p:first-child::first-letter {
       font-family: var(--font-serif);
-      font-size: 3.7rem;
+      font-size: 3.6rem;
       line-height: 0.82;
       float: left;
-      padding: 0.15rem 0.65rem 0 0;
+      padding: 0.15rem 0.62rem 0 0;
       color: var(--burgundy);
       font-weight: 600;
     }
@@ -1208,10 +1405,10 @@
     .about-aside {
       display: flex;
       flex-direction: column;
-      gap: 1.55rem;
+      gap: 1.5rem;
     }
 
-    /* Genuine Three.js 3D Vintage Brass Surveying Astrolabe Stage */
+    /* Genuine Lightweight Three.js 3D Vintage Brass Surveying Instrument */
     .instrument-plate {
       background: var(--cream);
       border: 1px solid var(--rule-strong);
@@ -1225,7 +1422,7 @@
       gap: 0.5rem;
       margin-bottom: 0.6rem;
       font-family: var(--font-mono);
-      font-size: 0.63rem;
+      font-size: 0.62rem;
       letter-spacing: 0.13em;
       text-transform: uppercase;
       color: var(--olive);
@@ -1272,7 +1469,7 @@
       align-items: center;
       gap: 0.5rem;
       font-family: var(--font-mono);
-      font-size: 0.62rem;
+      font-size: 0.61rem;
       letter-spacing: 0.11em;
       text-transform: uppercase;
       color: var(--ink-muted);
@@ -1283,7 +1480,6 @@
       font-variant-numeric: tabular-nums;
     }
 
-    /* Contact Print 01B (Masked Scroll Reveal) */
     .contact-print {
       background: var(--cream);
       border: 1px solid var(--rule);
@@ -1316,7 +1512,7 @@
       display: flex;
       justify-content: space-between;
       font-family: var(--font-mono);
-      font-size: 0.64rem;
+      font-size: 0.63rem;
       letter-spacing: 0.12em;
       text-transform: uppercase;
       color: var(--ink-muted);
@@ -1331,14 +1527,14 @@
       justify-content: space-between;
       align-items: baseline;
       gap: 1rem;
-      padding: 0.8rem 0;
+      padding: 0.78rem 0;
       border-bottom: 1px solid var(--rule);
       font-size: 0.9rem;
     }
 
     .dossier-row dt {
       font-family: var(--font-mono);
-      font-size: 0.68rem;
+      font-size: 0.67rem;
       letter-spacing: 0.13em;
       text-transform: uppercase;
       color: var(--olive);
@@ -1352,7 +1548,7 @@
     }
 
     /* =========================================================================
-       10. SECTION 03 — EDUCATION (SCROLL-DRAWN BENCHMARK LEDGER)
+       10. SCENE 04 — EDUCATION (SCROLL-DRAWN BENCHMARK LEDGER)
        ========================================================================= */
     .edu-wrap {
       position: relative;
@@ -1383,8 +1579,8 @@
     .edu-entry {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 1rem 2.5rem;
-      padding: clamp(1.8rem, 4vw, 2.8rem) 0;
+      gap: 1rem clamp(1.5rem, 3vw, 3rem);
+      padding: clamp(1.8rem, 3.8vw, 2.7rem) 0;
       border-bottom: 1px solid var(--rule);
       position: relative;
     }
@@ -1393,7 +1589,7 @@
       content: "";
       position: absolute;
       left: calc(clamp(1.2rem, 3vw, 2.4rem) * -1 - 4px);
-      top: clamp(2.1rem, 4.3vw, 3.1rem);
+      top: clamp(2.1rem, 4.1vw, 3rem);
       width: 9px;
       height: 9px;
       border-radius: 50%;
@@ -1403,138 +1599,176 @@
 
     .edu-entry__period {
       font-family: var(--font-mono);
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       letter-spacing: 0.13em;
       text-transform: uppercase;
       color: var(--burgundy);
       display: flex;
       flex-direction: column;
-      gap: 0.35rem;
+      gap: 0.32rem;
     }
 
     .edu-entry__status {
-      font-size: 0.66rem;
+      font-size: 0.65rem;
       color: var(--olive);
     }
 
     .edu-entry__degree {
       font-family: var(--font-serif);
-      font-size: clamp(1.75rem, 3.8vw, 2.55rem);
+      font-size: clamp(1.65rem, 2.4vw + 0.85rem, 2.5rem);
       font-weight: 600;
       line-height: 1.08;
       letter-spacing: -0.02em;
-      margin-bottom: 0.5rem;
+      margin-bottom: 0.45rem;
     }
 
     .edu-entry__inst {
-      font-size: 1rem;
+      font-size: 0.98rem;
       font-weight: 500;
       color: var(--charcoal);
-      margin-bottom: 0.7rem;
+      margin-bottom: 0.65rem;
     }
 
     .edu-entry__desc {
-      font-size: 0.94rem;
+      font-size: 0.93rem;
       color: var(--ink-muted);
       max-width: 56ch;
-      line-height: 1.7;
+      line-height: 1.72;
     }
 
     .edu-entry__metric {
       align-self: start;
       justify-self: start;
-      padding: 0.65rem 1rem;
+      padding: 0.62rem 1rem;
       border: 1px solid var(--rule-strong);
       background: var(--paper);
       font-family: var(--font-mono);
-      font-size: 0.72rem;
+      font-size: 0.7rem;
       letter-spacing: 0.12em;
       text-transform: uppercase;
       color: var(--espresso);
+      white-space: nowrap;
     }
 
     /* =========================================================================
-       11. SECTION 04 — EXPERIENCE / INTERNSHIPS (EDITORIAL FIELD DOSSIERS)
+       11. SCENES 05 & 06 — DEDICATED VISUAL INTERNSHIP STORY CHAPTERS
+       L&T Construction (Scene 05) & Raneshwar Main Canal (Scene 06)
        ========================================================================= */
-    .exp-stack {
-      display: flex;
-      flex-direction: column;
-      gap: clamp(2.2rem, 5vw, 3.8rem);
-    }
-
-    .exp-dossier {
-      background: var(--cream);
-      border: 1px solid var(--rule);
-      padding: clamp(1.45rem, 4vw, 2.7rem);
+    .story-spread {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 1.6rem 3rem;
-      transition: border-color 0.35s ease;
+      gap: clamp(2rem, 4.5vw, 4.2rem);
+      align-items: start;
     }
 
-    .exp-dossier:hover {
-      border-color: var(--rule-strong);
+    .story-plate {
+      background: var(--cream);
+      border: 1px solid var(--rule-strong);
+      padding: clamp(0.65rem, 1.5vw, 0.9rem);
+      cursor: pointer;
     }
 
-    .exp-dossier__top {
+    .section--cream-card .story-plate {
+      background: var(--paper);
+    }
+
+    .story-plate__art {
+      aspect-ratio: 16 / 11;
+      overflow: hidden;
+      position: relative;
+      background: #241f1b;
+      will-change: clip-path;
+    }
+
+    .story-plate__art svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+      will-change: transform;
+      transition: transform 0.85s var(--ease-silk);
+    }
+
+    .story-plate:hover .story-plate__art svg {
+      transform: scale(1.035);
+    }
+
+    .story-plate__meta {
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
       align-items: center;
-      gap: 0.7rem;
-      padding-bottom: 1rem;
-      border-bottom: 1px solid var(--rule);
+      gap: 0.45rem;
+      margin-top: 0.65rem;
+      font-family: var(--font-mono);
+      font-size: 0.62rem;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
     }
 
-    .exp-dossier__badge {
+    .story-body {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 1.15rem;
+      min-width: 0;
+    }
+
+    .story-badges {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.55rem 0.9rem;
+    }
+
+    .story-role-badge {
       font-family: var(--font-mono);
-      font-size: 0.68rem;
+      font-size: 0.66rem;
       letter-spacing: 0.14em;
       text-transform: uppercase;
       color: var(--burgundy);
-      padding: 0.28rem 0.68rem;
+      padding: 0.3rem 0.68rem;
       background: var(--burgundy-soft);
-      border: 1px solid rgba(120, 63, 66, 0.25);
+      border: 1px solid rgba(120, 63, 66, 0.28);
     }
 
-    .exp-dossier__dates {
+    .story-dates {
       font-family: var(--font-mono);
-      font-size: 0.72rem;
-      letter-spacing: 0.11em;
+      font-size: 0.7rem;
+      letter-spacing: 0.12em;
       text-transform: uppercase;
       color: var(--olive);
     }
 
-    .exp-dossier__org {
+    .story-org {
       font-family: var(--font-mono);
-      font-size: 0.75rem;
-      letter-spacing: 0.15em;
+      font-size: 0.73rem;
+      letter-spacing: 0.14em;
       text-transform: uppercase;
       color: var(--ink-muted);
-      margin-bottom: 0.45rem;
     }
 
-    .exp-dossier__title {
+    .story-title {
       font-family: var(--font-serif);
-      font-size: clamp(1.85rem, 4.1vw, 2.9rem);
+      font-size: clamp(1.9rem, 2.8vw + 0.95rem, 3.15rem);
       font-weight: 600;
-      line-height: 1.04;
+      line-height: 1.03;
       letter-spacing: -0.02em;
-      margin-bottom: 0.9rem;
+      text-wrap: balance;
     }
 
-    .exp-dossier__summary {
-      font-size: 0.96rem;
+    .story-summary {
+      font-size: clamp(0.94rem, 1.02vw, 1rem);
       color: var(--charcoal);
-      line-height: 1.75;
-      max-width: 58ch;
-      margin-bottom: 1.35rem;
+      line-height: 1.76;
+      max-width: 54ch;
     }
 
     .exp-metrics {
+      width: 100%;
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
-      gap: 0.75rem;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.85rem 1.15rem;
       padding: 1.1rem 0;
       border-top: 1px solid var(--rule);
       border-bottom: 1px solid var(--rule);
@@ -1543,34 +1777,60 @@
     .exp-metric {
       display: flex;
       flex-direction: column;
-      gap: 0.2rem;
+      gap: 0.18rem;
     }
 
     .exp-metric__val {
       font-family: var(--font-serif);
-      font-size: 1.65rem;
+      font-size: clamp(1.45rem, 2vw, 1.85rem);
       font-weight: 600;
-      line-height: 1.05;
+      line-height: 1.06;
       color: var(--espresso);
     }
 
     .exp-metric__label {
       font-family: var(--font-mono);
-      font-size: 0.64rem;
+      font-size: 0.62rem;
       letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--ink-muted);
     }
 
+    /* Sequential Canal Field Stages Strip */
+    .stage-sequence {
+      width: 100%;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+
+    .stage-chip {
+      font-family: var(--font-mono);
+      font-size: 0.63rem;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--charcoal);
+      padding: 0.3rem 0.62rem;
+      border: 1px solid var(--rule);
+      background: var(--paper);
+    }
+
+    .story-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.85rem 1.35rem;
+      width: 100%;
+    }
+
     .exp-notes-toggle {
       display: inline-flex;
       align-items: center;
-      gap: 0.6rem;
-      margin-top: 1.15rem;
+      gap: 0.55rem;
       min-height: 44px;
-      padding: 0.5rem 0;
+      padding: 0.4rem 0;
       font-family: var(--font-mono);
-      font-size: 0.72rem;
+      font-size: 0.7rem;
       letter-spacing: 0.14em;
       text-transform: uppercase;
       color: var(--burgundy);
@@ -1584,6 +1844,7 @@
     }
 
     .exp-notes-panel {
+      width: 100%;
       display: grid;
       grid-template-rows: 0fr;
       transition: grid-template-rows 0.45s var(--ease-editorial);
@@ -1599,17 +1860,18 @@
 
     .exp-notes-list {
       list-style: none;
-      padding-top: 1.2rem;
+      padding-top: 0.9rem;
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 0.65rem 1.4rem;
+      grid-template-columns: 1fr;
+      gap: 0.55rem;
     }
 
     .exp-notes-list li {
       position: relative;
       padding-left: 1.15rem;
-      font-size: 0.91rem;
+      font-size: 0.9rem;
       color: var(--charcoal);
+      line-height: 1.6;
     }
 
     .exp-notes-list li::before {
@@ -1620,7 +1882,7 @@
     }
 
     /* =========================================================================
-       12. SECTION 05 — TECHNICAL SKILLS (SWISS TYPOGRAPHIC INDEX)
+       12. SCENE 07 — TECHNICAL SKILLS (HONEST SWISS TYPOGRAPHIC INDEX)
        ========================================================================= */
     .skills-index {
       border-top: 1px solid var(--rule-strong);
@@ -1630,15 +1892,15 @@
       position: relative;
       display: grid;
       grid-template-columns: auto 1fr;
-      gap: 0.5rem 1.4rem;
+      gap: 0.45rem 1.35rem;
       align-items: baseline;
-      padding: clamp(1.2rem, 2.8vw, 1.7rem) 0.4rem;
+      padding: clamp(1.15rem, 2.4vw, 1.6rem) 0.4rem;
       border-bottom: 1px solid var(--rule);
       transition: background-color 0.3s ease, padding-left 0.35s var(--ease-editorial);
     }
 
     .skill-row:hover {
-      background-color: var(--paper);
+      background-color: var(--cream);
       padding-left: 1rem;
     }
 
@@ -1651,7 +1913,7 @@
 
     .skill-row__name {
       font-family: var(--font-serif);
-      font-size: clamp(1.55rem, 3.6vw, 2.35rem);
+      font-size: clamp(1.5rem, 2.3vw + 0.75rem, 2.3rem);
       font-weight: 500;
       line-height: 1.08;
       color: var(--espresso);
@@ -1662,6 +1924,7 @@
       font-size: 0.9rem;
       color: var(--ink-muted);
       max-width: 48ch;
+      line-height: 1.65;
     }
 
     .skill-row__level {
@@ -1669,249 +1932,102 @@
       justify-self: start;
       margin-top: 0.35rem;
       font-family: var(--font-mono);
-      font-size: 0.68rem;
+      font-size: 0.67rem;
       letter-spacing: 0.14em;
       text-transform: uppercase;
       padding: 0.3rem 0.7rem;
       border: 1px solid var(--rule-strong);
       color: var(--burgundy);
       background: var(--cream);
+      white-space: nowrap;
     }
 
     /* =========================================================================
-       13. SCENE 03 — PINNED SCROLL-DRIVEN PROJECT FILMSTRIP REEL
-       Desktop: Full-screen pinned masked cross-wipes controlled by scroll.
-       Mobile / Reduced-Motion: Effortless stacked masked editorial plates.
+       13. SCENE 08 — CREATIVE INTERESTS & PERSONAL PROJECTS (DARK ESPRESSO SPREAD)
        ========================================================================= */
-    .projects-section {
-      padding: 0;
-      border-top: 1px solid var(--rule);
-      background: var(--paper);
-      scroll-margin-top: var(--nav-h);
-    }
-
-    .reel-shell {
-      position: relative;
-      width: 100%;
-    }
-
-    .reel-stage {
-      position: relative;
-      width: 100%;
-      padding: clamp(3.5rem, 7vw, 5.2rem) var(--gutter) clamp(3.5rem, 7vw, 5rem);
-    }
-
-    .reel-topbar {
-      width: min(100%, var(--max-w));
-      margin-inline: auto;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: flex-end;
-      gap: 1rem 2rem;
-      padding-bottom: 1.25rem;
-      margin-bottom: clamp(1.8rem, 4vw, 2.6rem);
-      border-bottom: 1px solid var(--rule);
-    }
-
-    .reel-nav-pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.45rem;
-    }
-
-    .reel-pill {
-      min-height: 38px;
-      padding: 0.38rem 0.78rem;
-      border: 1px solid var(--rule-strong);
-      font-family: var(--font-mono);
-      font-size: 0.65rem;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--charcoal);
-      background: var(--cream);
-      transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
-    }
-
-    .reel-pill.is-active,
-    .reel-pill:hover {
-      background: var(--espresso);
-      color: var(--cream);
-      border-color: var(--espresso);
-    }
-
-    .reel-progress-bar {
-      width: min(100%, var(--max-w));
-      margin: 0 auto clamp(1.8rem, 3.5vw, 2.4rem);
-      height: 2px;
-      background: var(--rule);
-      position: relative;
-      overflow: hidden;
-    }
-
-    .reel-progress-bar__fill {
-      position: absolute;
-      inset: 0;
-      background: var(--burgundy);
-      transform-origin: left center;
-      transform: scaleX(0.33);
-    }
-
-    /* Stacked Editorial Plates (Default & Mobile-Friendly) */
-    .reel-slides {
-      width: min(100%, var(--max-w));
-      margin-inline: auto;
-      display: flex;
-      flex-direction: column;
-      gap: clamp(3rem, 7vw, 5rem);
-      position: relative;
-    }
-
-    .reel-slide {
+    .creative-lab-card {
       display: grid;
       grid-template-columns: 1fr;
-      gap: clamp(1.5rem, 3.8vw, 3.5rem);
+      gap: clamp(1.8rem, 4vw, 3.8rem);
       align-items: center;
-      padding-bottom: clamp(2.2rem, 5vw, 3.2rem);
-      border-bottom: 1px solid var(--rule);
+      padding: clamp(1.4rem, 3.2vw, 2.4rem);
+      border: 1px solid rgba(242, 235, 221, 0.18);
+      background: rgba(242, 235, 221, 0.03);
+      margin-bottom: clamp(2.8rem, 6vw, 4.5rem);
     }
 
-    .reel-slide:last-child {
-      border-bottom: none;
-      padding-bottom: 0;
-    }
-
-    .project-plate__media {
-      position: relative;
-      background: var(--cream);
-      border: 1px solid var(--rule);
-      padding: 0.75rem;
-      overflow: hidden;
+    .creative-lab-card__media {
+      border: 1px solid rgba(242, 235, 221, 0.2);
+      padding: 0.65rem;
+      background: rgba(242, 235, 221, 0.04);
       cursor: pointer;
     }
 
-    .project-plate__art {
-      aspect-ratio: 16 / 11;
+    .creative-lab-card__art {
+      aspect-ratio: 16 / 10;
       overflow: hidden;
-      position: relative;
-      background: #231f1b;
       will-change: clip-path;
     }
 
-    .project-plate__art svg {
+    .creative-lab-card__art svg {
       width: 100%;
       height: 100%;
       display: block;
-      will-change: transform;
-      transition: transform 0.85s var(--ease-silk);
+      transition: transform 0.8s var(--ease-silk);
     }
 
-    .project-plate__media:hover .project-plate__art svg {
+    .creative-lab-card__media:hover .creative-lab-card__art svg {
       transform: scale(1.04);
     }
 
-    .project-plate__frame-meta {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-top: 0.6rem;
-      font-family: var(--font-mono);
-      font-size: 0.64rem;
-      letter-spacing: 0.13em;
-      text-transform: uppercase;
-      color: var(--ink-muted);
-    }
-
-    .project-plate__content {
+    .creative-lab-card__content {
       display: flex;
       flex-direction: column;
       align-items: flex-start;
-      gap: 0.95rem;
+      gap: 1rem;
     }
 
-    .project-plate__role {
+    .creative-lab-card__badge {
       font-family: var(--font-mono);
-      font-size: 0.67rem;
-      letter-spacing: 0.14em;
+      font-size: 0.65rem;
+      letter-spacing: 0.15em;
       text-transform: uppercase;
-      color: var(--burgundy);
+      color: #d6b698;
       padding: 0.28rem 0.65rem;
-      border: 1px solid rgba(120, 63, 66, 0.3);
-      background: var(--burgundy-soft);
+      border: 1px solid rgba(214, 182, 152, 0.36);
     }
 
-    .project-plate__title {
+    .creative-lab-card__title {
       font-family: var(--font-serif);
-      font-size: clamp(1.95rem, 4.2vw, 3.15rem);
+      font-size: clamp(1.85rem, 2.8vw + 0.85rem, 3rem);
       font-weight: 500;
-      line-height: 1.02;
-      letter-spacing: -0.02em;
+      line-height: 1.04;
+      color: var(--cream);
     }
 
-    .project-plate__date {
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--olive);
-    }
-
-    .project-plate__excerpt {
+    .creative-lab-card__text {
       font-size: 0.95rem;
-      color: var(--charcoal);
-      line-height: 1.74;
+      color: rgba(242, 235, 221, 0.76);
+      line-height: 1.75;
       max-width: 50ch;
     }
 
-    .project-plate__specs {
+    .creative-lab-card__tags {
       display: flex;
       flex-wrap: wrap;
       gap: 0.45rem;
     }
 
-    .spec-tag {
+    .dark-tag {
       font-family: var(--font-mono);
-      font-size: 0.65rem;
-      letter-spacing: 0.08em;
+      font-size: 0.63rem;
+      letter-spacing: 0.1em;
       text-transform: uppercase;
-      color: var(--charcoal);
+      color: rgba(242, 235, 221, 0.82);
       padding: 0.28rem 0.58rem;
-      border: 1px solid var(--rule);
-      background: var(--cream);
+      border: 1px solid rgba(242, 235, 221, 0.2);
     }
 
-    /* Pinned Cinema Mode for Desktop (>= 1024px when ScrollTrigger activates) */
-    .reel-stage.is-pinned-mode {
-      min-height: 100svh;
-      padding-top: calc(var(--nav-h) + 1.4rem);
-      padding-bottom: 1.8rem;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-    }
-
-    .reel-stage.is-pinned-mode .reel-slides {
-      display: block;
-      height: clamp(410px, 60svh, 540px);
-    }
-
-    .reel-stage.is-pinned-mode .reel-slide {
-      position: absolute;
-      inset: 0;
-      grid-template-columns: 1.08fr 0.92fr;
-      padding-bottom: 0;
-      border-bottom: none;
-      background: var(--paper);
-      pointer-events: none;
-    }
-
-    .reel-stage.is-pinned-mode .reel-slide.is-front {
-      pointer-events: auto;
-    }
-
-    /* =========================================================================
-       14. SECTION 07 — PERSONAL INTERESTS (DARK ESPRESSO EDITORIAL INTERLUDE)
-       ========================================================================= */
     .interests-grid {
       display: grid;
       grid-template-columns: 1fr;
@@ -1919,11 +2035,11 @@
     }
 
     .interest-item {
-      padding: clamp(1.6rem, 3.6vw, 2.4rem) 0;
+      padding: clamp(1.45rem, 3vw, 2.2rem) 0;
       border-bottom: 1px solid rgba(242, 235, 221, 0.16);
       display: grid;
       grid-template-columns: 1fr;
-      gap: 0.75rem 2rem;
+      gap: 0.65rem 2rem;
       align-items: baseline;
     }
 
@@ -1936,9 +2052,9 @@
 
     .interest-item__title {
       font-family: var(--font-serif);
-      font-size: clamp(1.75rem, 4vw, 2.7rem);
+      font-size: clamp(1.65rem, 2.6vw + 0.8rem, 2.55rem);
       font-weight: 500;
-      line-height: 1.05;
+      line-height: 1.06;
       color: var(--cream);
     }
 
@@ -1950,22 +2066,24 @@
     }
 
     /* =========================================================================
-       15. SECTION 08 — CONTACT & COLOPHON
+       14. SCENE 09 — SOCIAL LINKS & CINEMATIC CLOSING
+       Functional Email, Instagram (@ja88i.m) & GitHub (jas8im) with Animated Icons
        ========================================================================= */
     .contact-layout {
       display: grid;
       grid-template-columns: 1fr;
       gap: clamp(2.4rem, 5vw, 4.5rem);
-      align-items: end;
+      align-items: start;
     }
 
     .contact-headline {
       font-family: var(--font-serif);
-      font-size: clamp(2.6rem, 7.6vw, 5.6rem);
+      font-size: clamp(2.45rem, 4.8vw + 1rem, 5.2rem);
       font-weight: 500;
       line-height: 0.96;
       letter-spacing: -0.03em;
-      margin-bottom: 1.4rem;
+      margin-bottom: 1.3rem;
+      text-wrap: balance;
     }
 
     .contact-headline em {
@@ -1974,63 +2092,169 @@
     }
 
     .contact-lead {
-      font-size: 1rem;
+      font-size: clamp(0.95rem, 1.05vw, 1.04rem);
       color: var(--ink-muted);
-      max-width: 48ch;
-      line-height: 1.75;
+      max-width: 46ch;
+      line-height: 1.76;
+      margin-bottom: 1.8rem;
     }
 
-    .contact-channels {
-      border-top: 1px solid var(--rule-strong);
+    .contact-signature {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--olive);
+      padding-top: 1.15rem;
+      border-top: 1px solid var(--rule);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1.4rem;
     }
 
-    .channel-row {
+    /* Premium Animated Social & Email Channel Cards */
+    .social-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .social-card {
+      position: relative;
+      background: var(--paper);
+      border: 1px solid var(--rule-strong);
+      padding: clamp(1.1rem, 2.4vw, 1.45rem) clamp(1.15rem, 2.6vw, 1.6rem);
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 0.85rem;
-      padding: 1.25rem 0;
-      border-bottom: 1px solid var(--rule);
+      gap: 1rem;
+      overflow: hidden;
+      transition:
+        border-color 0.35s var(--ease-editorial),
+        transform 0.35s var(--ease-editorial),
+        background-color 0.35s ease,
+        box-shadow 0.35s ease;
     }
 
-    .channel-row__meta {
+    .social-card::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 3px;
+      background: var(--burgundy);
+      transform: scaleY(0);
+      transform-origin: bottom center;
+      transition: transform 0.4s var(--ease-editorial);
+    }
+
+    .social-card:hover {
+      border-color: var(--espresso);
+      background: var(--cream);
+      transform: translateY(-2px);
+      box-shadow: 0 16px 36px rgba(41, 36, 31, 0.08);
+    }
+
+    .social-card:hover::before {
+      transform: scaleY(1);
+      transform-origin: top center;
+    }
+
+    .social-card__main {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      min-width: 0;
+      flex: 1 1 210px;
+    }
+
+    .social-icon-box {
+      width: 48px;
+      height: 48px;
+      flex-shrink: 0;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--rule-strong);
+      background: var(--cream);
+      color: var(--espresso);
+      transition:
+        background-color 0.35s var(--ease-editorial),
+        color 0.35s ease,
+        border-color 0.35s ease,
+        transform 0.45s var(--ease-editorial);
+    }
+
+    .social-icon-box svg {
+      width: 21px;
+      height: 21px;
+      transition: transform 0.45s var(--ease-editorial);
+    }
+
+    .social-card:hover .social-icon-box {
+      background: var(--espresso);
+      color: var(--cream);
+      border-color: var(--espresso);
+      transform: rotate(-6deg) scale(1.04);
+    }
+
+    .social-card:hover .social-icon-box svg {
+      transform: rotate(6deg) scale(1.08);
+    }
+
+    .social-card__info {
       display: flex;
       flex-direction: column;
-      gap: 0.2rem;
+      gap: 0.15rem;
+      min-width: 0;
     }
 
-    .channel-row__label {
+    .social-card__label {
       font-family: var(--font-mono);
-      font-size: 0.67rem;
-      letter-spacing: 0.14em;
+      font-size: 0.64rem;
+      letter-spacing: 0.15em;
       text-transform: uppercase;
       color: var(--olive);
     }
 
-    .channel-row__value {
+    .social-card__handle {
       font-family: var(--font-serif);
-      font-size: clamp(1.35rem, 3.2vw, 1.85rem);
-      font-weight: 500;
+      font-size: clamp(1.32rem, 2.2vw, 1.75rem);
+      font-weight: 600;
+      line-height: 1.1;
       color: var(--espresso);
       word-break: break-word;
     }
 
-    .channel-row__actions {
+    .social-card__url {
+      font-family: var(--font-mono);
+      font-size: 0.62rem;
+      letter-spacing: 0.05em;
+      color: var(--ink-muted);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .social-card__actions {
       display: flex;
       align-items: center;
       gap: 0.55rem;
+      flex-shrink: 0;
     }
 
     .channel-pill {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      min-height: 40px;
-      padding: 0.45rem 0.95rem;
+      gap: 0.45rem;
+      min-height: 42px;
+      padding: 0.48rem 0.98rem;
       border: 1px solid var(--rule-strong);
+      background: var(--cream);
       font-family: var(--font-mono);
-      font-size: 0.68rem;
+      font-size: 0.67rem;
       letter-spacing: 0.12em;
       text-transform: uppercase;
       color: var(--espresso);
@@ -2043,13 +2267,29 @@
       border-color: var(--espresso);
     }
 
-    .channel-pill--muted {
-      color: var(--ink-muted);
-      border-style: dashed;
+    .channel-pill--accent {
+      background: var(--espresso);
+      color: var(--cream);
+      border-color: var(--espresso);
     }
 
+    .channel-pill--accent:hover {
+      background: var(--burgundy);
+      border-color: var(--burgundy);
+    }
+
+    .channel-pill .arrow-shift {
+      display: inline-block;
+      transition: transform 0.3s var(--ease-editorial);
+    }
+
+    .channel-pill:hover .arrow-shift {
+      transform: translate(2px, -2px);
+    }
+
+    /* Footer Colophon */
     .colophon {
-      padding: 2.2rem var(--gutter) max(2.4rem, env(safe-area-inset-bottom));
+      padding: 2.1rem var(--gutter) max(2.3rem, env(safe-area-inset-bottom));
       border-top: 1px solid var(--rule);
       background: var(--paper);
     }
@@ -2063,10 +2303,21 @@
       align-items: center;
       gap: 1rem;
       font-family: var(--font-mono);
-      font-size: 0.69rem;
+      font-size: 0.68rem;
       letter-spacing: 0.12em;
       text-transform: uppercase;
       color: var(--ink-muted);
+    }
+
+    .colophon__links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.9rem 1.25rem;
+    }
+
+    .colophon__links a:hover {
+      color: var(--burgundy);
     }
 
     .top-link {
@@ -2086,7 +2337,7 @@
     }
 
     /* =========================================================================
-       16. EDITORIAL CASE STUDY READER MODAL & STATUS TOAST
+       15. EDITORIAL CASE STUDY READER MODAL & STATUS TOAST
        ========================================================================= */
     .case-modal {
       position: fixed;
@@ -2128,7 +2379,7 @@
     .case-modal__bar {
       position: sticky;
       top: 0;
-      background: rgba(242, 235, 221, 0.94);
+      background: rgba(242, 235, 221, 0.95);
       backdrop-filter: blur(8px);
       display: flex;
       justify-content: space-between;
@@ -2141,7 +2392,7 @@
 
     .case-modal__kicker {
       font-family: var(--font-mono);
-      font-size: 0.68rem;
+      font-size: 0.67rem;
       letter-spacing: 0.14em;
       text-transform: uppercase;
       color: var(--burgundy);
@@ -2165,15 +2416,15 @@
 
     .case-modal__title {
       font-family: var(--font-serif);
-      font-size: clamp(2.1rem, 5.2vw, 3.3rem);
+      font-size: clamp(2rem, 4.5vw, 3.2rem);
       font-weight: 600;
-      line-height: 1.02;
+      line-height: 1.03;
       margin-bottom: 0.7rem;
     }
 
     .case-modal__sub {
       font-family: var(--font-mono);
-      font-size: 0.73rem;
+      font-size: 0.72rem;
       letter-spacing: 0.12em;
       text-transform: uppercase;
       color: var(--olive);
@@ -2256,24 +2507,30 @@
     }
 
     /* =========================================================================
-       17. RESPONSIVE BREAKPOINTS (MOBILE-FIRST -> TABLET -> DESKTOP)
+       16. RESPONSIVE DESIGN AUDIT BREAKPOINTS
+       Verified for 360px, 390px, 430px, 768px, 1024px, 1366px & 1920px
        ========================================================================= */
     @media (min-width: 768px) {
-      .masthead__issue {
-        display: inline;
-      }
-
       .section-header {
-        grid-template-columns: 1.2fr 0.8fr;
+        grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
         align-items: end;
       }
 
+      .manifesto-act {
+        grid-template-columns: 76px minmax(0, 1.15fr) minmax(0, 0.85fr);
+        align-items: center;
+      }
+
       .edu-entry {
-        grid-template-columns: 190px 1fr auto;
+        grid-template-columns: 185px minmax(0, 1fr) auto;
+      }
+
+      .exp-metrics {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
       }
 
       .skill-row {
-        grid-template-columns: 56px 1.1fr 1.2fr auto;
+        grid-template-columns: 52px minmax(0, 1fr) minmax(0, 1.25fr) auto;
         align-items: center;
       }
 
@@ -2284,11 +2541,7 @@
       }
 
       .interest-item {
-        grid-template-columns: 72px 1.1fr 1.3fr;
-      }
-
-      .portrait-frame {
-        max-height: 54svh;
+        grid-template-columns: 68px minmax(0, 1fr) minmax(0, 1.25fr);
       }
     }
 
@@ -2306,8 +2559,8 @@
       }
 
       .hero__grid {
-        grid-template-columns: minmax(0, 1.15fr) minmax(340px, 0.85fr);
-        align-items: center;
+        grid-template-columns: minmax(0, 1.18fr) minmax(300px, 0.82fr);
+        gap: clamp(2.2rem, 4.2vw, 4.8rem);
       }
 
       .hero__copy {
@@ -2316,29 +2569,51 @@
 
       .hero__portrait-col {
         order: 2;
-        max-width: 460px;
+        max-width: clamp(320px, 28vw, 420px);
         margin-right: 0;
       }
 
-      .portrait-frame {
-        max-height: 56svh;
-      }
-
       .about-grid {
-        grid-template-columns: 1.12fr 0.88fr;
+        grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
       }
 
-      .reel-slide {
-        grid-template-columns: 1.08fr 0.92fr;
+      .story-spread {
+        grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr);
+        align-items: center;
+      }
+
+      .story-spread--reverse .story-plate {
+        order: 2;
+      }
+
+      .story-spread--reverse .story-body {
+        order: 1;
+      }
+
+      .creative-lab-card {
+        grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
       }
 
       .contact-layout {
-        grid-template-columns: 1.05fr 0.95fr;
+        grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+        align-items: center;
+      }
+    }
+
+    @media (min-width: 1200px) {
+      .masthead__issue {
+        display: inline;
+      }
+    }
+
+    @media (min-width: 1440px) {
+      :root {
+        --max-w: 1380px;
       }
     }
 
     /* =========================================================================
-       18. REDUCED MOTION ACCESSIBILITY
+       17. REDUCED MOTION ACCESSIBILITY
        ========================================================================= */
     @media (prefers-reduced-motion: reduce) {
       html {
@@ -2384,7 +2659,7 @@
   <div class="intro-curtain" id="intro-curtain" role="status" aria-live="polite" aria-label="Loading editorial film">
     <div class="intro-curtain__frame">
       <div class="intro-curtain__top">
-        <span>REEL NO. 01 // SCROLL FILM</span>
+        <span>REEL NO. 01 // 9 SCENES</span>
         <span id="intro-counter">00%</span>
       </div>
       <div class="intro-curtain__title">
@@ -2404,25 +2679,26 @@
        EDITORIAL MASTHEAD NAVIGATION
        ========================================================================= -->
   <header class="masthead" id="masthead" role="banner">
-    <a href="#hero" class="masthead__brand" aria-label="Md Jasim Akhatar — Cover">
+    <a href="#hero" class="masthead__brand" aria-label="Md Jasim Akhatar — Scene 01">
       <span class="masthead__name">Md Jasim Akhatar</span>
       <span class="masthead__issue">Reel 01 • Civil Eng.</span>
     </a>
 
     <nav aria-label="Primary Navigation">
       <ul class="masthead__nav" id="desktop-nav">
+        <li><a href="#manifesto">Manifesto</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#education">Education</a></li>
-        <li><a href="#experience">Experience</a></li>
+        <li><a href="#lt-story">L&amp;T</a></li>
+        <li><a href="#canal-story">Canal</a></li>
         <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#interests">Interests</a></li>
+        <li><a href="#projects">Creative</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
 
     <div class="masthead__right">
-      <span class="masthead__chapter" id="active-chapter-label">01 // COVER</span>
+      <span class="masthead__chapter" id="active-chapter-label">01 // PORTRAIT</span>
       <button
         type="button"
         class="menu-btn"
@@ -2436,46 +2712,48 @@
   </header>
 
   <!-- Full-Screen Mobile Index Drawer -->
-  <div class="mobile-menu" id="mobile-menu" aria-hidden="true" role="dialog" aria-label="Site Index">
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true" role="dialog" aria-label="Film Scene Index">
     <nav aria-label="Mobile Navigation">
       <ul class="mobile-menu__list">
-        <li><a href="#hero" class="mobile-menu__link"><span class="mobile-menu__title">Cover Reel</span><span class="mobile-menu__num">01</span></a></li>
-        <li><a href="#about" class="mobile-menu__link"><span class="mobile-menu__title">About &amp; 3D Study</span><span class="mobile-menu__num">02</span></a></li>
-        <li><a href="#education" class="mobile-menu__link"><span class="mobile-menu__title">Education</span><span class="mobile-menu__num">03</span></a></li>
-        <li><a href="#experience" class="mobile-menu__link"><span class="mobile-menu__title">Internships</span><span class="mobile-menu__num">04</span></a></li>
-        <li><a href="#skills" class="mobile-menu__link"><span class="mobile-menu__title">Technical Skills</span><span class="mobile-menu__num">05</span></a></li>
-        <li><a href="#projects" class="mobile-menu__link"><span class="mobile-menu__title">Case Study Reel</span><span class="mobile-menu__num">06</span></a></li>
-        <li><a href="#interests" class="mobile-menu__link"><span class="mobile-menu__title">Interests</span><span class="mobile-menu__num">07</span></a></li>
-        <li><a href="#contact" class="mobile-menu__link"><span class="mobile-menu__title">Contact</span><span class="mobile-menu__num">08</span></a></li>
+        <li><a href="#hero" class="mobile-menu__link"><span class="mobile-menu__title">Portrait Cover</span><span class="mobile-menu__num">01</span></a></li>
+        <li><a href="#manifesto" class="mobile-menu__link"><span class="mobile-menu__title">Learning. Creating. Becoming.</span><span class="mobile-menu__num">02</span></a></li>
+        <li><a href="#about" class="mobile-menu__link"><span class="mobile-menu__title">About &amp; 3D Instrument</span><span class="mobile-menu__num">03</span></a></li>
+        <li><a href="#education" class="mobile-menu__link"><span class="mobile-menu__title">Education</span><span class="mobile-menu__num">04</span></a></li>
+        <li><a href="#lt-story" class="mobile-menu__link"><span class="mobile-menu__title">L&amp;T Lift Irrigation</span><span class="mobile-menu__num">05</span></a></li>
+        <li><a href="#canal-story" class="mobile-menu__link"><span class="mobile-menu__title">Raneshwar Main Canal</span><span class="mobile-menu__num">06</span></a></li>
+        <li><a href="#skills" class="mobile-menu__link"><span class="mobile-menu__title">Technical Skills</span><span class="mobile-menu__num">07</span></a></li>
+        <li><a href="#projects" class="mobile-menu__link"><span class="mobile-menu__title">Interests &amp; Lab</span><span class="mobile-menu__num">08</span></a></li>
+        <li><a href="#contact" class="mobile-menu__link"><span class="mobile-menu__title">Social &amp; Contact</span><span class="mobile-menu__num">09</span></a></li>
       </ul>
     </nav>
 
     <div class="mobile-menu__colophon">
       <span>Md Jasim Akhatar — Aspiring Civil Engineer &amp; Creative Explorer</span>
-      <span>Government Polytechnic Dumka • 5th Semester • Exp. 2027</span>
-      <span>Jasimmr079@gmail.com</span>
+      <span>@ja88i.m • github.com/jas8im • Jasimmr079@gmail.com</span>
     </div>
   </div>
 
   <!-- =========================================================================
-       MAIN SCROLL-DRIVEN EDITORIAL FILM
+       MAIN 9-SCENE SCROLL-DRIVEN EDITORIAL FILM
        ========================================================================= -->
   <main id="main-content">
     <!-- =======================================================================
-         SCENE 01 — PINNED SCROLL-DRIVEN HERO
-         Scroll scales, crops, repositions real portrait & choreographs type
+         SCENE 01 — CINEMATIC PORTRAIT INTRODUCTION
+         Null-Object Camera Rig coordinates Portrait Zoom, Crop & Typography
          ======================================================================= -->
-    <section class="hero-cinema" id="hero" data-chapter="01 // COVER" aria-label="Opening Film Cover">
+    <section class="hero-cinema" id="hero" data-chapter="01 // PORTRAIT" aria-label="Scene 01 — Cinematic Portrait Introduction">
       <div class="hero-stage" id="hero-stage">
+        <div class="hero-registration" aria-hidden="true"></div>
+
         <!-- Counter-Gliding Monumental Background Serif -->
         <div class="hero-bg-wordmark" aria-hidden="true">
           <div class="hero-bg-wordmark__line" id="hero-bg-top">MD JASIM AKHATAR</div>
           <div class="hero-bg-wordmark__line" id="hero-bg-bottom"><em>Civil</em> &amp; Creative</div>
         </div>
 
-        <!-- Archival Meta Header + Live Scroll Film Progress -->
+        <!-- Top Archival Meta Strip & Live Film Counter -->
         <div class="hero__meta-strip">
-          <span><strong>MONOGRAPH 01</strong> — DUMKA, JHARKHAND</span>
+          <span><strong>SCENE 01</strong> — DUMKA, JHARKHAND</span>
           <span class="hero-reel-meter" aria-hidden="true">
             <span id="hero-reel-text">FRAME 01 // 00%</span>
             <span class="hero-reel-meter__track">
@@ -2484,31 +2762,30 @@
           </span>
         </div>
 
-        <!-- Choreographed Center Grid -->
+        <!-- Core Choreographed Stage -->
         <div class="hero__grid">
           <div class="hero__copy" id="hero-copy">
             <div class="hero__kicker" id="hero-kicker">Aspiring Civil Engineer &amp; Creative Explorer</div>
 
             <h1 class="hero__title" id="hero-title">
-              <span class="hero-title-word" id="hero-title-1">MD JASIM</span><br />
-              <span class="hero-title-word" id="hero-title-2"><em>Akhatar</em></span>
+              <span class="hero-title-line"><span class="hero-title-word" id="hero-title-1">MD JASIM</span></span>
+              <span class="hero-title-line"><span class="hero-title-word" id="hero-title-2"><em>Akhatar</em></span></span>
             </h1>
 
             <p class="hero__tagline" id="hero-tagline">“Learning. Creating. Becoming.”</p>
 
             <p class="hero__intro" id="hero-intro">
-              Exploring the intersection of engineering, technology and creative expression.
-              Scroll to direct this editorial film through my civil engineering studies, field
-              internships, and digital experiments.
+              Exploring the intersection of civil infrastructure, engineering technology, and
+              creative web storytelling. Scroll to direct this nine-scene editorial film.
             </p>
 
             <div class="hero__actions" id="hero-actions">
-              <a href="#projects" class="ed-btn ed-btn--solid" data-cursor="REEL">
-                <span>View Case Study Reel</span>
+              <a href="#lt-story" class="ed-btn ed-btn--solid" data-cursor="STORY">
+                <span>Explore Field Stories</span>
                 <span aria-hidden="true">&rarr;</span>
               </a>
-              <a href="#contact" class="ed-btn ed-btn--outline" data-cursor="WRITE">
-                <span>Get in Touch</span>
+              <a href="#contact" class="ed-btn ed-btn--outline" data-cursor="CONNECT">
+                <span>Connect With Me</span>
               </a>
             </div>
           </div>
@@ -2533,16 +2810,16 @@
                   decoding="async"
                 />
 
-                <!-- Live Preview Fallback Picker -->
+                <!-- Live Preview Fallback Picker (Only shown when local assets/images/profile.jpg isn't mounted) -->
                 <div class="portrait-fallback" id="hero-portrait-fallback" aria-live="polite">
                   <span class="portrait-fallback__tag">Live Preview Mode</span>
-                  <p class="portrait-fallback__msg">Tap below to load your real portrait photo:</p>
+                  <p class="portrait-fallback__msg">Tap below to preview your real portrait photo:</p>
                   <button type="button" class="portrait-upload-btn" id="portrait-upload-trigger">
                     <span>Select Your Photo</span>
                     <span aria-hidden="true">+</span>
                   </button>
                   <p class="portrait-fallback__hint">
-                    On GitHub Pages, place your photo at <code>assets/images/profile.jpg</code> for automatic loading.
+                    On GitHub Pages, keep your photo at <code>assets/images/profile.jpg</code> and it loads automatically.
                   </p>
                 </div>
 
@@ -2557,7 +2834,7 @@
               </figcaption>
 
               <div class="portrait-plate__stamp-row">
-                <span class="portrait-plate__beat" id="hero-beat-caption">SCROLL TO TRANSITION FRAME</span>
+                <span class="portrait-plate__beat" id="hero-beat-caption">SCROLL TO DIRECT CAMERA</span>
                 <span class="editorial-stamp" aria-hidden="true">Exp. 2027</span>
               </div>
             </div>
@@ -2567,52 +2844,85 @@
         <!-- Bottom Film Cue -->
         <div class="hero__footer">
           <span>DIPLOMA IN CIVIL ENGINEERING • 5TH SEMESTER</span>
-          <a href="#about" class="scroll-cue" data-cursor="SCROLL">
+          <a href="#manifesto" class="scroll-cue" data-cursor="SCROLL">
             <span class="scroll-cue__rule" aria-hidden="true"></span>
-            <span>Scroll to Direct Story</span>
+            <span>Scroll to Begin Film</span>
           </a>
         </div>
       </div>
     </section>
 
     <!-- =======================================================================
-         SCROLL-DRIVEN ARCHIVAL PRINT INTERLUDE
+         SCENE 02 — "LEARNING. CREATING. BECOMING." TYPOGRAPHY SEQUENCE
+         Coordinated Null-Object Rotation, Scale & Staggered Scroll Illumination
          ======================================================================= -->
-    <div class="print-band" aria-hidden="true">
-      <div class="print-band__track" id="print-band-track">
-        <span>Learning. Creating. Becoming.</span>
-        <span class="mono-sep">• DUMKA, JHARKHAND •</span>
-        <span>Civil Engineering &amp; Digital Craft</span>
-        <span class="mono-sep">• 5TH SEMESTER •</span>
-        <span>L&amp;T Construction &amp; Canal Exposure</span>
-        <span class="mono-sep">• EXP. 2027 •</span>
-        <span>Learning. Creating. Becoming.</span>
-        <span class="mono-sep">• DUMKA, JHARKHAND •</span>
+    <section class="manifesto-scene" id="manifesto" data-chapter="02 // MANIFESTO" aria-label="Scene 02 — Learning. Creating. Becoming.">
+      <div class="manifesto-stage" id="manifesto-stage">
+        <div class="manifesto-orbit" id="manifesto-orbit" aria-hidden="true"></div>
+
+        <div class="manifesto-head">
+          <span><strong>SCENE 02</strong> // KINETIC TYPOGRAPHY SEQUENCE</span>
+          <span id="manifesto-phase-label">ACT 01 / 03 — LEARNING</span>
+        </div>
+
+        <div class="manifesto-rig" id="manifesto-rig">
+          <div class="manifesto-act" id="manifesto-act-1">
+            <span class="manifesto-act__idx">01 // DISCIPLINE</span>
+            <h2 class="manifesto-act__word">Learning<em>.</em></h2>
+            <p class="manifesto-act__sub">
+              Observing real-world irrigation networks, surveying alignment, and RCC construction
+              with beginner humility and attention to detail.
+            </p>
+          </div>
+
+          <div class="manifesto-act" id="manifesto-act-2">
+            <span class="manifesto-act__idx">02 // EXPRESSION</span>
+            <h2 class="manifesto-act__word"><em>Creating.</em></h2>
+            <p class="manifesto-act__sub">
+              Shaping editorial web interfaces, scroll choreography, and analog-inspired digital
+              stories directly from my Android phone.
+            </p>
+          </div>
+
+          <div class="manifesto-act" id="manifesto-act-3">
+            <span class="manifesto-act__idx">03 // DIRECTION</span>
+            <h2 class="manifesto-act__word">Becoming<em>.</em></h2>
+            <p class="manifesto-act__sub">
+              Growing step by step toward a future where grounded civil infrastructure and modern
+              technology work hand in hand.
+            </p>
+          </div>
+        </div>
+
+        <div class="manifesto-foot">
+          <span>MD JASIM AKHATAR — DUMKA, JHARKHAND</span>
+          <div class="manifesto-bar" aria-hidden="true">
+            <div class="manifesto-bar__fill" id="manifesto-bar-fill"></div>
+          </div>
+        </div>
       </div>
-    </div>
+    </section>
 
     <!-- =======================================================================
-         SCENE 02 — ABOUT (SCROLL-ILLUMINATED TYPOGRAPHY + THREE.JS 3D INSTRUMENT)
+         SCENE 03 — ABOUT ME & ENGINEERING JOURNEY (+ THREE.JS 3D INSTRUMENT)
          ======================================================================= -->
-    <section class="section section--paper" id="about" data-chapter="02 // ABOUT" aria-labelledby="about-heading">
+    <section class="section section--paper" id="about" data-chapter="03 // ABOUT" aria-labelledby="about-heading">
       <div class="container">
         <header class="section-header reveal-editorial">
           <div>
-            <span class="eyebrow">02 — Narrative &amp; Instrument</span>
+            <span class="eyebrow">Scene 03 — About &amp; Journey</span>
             <h2 class="section-title" id="about-heading">
               Grounded in <em>structure</em>,<br />curious about craft.
             </h2>
           </div>
           <p class="section-note">
-            Scroll illuminates the manifesto word by word while steering the vintage brass
-            surveying instrument—representing precision field levelling paired with creative web
-            exploration.
+            Scroll illuminates my statement word by word while rotating the interactive vintage
+            brass surveying instrument—a tribute to precision levelling and creative web craft.
           </p>
         </header>
 
         <div class="about-grid">
           <div>
-            <!-- Scroll-Scrubbed Kinetic Word-by-Word Statement -->
             <p class="kinetic-statement" id="kinetic-statement">
               I believe great civil engineering and thoughtful digital design share one timeless discipline: <em>quiet precision, honest materials, and patience for every millimeter.</em>
             </p>
@@ -2620,33 +2930,32 @@
             <div class="about-body reveal-editorial">
               <p>
                 I am Md Jasim Akhatar, currently studying in the 5th semester of my Diploma in
-                Civil Engineering at Government Polytechnic Dumka, Jharkhand. My curiosity starts on
-                physical ground—observing how water is lifted across hundreds of kilometers, how
+                Civil Engineering at Government Polytechnic Dumka, Jharkhand. My curiosity begins on
+                physical ground—watching how water is lifted across hundreds of kilometers, how
                 canals are surveyed and RCC-lined, and how engineering teams coordinate safely to
                 serve entire communities.
               </p>
               <p>
-                Beyond the classroom and field sites, I enjoy exploring technology and digital
+                Outside the classroom and field sites, I enjoy exploring technology and digital
                 creativity directly from my Android phone—experimenting with editorial typography,
-                scroll-driven storytelling, and interactive code. I represent myself honestly as a
-                student learner building a genuine foundation one semester, one site visit, and one
-                experiment at a time.
+                Null-Object style scroll motion, and interactive web code. I represent myself
+                honestly as a student learner building a genuine foundation one semester, one site
+                visit, and one experiment at a time.
               </p>
             </div>
           </div>
 
           <aside class="about-aside">
-            <!-- Genuine Lightweight Three.js 3D Vintage Brass Surveying Astrolabe -->
+            <!-- Lightweight Three.js 3D Vintage Brass Surveying Instrument -->
             <div class="instrument-plate reveal-editorial">
               <div class="instrument-plate__head">
-                <span>FIG. 02 // 3D SURVEYING INSTRUMENT</span>
+                <span>FIG. 03 // 3D SURVEYING INSTRUMENT</span>
                 <span>SCROLL &amp; DRAG TO ORBIT</span>
               </div>
 
               <div class="instrument-plate__stage" id="survey-3d-stage" data-cursor="ORBIT">
                 <canvas id="survey-3d-canvas" aria-label="Interactive 3D vintage brass surveying instrument driven by scroll"></canvas>
 
-                <!-- Graceful SVG Fallback if WebGL is unavailable -->
                 <div class="instrument-fallback" id="survey-3d-fallback" aria-hidden="true">
                   <svg viewBox="0 0 320 240" width="260" xmlns="http://www.w3.org/2000/svg">
                     <circle cx="160" cy="120" r="82" fill="none" stroke="#783F42" stroke-width="1.5" />
@@ -2660,7 +2969,7 @@
 
               <div class="instrument-plate__foot">
                 <span>THREE.JS // REAL-TIME WEBGL</span>
-                <span class="instrument-plate__telemetry" id="instrument-telemetry">AZ 000° // EL 14°</span>
+                <span class="instrument-plate__telemetry" id="instrument-telemetry">AZ 000° // EL +14°</span>
               </div>
             </div>
 
@@ -2670,7 +2979,7 @@
                 <img
                   id="about-portrait-img"
                   src="assets/images/profile.jpg"
-                  alt="Editorial detail crop of Md Jasim Akhatar"
+                  alt="Editorial contact sheet portrait of Md Jasim Akhatar"
                   loading="lazy"
                   decoding="async"
                 />
@@ -2709,13 +3018,13 @@
     </section>
 
     <!-- =======================================================================
-         03 — EDUCATION (SCROLL-DRAWN ARCHITECTURAL BENCHMARK LEDGER)
+         SCENE 04 — EDUCATION (SCROLL-DRAWN BENCHMARK LEDGER)
          ======================================================================= -->
-    <section class="section" id="education" data-chapter="03 // EDUCATION" aria-labelledby="education-heading">
+    <section class="section" id="education" data-chapter="04 // EDUCATION" aria-labelledby="education-heading">
       <div class="container">
         <header class="section-header reveal-editorial">
           <div>
-            <span class="eyebrow">03 — Academic Record</span>
+            <span class="eyebrow">Scene 04 — Academic Record</span>
             <h2 class="section-title" id="education-heading">
               Foundations in <em>Civil</em><br />Engineering.
             </h2>
@@ -2770,164 +3079,285 @@
     </section>
 
     <!-- =======================================================================
-         04 — EXPERIENCE / INTERNSHIPS (EDITORIAL FIELD DOSSIERS)
+         SCENE 05 — L&T CONSTRUCTION INTERNSHIP STORY
+         Scroll-Controlled Hydraulic Profile + Coordinated Metrics & Field Notes
          ======================================================================= -->
-    <section class="section section--paper" id="experience" data-chapter="04 // EXPERIENCE" aria-labelledby="experience-heading">
+    <section class="section section--paper" id="lt-story" data-chapter="05 // L&T STORY" aria-labelledby="lt-heading">
       <div class="container">
         <header class="section-header reveal-editorial">
           <div>
-            <span class="eyebrow">04 — Field Exposure</span>
-            <h2 class="section-title" id="experience-heading">
-              Industrial <em>Internships</em><br />&amp; Site Training.
+            <span class="eyebrow">Scene 05 — Internship Story 01</span>
+            <h2 class="section-title" id="lt-heading">
+              L&amp;T Construction <em>Lift</em><br />Irrigation Exposure.
             </h2>
           </div>
           <p class="section-note">
-            Practical exposure observing active irrigation and canal infrastructure projects. All
-            entries represent honest student industrial training and site observation.
+            Six-week industrial training observing large-scale water infrastructure executed by
+            L&amp;T Construction in Dumka, Jharkhand—documented honestly from a student trainee perspective.
           </p>
         </header>
 
-        <div class="exp-stack">
-          <!-- INTERNSHIP 01: L&T Construction -->
-          <article class="exp-dossier reveal-editorial">
-            <div class="exp-dossier__top">
-              <span class="exp-dossier__badge">Internship 01 // Industrial Training Exposure</span>
-              <span class="exp-dossier__dates">05 June 2025 — 18 July 2025</span>
+        <div class="story-spread">
+          <div
+            class="story-plate"
+            role="button"
+            tabindex="0"
+            data-project="irrigation"
+            data-cursor="DOSSIER"
+            aria-label="Open full case study for Masaliya-Raniswar Mega Lift Irrigation Project"
+          >
+            <div class="story-plate__art scroll-mask-art" id="lt-art-frame">
+              <svg viewBox="0 0 800 550" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Editorial hydraulic elevation diagram of Masaliya-Raniswar Mega Lift Irrigation Project">
+                <rect width="800" height="550" fill="#25201B" />
+                <g stroke="#E8DDC9" stroke-opacity="0.1" stroke-width="1">
+                  <path d="M0 110 H800 M0 220 H800 M0 330 H800 M0 440 H800" />
+                  <path d="M160 0 V550 M320 0 V550 M480 0 V550 M640 0 V550" />
+                </g>
+                <path d="M-20 430 Q 170 360, 320 390 T 620 310 T 820 260" fill="none" stroke="#73745B" stroke-width="2" />
+                <path d="M-20 465 Q 190 400, 350 425 T 640 350 T 820 305" fill="none" stroke="#73745B" stroke-opacity="0.55" stroke-width="1.2" />
+                <path d="M90 410 L230 410 L310 310 L490 310 L570 210 L710 210" fill="none" stroke="#783F42" stroke-width="10" stroke-opacity="0.3" />
+                <path id="lt-pipeline-path" d="M90 410 L230 410 L310 310 L490 310 L570 210 L710 210" fill="none" stroke="#D9A87E" stroke-width="3.2" stroke-dasharray="760" stroke-dashoffset="0" />
+                <g fill="#F2EBDD" stroke="#783F42" stroke-width="2.5">
+                  <circle cx="90" cy="410" r="9" />
+                  <circle cx="230" cy="410" r="8" />
+                  <circle cx="310" cy="310" r="8" />
+                  <circle cx="490" cy="310" r="8" />
+                  <circle cx="570" cy="210" r="9" />
+                  <circle cx="710" cy="210" r="7" />
+                </g>
+                <g fill="#E8DDC9" font-family="IBM Plex Mono, monospace" font-size="12" letter-spacing="2">
+                  <text x="52" y="64" opacity="0.68">PLATE 05 // HYDRAULIC PROFILE</text>
+                  <text x="572" y="64" opacity="0.68">SCALE: ~1,000 KM</text>
+                  <text x="64" y="445" font-size="10" opacity="0.82">BARRAGE</text>
+                  <text x="195" y="445" font-size="10" opacity="0.82">INTAKE</text>
+                  <text x="275" y="290" font-size="10" opacity="0.82">IPS-01</text>
+                  <text x="455" y="290" font-size="10" opacity="0.82">IPS-02</text>
+                  <text x="525" y="188" font-size="10" opacity="0.82">DELIVERY CHAMBERS (05)</text>
+                  <text x="52" y="505" opacity="0.58">L&amp;T CONSTRUCTION — INTERNSHIP EXPOSURE</text>
+                </g>
+              </svg>
+            </div>
+            <div class="story-plate__meta">
+              <span>PLATE 05 // DUMKA, JHARKHAND</span>
+              <span>TAP FOR FULL CASE STUDY</span>
+            </div>
+          </div>
+
+          <div class="story-body reveal-editorial">
+            <div class="story-badges">
+              <span class="story-role-badge">Industrial Training Exposure</span>
+              <span class="story-dates">05 June 2025 — 18 July 2025</span>
             </div>
 
-            <div>
-              <p class="exp-dossier__org">L&amp;T Construction • Dumka, Jharkhand, India</p>
-              <h3 class="exp-dossier__title">Masaliya-Raniswar Mega Lift Irrigation Project</h3>
-              <p class="exp-dossier__summary">
-                Six-week industrial training exposure on a large-scale lift irrigation network
-                planned to bring water supply coverage across 229 villages. Observed large-diameter
-                pipeline laying, pumping station arrangements, engineering coordination, and on-site
-                construction safety protocols.
-              </p>
+            <p class="story-org">L&amp;T Construction • Dumka, Jharkhand, India</p>
+            <h3 class="story-title">Masaliya-Raniswar Mega Lift Irrigation Project</h3>
+            <p class="story-summary">
+              Observed the multi-stage lift irrigation architecture designed to bring planned water
+              supply coverage to 229 villages. Gained real-site familiarity with pumping stations,
+              large-scale pipeline laying, engineering coordination, and on-site construction safety.
+            </p>
 
-              <div class="exp-metrics" aria-label="Project scale overview">
-                <div class="exp-metric">
-                  <span class="exp-metric__val">~1,000 km</span>
-                  <span class="exp-metric__label">Pipeline Laying</span>
-                </div>
-                <div class="exp-metric">
-                  <span class="exp-metric__val">229</span>
-                  <span class="exp-metric__label">Villages Planned</span>
-                </div>
-                <div class="exp-metric">
-                  <span class="exp-metric__val">68 km</span>
-                  <span class="exp-metric__label">Transmission Line</span>
-                </div>
-                <div class="exp-metric">
-                  <span class="exp-metric__val">1 + 1 + 2 + 5</span>
-                  <span class="exp-metric__label">Barrage • Intake • IPS • Chambers</span>
-                </div>
+            <div class="exp-metrics" aria-label="L&T Lift Irrigation project scope">
+              <div class="exp-metric">
+                <span class="exp-metric__val">~1,000 km</span>
+                <span class="exp-metric__label">Pipeline Laying</span>
               </div>
+              <div class="exp-metric">
+                <span class="exp-metric__val">229</span>
+                <span class="exp-metric__label">Villages Planned</span>
+              </div>
+              <div class="exp-metric">
+                <span class="exp-metric__val">68 km</span>
+                <span class="exp-metric__label">Transmission Line</span>
+              </div>
+              <div class="exp-metric">
+                <span class="exp-metric__val">1+1+2+5</span>
+                <span class="exp-metric__label">Barrage•Intake•IPS•DC</span>
+              </div>
+            </div>
+
+            <div class="story-actions">
+              <button type="button" class="ed-btn ed-btn--outline" data-project="irrigation" data-cursor="OPEN">
+                <span>Open Full Dossier</span>
+                <span aria-hidden="true">&rarr;</span>
+              </button>
 
               <button
                 type="button"
                 class="exp-notes-toggle"
                 aria-expanded="false"
                 aria-controls="exp-notes-1"
-                data-cursor="TOGGLE"
+                data-cursor="NOTES"
               >
-                <span>Inspect Field Learning Notes</span>
+                <span>Field Learning Notes</span>
                 <span class="toggle-sign" aria-hidden="true">+</span>
               </button>
-
-              <div class="exp-notes-panel" id="exp-notes-1">
-                <div class="exp-notes-panel__inner">
-                  <ul class="exp-notes-list">
-                    <li>Project components: 1 Barrage, 1 Intake Pump House, 2 Intermediate Pumping Stations, and 5 Delivery Chambers</li>
-                    <li>Exposure to mega lift irrigation infrastructure layout and water distribution systems</li>
-                    <li>Observation of pumping station operations and pipeline laying activities</li>
-                    <li>Understanding site engineering coordination and field execution workflows</li>
-                    <li>Familiarity with construction safety practices on an active L&amp;T project site</li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- INTERNSHIP 02: Jharkhand Jal Sansadhan Vibhag -->
-          <article class="exp-dossier reveal-editorial">
-            <div class="exp-dossier__top">
-              <span class="exp-dossier__badge">Internship 02 // Field Internship Exposure</span>
-              <span class="exp-dossier__dates">01 May 2026 — 12 July 2026</span>
             </div>
 
-            <div>
-              <p class="exp-dossier__org">Jharkhand Jal Sansadhan Vibhag • Jharkhand, India</p>
-              <h3 class="exp-dossier__title">Raneshwar Vistariya Main Canal Project</h3>
-              <p class="exp-dossier__summary">
-                Hands-on field observation along an approximately 8.2 km RCC-lined main canal
-                project. Followed the sequential civil construction workflow from initial surveying
-                and levelling through earthwork excavation, reinforcement placement, shuttering, RCC
-                concreting, and curing.
-              </p>
-
-              <div class="exp-metrics" aria-label="Canal project overview">
-                <div class="exp-metric">
-                  <span class="exp-metric__val">~8.2 km</span>
-                  <span class="exp-metric__label">RCC-Lined Canal Length</span>
-                </div>
-                <div class="exp-metric">
-                  <span class="exp-metric__val">RCC</span>
-                  <span class="exp-metric__label">Structural Lining Type</span>
-                </div>
-                <div class="exp-metric">
-                  <span class="exp-metric__val">Field</span>
-                  <span class="exp-metric__label">Surveying &amp; Levelling</span>
-                </div>
-                <div class="exp-metric">
-                  <span class="exp-metric__val">10 Weeks</span>
-                  <span class="exp-metric__label">Site Exposure Period</span>
-                </div>
+            <div class="exp-notes-panel" id="exp-notes-1">
+              <div class="exp-notes-panel__inner">
+                <ul class="exp-notes-list">
+                  <li>Project components: 1 Barrage, 1 Intake Pump House, 2 Intermediate Pumping Stations, and 5 Delivery Chambers</li>
+                  <li>Exposure to mega lift irrigation infrastructure layout and water conveyance systems</li>
+                  <li>Observation of pumping station operations and pipeline laying corridors</li>
+                  <li>Understanding site engineering coordination, execution sequencing, and construction safety</li>
+                </ul>
               </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         SCENE 06 — RANESHWAR CANAL PROJECT STORY
+         Scroll-Controlled RCC Cross-Section + Sequential Civil Workflow
+         ======================================================================= -->
+    <section class="section section--cream-card" id="canal-story" data-chapter="06 // CANAL STORY" aria-labelledby="canal-heading">
+      <div class="container">
+        <header class="section-header reveal-editorial">
+          <div>
+            <span class="eyebrow">Scene 06 — Internship Story 02</span>
+            <h2 class="section-title" id="canal-heading">
+              Raneshwar Main <em>Canal</em><br />Field Exposure.
+            </h2>
+          </div>
+          <p class="section-note">
+            Hands-on field observation under Jharkhand Jal Sansadhan Vibhag along an approximately
+            8.2 km RCC-lined main canal—following construction from surveying to curing.
+          </p>
+        </header>
+
+        <div class="story-spread story-spread--reverse">
+          <div
+            class="story-plate"
+            role="button"
+            tabindex="0"
+            data-project="canal"
+            data-cursor="DOSSIER"
+            aria-label="Open full case study for Raneshwar Vistariya Main Canal Project"
+          >
+            <div class="story-plate__art scroll-mask-art" id="canal-art-frame">
+              <svg viewBox="0 0 800 550" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Editorial architectural cross-section diagram of RCC-lined Raneshwar Main Canal">
+                <rect width="800" height="550" fill="#2A2621" />
+                <g stroke="#F2EBDD" stroke-opacity="0.09" stroke-width="1">
+                  <path d="M0 137 H800 M0 275 H800 M0 412 H800" />
+                  <path d="M200 0 V550 M400 0 V550 M600 0 V550" />
+                </g>
+                <path d="M220 210 L295 390 L505 390 L580 210" fill="rgba(115, 116, 91, 0.22)" />
+                <path id="canal-profile-path" d="M80 210 L220 210 L295 390 L505 390 L580 210 L720 210" fill="none" stroke="#F2EBDD" stroke-width="4" stroke-dasharray="880" stroke-dashoffset="0" />
+                <path d="M235 210 L306 376 L494 376 L565 210" fill="none" stroke="#D9A87E" stroke-width="1.8" stroke-dasharray="6 5" />
+                <line x1="252" y1="286" x2="548" y2="286" stroke="#783F42" stroke-width="2.6" />
+                <line x1="268" y1="304" x2="532" y2="304" stroke="#E8DDC9" stroke-opacity="0.35" stroke-width="1" />
+                <g stroke="#E8DDC9" stroke-opacity="0.5" stroke-width="1">
+                  <line x1="295" y1="425" x2="505" y2="425" />
+                  <line x1="295" y1="417" x2="295" y2="433" />
+                  <line x1="505" y1="417" x2="505" y2="433" />
+                </g>
+                <g fill="#E8DDC9" font-family="IBM Plex Mono, monospace" font-size="12" letter-spacing="2">
+                  <text x="52" y="64" opacity="0.68">PLATE 06 // CANAL CROSS-SECTION</text>
+                  <text x="572" y="64" opacity="0.68">LENGTH: ~8.2 KM</text>
+                  <text x="332" y="452" font-size="10" opacity="0.82">RCC BED &amp; SLOPE LINING</text>
+                  <text x="348" y="274" font-size="10" fill="#D9A87E">DESIGN WATER DATUM</text>
+                  <text x="52" y="505" opacity="0.58">JHARKHAND JAL SANSADHAN VIBHAG — INTERNSHIP EXPOSURE</text>
+                </g>
+              </svg>
+            </div>
+            <div class="story-plate__meta">
+              <span>PLATE 06 // JHARKHAND, INDIA</span>
+              <span>TAP FOR FULL CASE STUDY</span>
+            </div>
+          </div>
+
+          <div class="story-body reveal-editorial">
+            <div class="story-badges">
+              <span class="story-role-badge">Field Internship Exposure</span>
+              <span class="story-dates">01 May 2026 — 12 July 2026</span>
+            </div>
+
+            <p class="story-org">Jharkhand Jal Sansadhan Vibhag • Jharkhand, India</p>
+            <h3 class="story-title">Raneshwar Vistariya Main Canal Project</h3>
+            <p class="story-summary">
+              Followed active civil engineering site operations across an approximately 8.2 km
+              RCC-lined main canal stretch—observing surveying, levelling, excavation, steel
+              reinforcement, shuttering, RCC concreting, curing, quality checks, and machinery.
+            </p>
+
+            <div class="exp-metrics" aria-label="Raneshwar Canal project overview">
+              <div class="exp-metric">
+                <span class="exp-metric__val">~8.2 km</span>
+                <span class="exp-metric__label">RCC-Lined Canal</span>
+              </div>
+              <div class="exp-metric">
+                <span class="exp-metric__val">RCC</span>
+                <span class="exp-metric__label">Lining Structure</span>
+              </div>
+              <div class="exp-metric">
+                <span class="exp-metric__val">Field</span>
+                <span class="exp-metric__label">Surveying &amp; Levelling</span>
+              </div>
+              <div class="exp-metric">
+                <span class="exp-metric__val">10 Weeks</span>
+                <span class="exp-metric__label">Site Exposure</span>
+              </div>
+            </div>
+
+            <div class="stage-sequence" aria-label="Observed field stages">
+              <span class="stage-chip">01 Surveying &amp; Levelling</span>
+              <span class="stage-chip">02 Excavation</span>
+              <span class="stage-chip">03 Reinforcement</span>
+              <span class="stage-chip">04 Shuttering</span>
+              <span class="stage-chip">05 RCC Concreting &amp; Curing</span>
+            </div>
+
+            <div class="story-actions">
+              <button type="button" class="ed-btn ed-btn--outline" data-project="canal" data-cursor="OPEN">
+                <span>Open Full Dossier</span>
+                <span aria-hidden="true">&rarr;</span>
+              </button>
 
               <button
                 type="button"
                 class="exp-notes-toggle"
                 aria-expanded="false"
                 aria-controls="exp-notes-2"
-                data-cursor="TOGGLE"
+                data-cursor="NOTES"
               >
-                <span>Inspect Field Learning Notes</span>
+                <span>Field Learning Notes</span>
                 <span class="toggle-sign" aria-hidden="true">+</span>
               </button>
+            </div>
 
-              <div class="exp-notes-panel" id="exp-notes-2">
-                <div class="exp-notes-panel__inner">
-                  <ul class="exp-notes-list">
-                    <li>Practical site exposure to surveying and levelling for canal alignment and grade</li>
-                    <li>Observation of earth excavation work and channel preparation</li>
-                    <li>Reinforcement bar arrangement, shuttering, and formwork setup observation</li>
-                    <li>Witnessing RCC concreting sequences and post-pour curing practices</li>
-                    <li>Quality, site safety awareness, and construction machinery observation</li>
-                  </ul>
-                </div>
+            <div class="exp-notes-panel" id="exp-notes-2">
+              <div class="exp-notes-panel__inner">
+                <ul class="exp-notes-list">
+                  <li>Practical field exposure to surveying and levelling for alignment and canal grade</li>
+                  <li>Observation of earthwork excavation and channel sub-grade preparation</li>
+                  <li>Reinforcement bar layout, shuttering alignment, and formwork observation</li>
+                  <li>Witnessing RCC concreting, curing practices, quality &amp; safety checks, and machinery</li>
+                </ul>
               </div>
             </div>
-          </article>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- =======================================================================
-         05 — TECHNICAL SKILLS (HONEST SWISS TYPOGRAPHIC INDEX)
+         SCENE 07 — TECHNICAL SKILLS (HONEST SWISS TYPOGRAPHIC INDEX)
          ======================================================================= -->
-    <section class="section" id="skills" data-chapter="05 // SKILLS" aria-labelledby="skills-heading">
+    <section class="section section--paper" id="skills" data-chapter="07 // SKILLS" aria-labelledby="skills-heading">
       <div class="container">
         <header class="section-header reveal-editorial">
           <div>
-            <span class="eyebrow">05 — Capabilities</span>
+            <span class="eyebrow">Scene 07 — Capabilities</span>
             <h2 class="section-title" id="skills-heading">
               Honest <em>technical</em><br />foundations.
             </h2>
           </div>
           <p class="section-note">
-            No inflated percentages or false claims—transparent labels reflecting my current
-            student-level fluency and practical field exposure.
+            No inflated percentages or false claims—transparent beginner-level indicators reflecting
+            my current diploma coursework and real field exposure.
           </p>
         </header>
 
@@ -2942,7 +3372,7 @@
           <div class="skill-row reveal-editorial">
             <span class="skill-row__num">02</span>
             <h3 class="skill-row__name">MS Excel</h3>
-            <p class="skill-row__context">Structured data tables, basic engineering formulas, and simple quantity sheets.</p>
+            <p class="skill-row__context">Structured data tables, basic engineering formulas, and simple quantity calculation sheets.</p>
             <span class="skill-row__level">Basic</span>
           </div>
 
@@ -2971,244 +3401,77 @@
     </section>
 
     <!-- =======================================================================
-         SCENE 03 — SCROLL-CONTROLLED CASE STUDY FILMSTRIP REEL
-         Desktop: Pinned scrubbed clip-path transitions between 3 editorial plates.
-         Mobile: Crisp stacked plates with scroll-masked artwork reveals.
+         SCENE 08 — CREATIVE INTERESTS & PERSONAL PROJECTS
+         Dark Espresso Spread Separating Independent Web Lab & Curiosities
          ======================================================================= -->
-    <section class="projects-section" id="projects" data-chapter="06 // CASE REEL" aria-labelledby="projects-heading">
-      <div class="reel-shell" id="reel-shell">
-        <div class="reel-stage" id="reel-stage">
-          <div class="reel-topbar">
-            <div>
-              <span class="eyebrow">06 — Scroll-Controlled Case Studies</span>
-              <h2 class="section-title" id="projects-heading">
-                Selected <em>exposure</em> &amp; lab.
-              </h2>
-            </div>
-
-            <div class="reel-nav-pills" role="tablist" aria-label="Case study reel chapters">
-              <button type="button" class="reel-pill is-active" data-reel-jump="0" role="tab" aria-selected="true">01 • Lift Irrigation</button>
-              <button type="button" class="reel-pill" data-reel-jump="1" role="tab" aria-selected="false">02 • RCC Canal</button>
-              <button type="button" class="reel-pill" data-reel-jump="2" role="tab" aria-selected="false">03 • Web Craft</button>
-            </div>
-          </div>
-
-          <div class="reel-progress-bar" aria-hidden="true">
-            <div class="reel-progress-bar__fill" id="reel-progress-fill"></div>
-          </div>
-
-          <div class="reel-slides" id="reel-slides">
-            <!-- REEL SLIDE 01: L&T Mega Lift Irrigation -->
-            <article class="reel-slide is-front" data-reel-index="0">
-              <div
-                class="project-plate__media"
-                role="button"
-                tabindex="0"
-                data-project="irrigation"
-                data-cursor="OPEN"
-                aria-label="Open full case study for Masaliya-Raniswar Mega Lift Irrigation Project"
-              >
-                <div class="project-plate__art reel-art">
-                  <svg viewBox="0 0 800 550" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Editorial hydraulic profile diagram of Masaliya-Raniswar Mega Lift Irrigation Project">
-                    <rect width="800" height="550" fill="#25201B" />
-                    <g stroke="#E8DDC9" stroke-opacity="0.1" stroke-width="1">
-                      <path d="M0 110 H800 M0 220 H800 M0 330 H800 M0 440 H800" />
-                      <path d="M160 0 V550 M320 0 V550 M480 0 V550 M640 0 V550" />
-                    </g>
-                    <path d="M-20 430 Q 170 360, 320 390 T 620 310 T 820 260" fill="none" stroke="#73745B" stroke-width="2" />
-                    <path d="M-20 465 Q 190 400, 350 425 T 640 350 T 820 305" fill="none" stroke="#73745B" stroke-opacity="0.55" stroke-width="1.2" />
-                    <path d="M90 410 L230 410 L310 310 L490 310 L570 210 L710 210" fill="none" stroke="#D9A87E" stroke-width="3" />
-                    <path d="M90 410 L230 410 L310 310 L490 310 L570 210 L710 210" fill="none" stroke="#783F42" stroke-width="9" stroke-opacity="0.32" />
-                    <g fill="#F2EBDD" stroke="#783F42" stroke-width="2.5">
-                      <circle cx="90" cy="410" r="9" />
-                      <circle cx="230" cy="410" r="8" />
-                      <circle cx="310" cy="310" r="8" />
-                      <circle cx="490" cy="310" r="8" />
-                      <circle cx="570" cy="210" r="9" />
-                      <circle cx="710" cy="210" r="7" />
-                    </g>
-                    <g fill="#E8DDC9" font-family="IBM Plex Mono, monospace" font-size="12" letter-spacing="2">
-                      <text x="52" y="64" opacity="0.65">PLATE 01 // HYDRAULIC PROFILE</text>
-                      <text x="580" y="64" opacity="0.65">SCALE: ~1,000 KM</text>
-                      <text x="64" y="445" font-size="10" opacity="0.8">BARRAGE</text>
-                      <text x="195" y="445" font-size="10" opacity="0.8">INTAKE</text>
-                      <text x="275" y="290" font-size="10" opacity="0.8">IPS-01</text>
-                      <text x="455" y="290" font-size="10" opacity="0.8">IPS-02</text>
-                      <text x="525" y="188" font-size="10" opacity="0.8">DELIVERY CHAMBERS (05)</text>
-                      <text x="52" y="505" opacity="0.55">L&amp;T CONSTRUCTION — INTERNSHIP EXPOSURE</text>
-                    </g>
-                  </svg>
-                </div>
-                <div class="project-plate__frame-meta">
-                  <span>REEL 01 / 03 // DUMKA, JHARKHAND</span>
-                  <span>TAP FOR FULL DOSSIER</span>
-                </div>
-              </div>
-
-              <div class="project-plate__content">
-                <span class="project-plate__role">Internship Exposure • L&amp;T Construction</span>
-                <h3 class="project-plate__title">Masaliya-Raniswar Mega Lift Irrigation Project</h3>
-                <span class="project-plate__date">05 June 2025 — 18 July 2025</span>
-                <p class="project-plate__excerpt">
-                  Industrial training observing a regional multi-stage lift irrigation network
-                  comprising ~1,000 km of pipeline laying, 68 km of transmission line, and water
-                  supply coverage planned for 229 villages.
-                </p>
-                <div class="project-plate__specs">
-                  <span class="spec-tag">1 Barrage</span>
-                  <span class="spec-tag">1 Intake Pump House</span>
-                  <span class="spec-tag">2 IPS</span>
-                  <span class="spec-tag">5 Delivery Chambers</span>
-                </div>
-                <button type="button" class="ed-btn ed-btn--outline" data-project="irrigation" data-cursor="OPEN">
-                  <span>Read Full Case Study</span>
-                  <span aria-hidden="true">&rarr;</span>
-                </button>
-              </div>
-            </article>
-
-            <!-- REEL SLIDE 02: Raneshwar RCC-Lined Main Canal -->
-            <article class="reel-slide" data-reel-index="1">
-              <div
-                class="project-plate__media"
-                role="button"
-                tabindex="0"
-                data-project="canal"
-                data-cursor="OPEN"
-                aria-label="Open full case study for Raneshwar Vistariya Main Canal Project"
-              >
-                <div class="project-plate__art reel-art">
-                  <svg viewBox="0 0 800 550" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Editorial architectural cross-section diagram of RCC-lined canal">
-                    <rect width="800" height="550" fill="#2A2621" />
-                    <g stroke="#F2EBDD" stroke-opacity="0.09" stroke-width="1">
-                      <path d="M0 137 H800 M0 275 H800 M0 412 H800" />
-                      <path d="M200 0 V550 M400 0 V550 M600 0 V550" />
-                    </g>
-                    <path d="M80 210 L220 210 L295 390 L505 390 L580 210 L720 210" fill="none" stroke="#F2EBDD" stroke-width="4" />
-                    <path d="M220 210 L295 390 L505 390 L580 210" fill="rgba(115, 116, 91, 0.22)" />
-                    <path d="M235 210 L306 376 L494 376 L565 210" fill="none" stroke="#D9A87E" stroke-width="1.8" stroke-dasharray="6 5" />
-                    <line x1="252" y1="286" x2="548" y2="286" stroke="#783F42" stroke-width="2.5" />
-                    <line x1="268" y1="304" x2="532" y2="304" stroke="#E8DDC9" stroke-opacity="0.35" stroke-width="1" />
-                    <g stroke="#E8DDC9" stroke-opacity="0.5" stroke-width="1">
-                      <line x1="295" y1="425" x2="505" y2="425" />
-                      <line x1="295" y1="417" x2="295" y2="433" />
-                      <line x1="505" y1="417" x2="505" y2="433" />
-                    </g>
-                    <g fill="#E8DDC9" font-family="IBM Plex Mono, monospace" font-size="12" letter-spacing="2">
-                      <text x="52" y="64" opacity="0.65">PLATE 02 // CANAL CROSS-SECTION</text>
-                      <text x="575" y="64" opacity="0.65">LENGTH: ~8.2 KM</text>
-                      <text x="332" y="452" font-size="10" opacity="0.82">RCC BED &amp; SLOPE LINING</text>
-                      <text x="348" y="274" font-size="10" fill="#D9A87E">DESIGN WATER DATUM</text>
-                      <text x="52" y="505" opacity="0.55">JHARKHAND JAL SANSADHAN VIBHAG — INTERNSHIP EXPOSURE</text>
-                    </g>
-                  </svg>
-                </div>
-                <div class="project-plate__frame-meta">
-                  <span>REEL 02 / 03 // JHARKHAND, INDIA</span>
-                  <span>TAP FOR FULL DOSSIER</span>
-                </div>
-              </div>
-
-              <div class="project-plate__content">
-                <span class="project-plate__role">Internship Exposure • Jharkhand Jal Sansadhan Vibhag</span>
-                <h3 class="project-plate__title">Raneshwar Vistariya Main Canal Project</h3>
-                <span class="project-plate__date">01 May 2026 — 12 July 2026</span>
-                <p class="project-plate__excerpt">
-                  Field internship observing the construction of an approximately 8.2 km RCC-lined
-                  main canal—following surveying, levelling, excavation, reinforcement, shuttering,
-                  RCC concreting, curing, and site machinery operations.
-                </p>
-                <div class="project-plate__specs">
-                  <span class="spec-tag">~8.2 km RCC Canal</span>
-                  <span class="spec-tag">Surveying &amp; Levelling</span>
-                  <span class="spec-tag">Shuttering &amp; Concreting</span>
-                </div>
-                <button type="button" class="ed-btn ed-btn--outline" data-project="canal" data-cursor="OPEN">
-                  <span>Read Full Case Study</span>
-                  <span aria-hidden="true">&rarr;</span>
-                </button>
-              </div>
-            </article>
-
-            <!-- REEL SLIDE 03: Personal Digital Experiments -->
-            <article class="reel-slide" data-reel-index="2">
-              <div
-                class="project-plate__media"
-                role="button"
-                tabindex="0"
-                data-project="digital"
-                data-cursor="OPEN"
-                aria-label="Open full case study for Personal Digital and Editorial Web Experiments"
-              >
-                <div class="project-plate__art reel-art">
-                  <svg viewBox="0 0 800 550" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Editorial Swiss typography grid representing personal web experiments">
-                    <rect width="800" height="550" fill="#211D19" />
-                    <rect x="64" y="96" width="672" height="358" fill="none" stroke="#E8DDC9" stroke-opacity="0.22" stroke-width="1" />
-                    <line x1="300" y1="96" x2="300" y2="454" stroke="#E8DDC9" stroke-opacity="0.18" />
-                    <line x1="64" y1="286" x2="736" y2="286" stroke="#E8DDC9" stroke-opacity="0.18" />
-                    <rect x="336" y="130" width="166" height="122" fill="#783F42" fill-opacity="0.72" />
-                    <circle cx="595" cy="368" r="56" fill="none" stroke="#73745B" stroke-width="2" />
-                    <circle cx="595" cy="368" r="24" fill="#E8DDC9" fill-opacity="0.16" />
-                    <text x="90" y="232" fill="#F2EBDD" font-family="Cormorant Garamond, Georgia, serif" font-size="78" font-style="italic">Aa</text>
-                    <g fill="#E8DDC9" font-family="IBM Plex Mono, monospace" font-size="12" letter-spacing="2">
-                      <text x="64" y="64" opacity="0.65">PLATE 03 // PERSONAL WEB LAB</text>
-                      <text x="530" y="64" opacity="0.65">ANDROID-BUILT CODE</text>
-                      <text x="90" y="340" font-size="11" opacity="0.8">HTML5 / CSS3 / JS / GSAP / 3D</text>
-                      <text x="90" y="366" font-size="10" opacity="0.58">SCROLL-DRIVEN EDITORIAL FILM</text>
-                      <text x="64" y="505" opacity="0.55">INDEPENDENT PERSONAL PROJECT — MD JASIM AKHATAR</text>
-                    </g>
-                  </svg>
-                </div>
-                <div class="project-plate__frame-meta">
-                  <span>REEL 03 / 03 // PERSONAL EXPLORATION</span>
-                  <span>TAP FOR FULL DOSSIER</span>
-                </div>
-              </div>
-
-              <div class="project-plate__content">
-                <span class="project-plate__role">Personal Exploration • Independent</span>
-                <h3 class="project-plate__title">Editorial Web &amp; Scroll-Film Experiments</h3>
-                <span class="project-plate__date">Ongoing • Android Mobile-First Workflow</span>
-                <p class="project-plate__excerpt">
-                  Independent creative explorations in vintage editorial typography, scroll-scrubbed
-                  GSAP storytelling, and lightweight Three.js 3D instruments—crafted directly on a
-                  Samsung Galaxy M35 with QuickEdit and deployed on GitHub Pages.
-                </p>
-                <div class="project-plate__specs">
-                  <span class="spec-tag">HTML5 &amp; CSS3</span>
-                  <span class="spec-tag">GSAP ScrollTrigger</span>
-                  <span class="spec-tag">Three.js WebGL</span>
-                  <span class="spec-tag">GitHub Pages</span>
-                </div>
-                <button type="button" class="ed-btn ed-btn--outline" data-project="digital" data-cursor="OPEN">
-                  <span>Read Full Case Study</span>
-                  <span aria-hidden="true">&rarr;</span>
-                </button>
-              </div>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- =======================================================================
-         07 — PERSONAL INTERESTS (DARK ESPRESSO EDITORIAL INTERLUDE)
-         ======================================================================= -->
-    <section class="section section--espresso" id="interests" data-chapter="07 // INTERESTS" aria-labelledby="interests-heading">
+    <section class="section section--espresso" id="projects" data-chapter="08 // CREATIVE LAB" aria-labelledby="creative-heading">
       <div class="container">
         <header class="section-header reveal-editorial">
           <div>
-            <span class="eyebrow">07 — Curiosities</span>
-            <h2 class="section-title" id="interests-heading">
-              What keeps me <em>curious</em><br />every day.
+            <span class="eyebrow">Scene 08 — Interests &amp; Lab</span>
+            <h2 class="section-title" id="creative-heading">
+              Creative <em>experiments</em><br />&amp; curiosities.
             </h2>
           </div>
           <p class="section-note">
-            The intersection where physical infrastructure meets thoughtful digital creativity is
-            where I do my best learning.
+            Clearly distinct from my civil engineering internships—here is my independent digital
+            sandbox alongside the core curiosities that keep me learning every day.
           </p>
         </header>
 
+        <!-- Personal Digital Project Showcase Card -->
+        <article class="creative-lab-card reveal-editorial">
+          <div
+            class="creative-lab-card__media"
+            role="button"
+            tabindex="0"
+            data-project="digital"
+            data-cursor="OPEN"
+            aria-label="Open full case study for Personal Editorial Web and Scroll-Film Experiments"
+          >
+            <div class="creative-lab-card__art scroll-mask-art">
+              <svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Editorial Swiss typography grid representing personal web experiments">
+                <rect width="800" height="500" fill="#1F1B17" />
+                <rect x="56" y="76" width="688" height="348" fill="none" stroke="#E8DDC9" stroke-opacity="0.24" stroke-width="1" />
+                <line x1="296" y1="76" x2="296" y2="424" stroke="#E8DDC9" stroke-opacity="0.18" />
+                <line x1="56" y1="264" x2="744" y2="264" stroke="#E8DDC9" stroke-opacity="0.18" />
+                <rect x="332" y="108" width="170" height="122" fill="#783F42" fill-opacity="0.76" />
+                <circle cx="604" cy="344" r="54" fill="none" stroke="#73745B" stroke-width="2" />
+                <circle cx="604" cy="344" r="22" fill="#E8DDC9" fill-opacity="0.16" />
+                <text x="84" y="208" fill="#F2EBDD" font-family="Cormorant Garamond, Georgia, serif" font-size="82" font-style="italic">Aa</text>
+                <g fill="#E8DDC9" font-family="IBM Plex Mono, monospace" font-size="12" letter-spacing="2">
+                  <text x="56" y="50" opacity="0.7">PLATE 08 // PERSONAL WEB LAB</text>
+                  <text x="524" y="50" opacity="0.7">ANDROID-BUILT CODE</text>
+                  <text x="84" y="318" font-size="11" opacity="0.82">HTML5 / CSS3 / JS / GSAP / 3D</text>
+                  <text x="84" y="346" font-size="10" opacity="0.6">NULL-OBJECT SCROLL STORYTELLING</text>
+                  <text x="56" y="468" opacity="0.58">INDEPENDENT PERSONAL EXPLORATION — MD JASIM AKHATAR</text>
+                </g>
+              </svg>
+            </div>
+          </div>
+
+          <div class="creative-lab-card__content">
+            <span class="creative-lab-card__badge">Personal Exploration • Independent Project</span>
+            <h3 class="creative-lab-card__title">Editorial Web &amp; Scroll-Film Experiments</h3>
+            <p class="creative-lab-card__text">
+              Independent creative explorations in vintage editorial typography, Alight Motion–style
+              Null-Object scroll choreography, and lightweight Three.js WebGL—built directly on my
+              Samsung Galaxy M35 using QuickEdit and deployed via GitHub Pages.
+            </p>
+            <div class="creative-lab-card__tags">
+              <span class="dark-tag">HTML5 &amp; CSS3</span>
+              <span class="dark-tag">GSAP ScrollTrigger</span>
+              <span class="dark-tag">Three.js WebGL</span>
+              <span class="dark-tag">GitHub Pages</span>
+            </div>
+            <button type="button" class="ed-btn ed-btn--cream" data-project="digital" data-cursor="OPEN">
+              <span>Inspect Lab Dossier</span>
+              <span aria-hidden="true">&rarr;</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Curated Personal Interests -->
         <div class="interests-grid">
           <div class="interest-item reveal-editorial">
             <span class="interest-item__num">I.</span>
@@ -3223,8 +3486,8 @@
             <span class="interest-item__num">II.</span>
             <h3 class="interest-item__title">Technology &amp; Modern Web</h3>
             <p class="interest-item__desc">
-              Exploring how clean code, scroll-controlled choreography, and purposeful 3D turn a
-              simple browser screen into a memorable storytelling medium.
+              Exploring how clean code, scroll-controlled motion design, and purposeful 3D turn a
+              browser screen into an unforgettable storytelling medium.
             </p>
           </div>
 
@@ -3250,58 +3513,127 @@
     </section>
 
     <!-- =======================================================================
-         08 — CONTACT (VINTAGE CLOSING SPREAD)
+         SCENE 09 — SOCIAL LINKS & CINEMATIC CLOSING
+         Exact Functional Links: Email, Instagram (@ja88i.m) & GitHub (jas8im)
          ======================================================================= -->
-    <section class="section" id="contact" data-chapter="08 // CONTACT" aria-labelledby="contact-heading">
+    <section class="section" id="contact" data-chapter="09 // CONTACT" aria-labelledby="contact-heading">
       <div class="container">
         <div class="contact-layout">
           <div class="reveal-editorial">
-            <span class="eyebrow">08 — Correspondence</span>
+            <span class="eyebrow">Scene 09 — Correspondence &amp; Closing</span>
             <h2 class="contact-headline" id="contact-heading">
               Let’s start a<br /><em>conversation.</em>
             </h2>
             <p class="contact-lead">
               Open to civil engineering learning opportunities, industrial training discussions,
-              student collaborations, and creative digital conversations.
+              student collaborations, and creative digital conversations. Reach out directly through
+              any channel below.
             </p>
+
+            <div class="contact-signature">
+              <span>Md Jasim Akhatar</span>
+              <span>Dumka, Jharkhand, India</span>
+              <span>Learning. Creating. Becoming.</span>
+            </div>
           </div>
 
-          <div class="contact-channels reveal-editorial">
-            <div class="channel-row">
-              <div class="channel-row__meta">
-                <span class="channel-row__label">Electronic Mail</span>
-                <span class="channel-row__value" id="contact-email-display">Jasimmr079@gmail.com</span>
+          <div class="social-stack reveal-editorial">
+            <!-- EMAIL CHANNEL -->
+            <div class="social-card">
+              <div class="social-card__main">
+                <span class="social-icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="4" width="20" height="16" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                  </svg>
+                </span>
+                <div class="social-card__info">
+                  <span class="social-card__label">Electronic Mail</span>
+                  <span class="social-card__handle" id="contact-email-display">Jasimmr079@gmail.com</span>
+                  <span class="social-card__url">Direct Email Inquiry</span>
+                </div>
               </div>
-              <div class="channel-row__actions">
-                <a id="contact-email-link" href="mailto:Jasimmr079@gmail.com" class="channel-pill" data-cursor="MAIL">
-                  Write
+              <div class="social-card__actions">
+                <a
+                  id="contact-email-link"
+                  href="mailto:Jasimmr079@gmail.com"
+                  class="channel-pill channel-pill--accent"
+                  data-cursor="MAIL"
+                >
+                  <span>Email</span>
+                  <span class="arrow-shift" aria-hidden="true">&#8599;</span>
                 </a>
-                <button type="button" id="copy-email-btn" class="channel-pill" data-cursor="COPY">
-                  Copy
+                <button
+                  type="button"
+                  id="copy-email-btn"
+                  class="channel-pill"
+                  data-cursor="COPY"
+                  aria-label="Copy email address Jasimmr079@gmail.com"
+                >
+                  <span id="copy-email-label">Copy</span>
                 </button>
               </div>
             </div>
 
-            <div class="channel-row">
-              <div class="channel-row__meta">
-                <span class="channel-row__label">Instagram</span>
-                <span class="channel-row__value" id="contact-ig-display">Profile Link Pending</span>
+            <!-- INSTAGRAM CHANNEL (@ja88i.m) -->
+            <div class="social-card">
+              <div class="social-card__main">
+                <span class="social-icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                  </svg>
+                </span>
+                <div class="social-card__info">
+                  <span class="social-card__label">Instagram</span>
+                  <span class="social-card__handle" id="contact-ig-display">@ja88i.m</span>
+                  <span class="social-card__url">instagram.com/ja88i.m</span>
+                </div>
               </div>
-              <div class="channel-row__actions">
-                <a id="contact-ig-link" href="#contact" class="channel-pill channel-pill--muted" data-social="instagram" data-cursor="LINK">
-                  Configure
+              <div class="social-card__actions">
+                <a
+                  id="contact-ig-link"
+                  href="https://www.instagram.com/ja88i.m/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="channel-pill channel-pill--accent"
+                  data-cursor="OPEN"
+                  aria-label="Visit Md Jasim Akhatar on Instagram (@ja88i.m)"
+                >
+                  <span>Follow</span>
+                  <span class="arrow-shift" aria-hidden="true">&#8599;</span>
                 </a>
               </div>
             </div>
 
-            <div class="channel-row">
-              <div class="channel-row__meta">
-                <span class="channel-row__label">GitHub</span>
-                <span class="channel-row__value" id="contact-gh-display">Profile Link Pending</span>
+            <!-- GITHUB CHANNEL (jas8im) -->
+            <div class="social-card">
+              <div class="social-card__main">
+                <span class="social-icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+                    <path d="M9 18c-4.51 2-5-2-7-2" />
+                  </svg>
+                </span>
+                <div class="social-card__info">
+                  <span class="social-card__label">GitHub</span>
+                  <span class="social-card__handle" id="contact-gh-display">jas8im</span>
+                  <span class="social-card__url">github.com/jas8im</span>
+                </div>
               </div>
-              <div class="channel-row__actions">
-                <a id="contact-gh-link" href="#contact" class="channel-pill channel-pill--muted" data-social="github" data-cursor="LINK">
-                  Configure
+              <div class="social-card__actions">
+                <a
+                  id="contact-gh-link"
+                  href="https://github.com/jas8im"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="channel-pill channel-pill--accent"
+                  data-cursor="CODE"
+                  aria-label="Visit Md Jasim Akhatar on GitHub (jas8im)"
+                >
+                  <span>GitHub</span>
+                  <span class="arrow-shift" aria-hidden="true">&#8599;</span>
                 </a>
               </div>
             </div>
@@ -3317,9 +3649,15 @@
   <footer class="colophon" role="contentinfo">
     <div class="colophon__inner">
       <span>&copy; <span id="footer-year">2026</span> Md Jasim Akhatar — Dumka, Jharkhand</span>
-      <span>Learning. Creating. Becoming.</span>
+
+      <div class="colophon__links">
+        <a href="mailto:Jasimmr079@gmail.com">Email</a>
+        <a href="https://www.instagram.com/ja88i.m/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://github.com/jas8im" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+
       <a href="#hero" class="top-link" data-cursor="TOP">
-        <span>Back to Cover</span>
+        <span>Back to Scene 01</span>
         <span aria-hidden="true">&uarr;</span>
       </a>
     </div>
@@ -3360,15 +3698,14 @@
   <div class="status-toast" id="status-toast" role="status" aria-live="polite"></div>
 
   <!-- =========================================================================
-       CINEMATIC SCROLL ENGINE — SITE_CONFIG, PORTRAIT, THREE.JS 3D & GSAP
+       CINEMATIC ENGINE — SITE_CONFIG, NULL-OBJECT RIGS, THREE.JS & GSAP
        ========================================================================= -->
   <script>
     (function () {
       "use strict";
 
       /* =======================================================================
-         1. CENTRALIZED SITE CONFIGURATION
-         Update Instagram / GitHub URLs or portrait path in this single block.
+         1. CENTRALIZED SITE CONFIGURATION (EXACT VERIFIED CONTACT LINKS)
          ======================================================================= */
       const SITE_CONFIG = {
         portraitCandidates: [
@@ -3379,10 +3716,11 @@
         ],
         contact: {
           email: "Jasimmr079@gmail.com",
-          instagramUrl: null,    // Replace later e.g. "https://instagram.com/yourhandle"
-          instagramHandle: null, // Replace later e.g. "@yourhandle"
-          githubUrl: null,       // Replace later e.g. "https://github.com/yourhandle"
-          githubHandle: null     // Replace later e.g. "github.com/yourhandle"
+          emailUrl: "mailto:Jasimmr079@gmail.com",
+          instagramUrl: "https://www.instagram.com/ja88i.m/",
+          instagramHandle: "@ja88i.m",
+          githubUrl: "https://github.com/jas8im",
+          githubHandle: "jas8im"
         }
       };
 
@@ -3401,7 +3739,7 @@
       const yearEl = $("#footer-year");
       if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 
-      // Shared scroll state for Three.js 3D surveying instrument
+      // Shared progress state linking GSAP ScrollTrigger -> Three.js 3D Instrument
       const scroll3DState = { progress: 0 };
 
       /* =======================================================================
@@ -3415,13 +3753,12 @@
         toastEl.textContent = msg;
         toastEl.classList.add("is-visible");
         clearTimeout(toastTimer);
-        toastTimer = setTimeout(() => toastEl.classList.remove("is-visible"), 2600);
+        toastTimer = setTimeout(() => toastEl.classList.remove("is-visible"), 2500);
       }
 
       /* =======================================================================
-         3. SMART REAL-PORTRAIT LOADER + INSTANT PHONE GALLERY PICKER
-         Loads assets/images/profile.jpg automatically on GitHub Pages / QuickEdit.
-         In sandboxed preview, allows instant photo selection from phone gallery.
+         3. SMART REAL-PORTRAIT LOADER + LIVE PREVIEW GALLERY PICKER
+         Automatically loads assets/images/profile.jpg on GitHub Pages / QuickEdit.
          ======================================================================= */
       function initPortraitImages() {
         const heroImg = $("#hero-portrait-img");
@@ -3468,11 +3805,11 @@
               const dataUrl = e.target && e.target.result;
               if (typeof dataUrl !== "string") return;
               applyPortraitSrc(dataUrl, true);
-              showToast("Portrait loaded in Hero & Contact Sheet");
+              showToast("Portrait loaded in Scene 01 & Contact Sheet");
               try {
                 if (dataUrl.length < 3500000) sessionStorage.setItem(STORAGE_KEY, dataUrl);
               } catch (err) {
-                // Ignore storage quota restrictions
+                // Ignore storage quota limits
               }
             };
             reader.readAsDataURL(file);
@@ -3509,17 +3846,37 @@
       }
 
       /* =======================================================================
-         4. CONTACT CONFIGURATION & SAFE CLIPBOARD COPY
+         4. CONTACT LINKS & COPY EMAIL INTERACTION
          ======================================================================= */
-      function initContactConfig() {
+      function initContactSection() {
         const emailDisplay = $("#contact-email-display");
         const emailLink = $("#contact-email-link");
         const copyBtn = $("#copy-email-btn");
+        const copyLabel = $("#copy-email-label");
+        const igDisplay = $("#contact-ig-display");
+        const igLink = $("#contact-ig-link");
+        const ghDisplay = $("#contact-gh-display");
+        const ghLink = $("#contact-gh-link");
 
         if (emailDisplay) emailDisplay.textContent = SITE_CONFIG.contact.email;
-        if (emailLink) emailLink.href = `mailto:${SITE_CONFIG.contact.email}`;
+        if (emailLink) emailLink.href = SITE_CONFIG.contact.emailUrl;
+        if (igDisplay) igDisplay.textContent = SITE_CONFIG.contact.instagramHandle;
+        if (igLink) igLink.href = SITE_CONFIG.contact.instagramUrl;
+        if (ghDisplay) ghDisplay.textContent = SITE_CONFIG.contact.githubHandle;
+        if (ghLink) ghLink.href = SITE_CONFIG.contact.githubUrl;
 
         if (copyBtn) {
+          let resetTimer = null;
+
+          const confirmCopied = () => {
+            if (copyLabel) copyLabel.textContent = "Copied";
+            showToast(`Copied: ${SITE_CONFIG.contact.email}`);
+            clearTimeout(resetTimer);
+            resetTimer = setTimeout(() => {
+              if (copyLabel) copyLabel.textContent = "Copy";
+            }, 2000);
+          };
+
           copyBtn.addEventListener("click", () => {
             try {
               const ta = document.createElement("textarea");
@@ -3532,52 +3889,27 @@
               const ok = document.execCommand("copy");
               document.body.removeChild(ta);
               if (ok) {
-                showToast(`Copied: ${SITE_CONFIG.contact.email}`);
+                confirmCopied();
                 return;
               }
             } catch (err) {
-              // Fall through to modern clipboard API
+              // Fall back to Clipboard API
             }
 
             if (navigator.clipboard && navigator.clipboard.writeText) {
               navigator.clipboard
                 .writeText(SITE_CONFIG.contact.email)
-                .then(() => showToast(`Copied: ${SITE_CONFIG.contact.email}`))
+                .then(confirmCopied)
                 .catch(() => showToast(`Email: ${SITE_CONFIG.contact.email}`));
             } else {
               showToast(`Email: ${SITE_CONFIG.contact.email}`);
             }
           });
         }
-
-        const bindSocial = (key, displayId, linkId, label) => {
-          const url = SITE_CONFIG.contact[`${key}Url`];
-          const handle = SITE_CONFIG.contact[`${key}Handle`];
-          const displayEl = $(displayId);
-          const linkEl = $(linkId);
-          if (!linkEl) return;
-
-          if (url) {
-            if (displayEl) displayEl.textContent = handle || url.replace(/^https?:\/\//, "");
-            linkEl.href = url;
-            linkEl.target = "_blank";
-            linkEl.rel = "noopener noreferrer";
-            linkEl.textContent = "Visit";
-            linkEl.classList.remove("channel-pill--muted");
-          } else {
-            linkEl.addEventListener("click", (e) => {
-              e.preventDefault();
-              showToast(`${label} placeholder — update SITE_CONFIG in index.html`);
-            });
-          }
-        };
-
-        bindSocial("instagram", "#contact-ig-display", "#contact-ig-link", "Instagram");
-        bindSocial("github", "#contact-gh-display", "#contact-gh-link", "GitHub");
       }
 
       /* =======================================================================
-         5. EXPANDABLE FIELD LEARNING NOTES
+         5. EXPANDABLE INTERNSHIP FIELD NOTES
          ======================================================================= */
       function initFieldNoteToggles() {
         $$(".exp-notes-toggle").forEach((btn) => {
@@ -3590,7 +3922,6 @@
             panel.classList.toggle("is-open", !isOpen);
             const sign = btn.querySelector(".toggle-sign");
             if (sign) sign.textContent = isOpen ? "+" : "−";
-            // Recalculate ScrollTrigger positions smoothly after height expansion
             if (window.ScrollTrigger) {
               setTimeout(() => window.ScrollTrigger.refresh(), 460);
             }
@@ -3599,17 +3930,17 @@
       }
 
       /* =======================================================================
-         6. EDITORIAL CASE STUDY MODAL
+         6. EDITORIAL CASE STUDY MODAL CONTROLLER
          ======================================================================= */
       const CASE_STUDIES = {
         irrigation: {
-          kicker: "CASE STUDY 01 // INDUSTRIAL TRAINING EXPOSURE",
+          kicker: "SCENE 05 // INDUSTRIAL TRAINING EXPOSURE",
           title: "Masaliya-Raniswar Mega Lift Irrigation Project",
           sub: "L&T Construction • Dumka, Jharkhand • 05 June 2025 – 18 July 2025",
           disclaimer:
             "Transparency Note: This infrastructure project is executed by L&T Construction. I participated strictly as a Diploma Civil Engineering student intern for industrial training and field observation.",
           overview:
-            "A large-scale regional lift irrigation network engineered to convey water from source structures to agricultural and rural areas across Dumka. During my six-week training, I observed real-world execution workflows across pumping stations and pipeline corridors.",
+            "A large-scale regional lift irrigation network engineered to convey water from source structures to agricultural and rural areas across Dumka. During my six-week summer training, I observed real-world execution workflows across pumping stations and pipeline corridors.",
           scope: [
             "1 Barrage and 1 Intake Pump House at the primary source",
             "2 Intermediate Pumping Stations (IPS) for staged hydraulic lift",
@@ -3626,7 +3957,7 @@
           ]
         },
         canal: {
-          kicker: "CASE STUDY 02 // FIELD INTERNSHIP EXPOSURE",
+          kicker: "SCENE 06 // FIELD INTERNSHIP EXPOSURE",
           title: "Raneshwar Vistariya Main Canal Project",
           sub: "Jharkhand Jal Sansadhan Vibhag • Jharkhand • 01 May 2026 – 12 July 2026",
           disclaimer:
@@ -3647,7 +3978,7 @@
           ]
         },
         digital: {
-          kicker: "CASE STUDY 03 // PERSONAL EXPLORATION",
+          kicker: "SCENE 08 // PERSONAL EXPLORATION",
           title: "Editorial Web & Scroll-Film Experiments",
           sub: "Independent Personal Work • Built on Android (Samsung Galaxy M35)",
           disclaimer:
@@ -3656,14 +3987,14 @@
             "Driven by curiosity for how thoughtful typography, analog photography aesthetics, and scroll-controlled motion work on the modern web, I build and iterate on personal portfolio experiences directly from my Android phone using QuickEdit and GitHub Pages.",
           scope: [
             "Single-file HTML5, CSS3, and modular vanilla JavaScript architecture",
-            "Scroll-scrubbed GSAP ScrollTrigger timelines with pinned editorial cinema scenes",
-            "Lightweight Three.js WebGL surveying instrument synced to scroll & pointer drag",
+            "Alight Motion–inspired Null-Object GSAP ScrollTrigger coordinated timelines",
+            "Lightweight Three.js WebGL surveying instrument synced to scroll & drag",
             "Zero-backend static deployment optimized for mobile touchscreens and GitHub Pages"
           ],
           learning: [
-            "Responsive fluid typography, CSS Grid editorial layouts, and color harmony",
+            "Responsive fluid typography audited from 360px mobile to 1920px desktop",
             "Accessible navigation drawers, reduced-motion respect, and semantic HTML",
-            "Balancing cinematic scroll animation with smooth performance on mobile GPUs"
+            "Balancing cinematic motion with smooth performance on mobile GPUs"
           ]
         }
       };
@@ -3715,9 +4046,7 @@
 
       function initCaseStudyModal() {
         $$("[data-project]").forEach((el) => {
-          el.addEventListener("click", () => {
-            openCaseStudy(el.getAttribute("data-project"), el);
-          });
+          el.addEventListener("click", () => openCaseStudy(el.getAttribute("data-project"), el));
           el.addEventListener("keydown", (e) => {
             if (e.key === "Enter" || e.key === " ") {
               e.preventDefault();
@@ -3762,7 +4091,6 @@
         });
       }
 
-      // Smooth anchor navigation compatible with pinned ScrollTrigger scenes
       $$('a[href^="#"]').forEach((anchor) => {
         anchor.addEventListener("click", (e) => {
           const id = anchor.getAttribute("href");
@@ -3800,7 +4128,7 @@
         if (masthead) masthead.classList.toggle("is-scrolled", y > 24);
 
         let currentId = "hero";
-        let currentChapter = "01 // COVER";
+        let currentChapter = "01 // PORTRAIT";
         for (let i = 0; i < sections.length; i++) {
           const rect = sections[i].getBoundingClientRect();
           if (rect.top <= window.innerHeight * 0.45) {
@@ -3875,9 +4203,8 @@
       }
 
       /* =======================================================================
-         9. GENUINE LIGHTWEIGHT THREE.JS 3D VINTAGE BRASS SURVEYING INSTRUMENT
-         Responds directly to scroll progress + interactive mouse/touch drag.
-         Auto-pauses off-screen via IntersectionObserver for mobile battery life.
+         9. LIGHTWEIGHT THREE.JS 3D VINTAGE BRASS SURVEYING INSTRUMENT
+         Scroll-controlled + Interactive Touch/Mouse Drag + Auto-Pause Offscreen
          ======================================================================= */
       function initVintage3DInstrument() {
         const stage = $("#survey-3d-stage");
@@ -3897,10 +4224,9 @@
           return;
         }
 
-        let renderer, scene, camera;
         try {
           const THREE = window.THREE;
-          renderer = new THREE.WebGLRenderer({
+          const renderer = new THREE.WebGLRenderer({
             canvas: canvas,
             antialias: true,
             alpha: true,
@@ -3908,14 +4234,11 @@
           });
           renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, window.innerWidth < 768 ? 1.5 : 2));
 
-          scene = new THREE.Scene();
-          camera = new THREE.PerspectiveCamera(38, 4 / 3, 0.1, 100);
+          const scene = new THREE.Scene();
+          const camera = new THREE.PerspectiveCamera(38, 4 / 3, 0.1, 100);
           camera.position.set(0, 0.35, 6.2);
 
-          // Warm Editorial Studio Three-Point Lighting
-          const ambientLight = new THREE.AmbientLight(0xf6eedf, 0.88);
-          scene.add(ambientLight);
-
+          scene.add(new THREE.AmbientLight(0xf6eedf, 0.88));
           const keyLight = new THREE.DirectionalLight(0xfff1d6, 1.25);
           keyLight.position.set(4.5, 5.2, 4.8);
           scene.add(keyLight);
@@ -3924,39 +4247,17 @@
           rimLight.position.set(-4.2, -2.5, 3.2);
           scene.add(rimLight);
 
-          // Sculptural Vintage Brass & Architectural Theodolite / Astrolabe Group
           const instrument = new THREE.Group();
           scene.add(instrument);
 
-          const brassMat = new THREE.MeshStandardMaterial({
-            color: 0xb18e5a,
-            metalness: 0.62,
-            roughness: 0.34
-          });
+          const brassMat = new THREE.MeshStandardMaterial({ color: 0xb18e5a, metalness: 0.62, roughness: 0.34 });
+          const oliveMat = new THREE.MeshStandardMaterial({ color: 0x73745b, metalness: 0.35, roughness: 0.52 });
+          const burgundyMat = new THREE.MeshStandardMaterial({ color: 0x783f42, metalness: 0.28, roughness: 0.44 });
+          const espressoMat = new THREE.MeshStandardMaterial({ color: 0x29241f, metalness: 0.45, roughness: 0.38 });
 
-          const oliveMat = new THREE.MeshStandardMaterial({
-            color: 0x73745b,
-            metalness: 0.35,
-            roughness: 0.52
-          });
-
-          const burgundyMat = new THREE.MeshStandardMaterial({
-            color: 0x783f42,
-            metalness: 0.28,
-            roughness: 0.44
-          });
-
-          const espressoMat = new THREE.MeshStandardMaterial({
-            color: 0x29241f,
-            metalness: 0.45,
-            roughness: 0.38
-          });
-
-          // Outer Meridian Brass Ring
           const outerRing = new THREE.Mesh(new THREE.TorusGeometry(1.72, 0.045, 16, 72), brassMat);
           instrument.add(outerRing);
 
-          // Calibrated Degree Tick Marks around Outer Meridian
           const tickGeo = new THREE.BoxGeometry(0.024, 0.12, 0.024);
           for (let i = 0; i < 24; i++) {
             const angle = (i / 24) * Math.PI * 2;
@@ -3966,17 +4267,14 @@
             outerRing.add(tick);
           }
 
-          // Middle Gimbal Olive Ring (Scroll-responsive tilt)
           const midRing = new THREE.Mesh(new THREE.TorusGeometry(1.26, 0.036, 14, 60), oliveMat);
           midRing.rotation.y = Math.PI / 4;
           instrument.add(midRing);
 
-          // Inner Burgundy Horizon Ring
           const innerRing = new THREE.Mesh(new THREE.TorusGeometry(0.84, 0.028, 14, 52), burgundyMat);
           innerRing.rotation.x = Math.PI / 2.2;
           instrument.add(innerRing);
 
-          // Surveying Crosshair Rods
           const rodMat = new THREE.MeshStandardMaterial({ color: 0x34312d, metalness: 0.5, roughness: 0.4 });
           const vRod = new THREE.Mesh(new THREE.CylinderGeometry(0.012, 0.012, 3.3, 8), rodMat);
           const hRod = new THREE.Mesh(new THREE.CylinderGeometry(0.012, 0.012, 2.4, 8), rodMat);
@@ -3984,12 +4282,10 @@
           midRing.add(vRod);
           midRing.add(hRod);
 
-          // Central Architectural Surveying Prism / Plumb-Bob Core
           const prismCore = new THREE.Mesh(new THREE.OctahedronGeometry(0.42, 0), espressoMat);
           prismCore.scale.set(0.85, 1.32, 0.85);
           instrument.add(prismCore);
 
-          // Subtle Wireframe Datum Cage around Prism
           const wireCage = new THREE.LineSegments(
             new THREE.EdgesGeometry(new THREE.IcosahedronGeometry(0.68, 0)),
             new THREE.LineBasicMaterial({ color: 0x783f42, transparent: true, opacity: 0.45 })
@@ -4004,54 +4300,27 @@
             camera.updateProjectionMatrix();
             renderer.setSize(w, h, false);
           }
-
           resize3D();
 
-          // Interactive Pointer / Touch Drag Orbit
-          let isDragging = false;
-          let prevX = 0, prevY = 0;
-          let dragRotY = 0, dragRotX = 0;
-          let targetDragY = 0, targetDragX = 0;
+          let isDragging = false, prevX = 0, prevY = 0;
+          let dragRotY = 0, dragRotX = 0, targetDragY = 0, targetDragX = 0;
 
-          function onPointerDown(clientX, clientY) {
-            isDragging = true;
-            prevX = clientX;
-            prevY = clientY;
-          }
-
-          function onPointerMove(clientX, clientY) {
+          const onDown = (x, y) => { isDragging = true; prevX = x; prevY = y; };
+          const onMove = (x, y) => {
             if (!isDragging) return;
-            const dx = clientX - prevX;
-            const dy = clientY - prevY;
-            prevX = clientX;
-            prevY = clientY;
-            targetDragY += dx * 0.01;
-            targetDragX = Math.max(-0.9, Math.min(0.9, targetDragX + dy * 0.008));
-          }
+            targetDragY += (x - prevX) * 0.01;
+            targetDragX = Math.max(-0.9, Math.min(0.9, targetDragX + (y - prevY) * 0.008));
+            prevX = x;
+            prevY = y;
+          };
+          const onUp = () => { isDragging = false; };
 
-          function onPointerUp() {
-            isDragging = false;
-          }
-
-          stage.addEventListener("mousedown", (e) => onPointerDown(e.clientX, e.clientY));
-          window.addEventListener("mousemove", (e) => onPointerMove(e.clientX, e.clientY), { passive: true });
-          window.addEventListener("mouseup", onPointerUp);
-
-          stage.addEventListener(
-            "touchstart",
-            (e) => {
-              if (e.touches && e.touches[0]) onPointerDown(e.touches[0].clientX, e.touches[0].clientY);
-            },
-            { passive: true }
-          );
-          stage.addEventListener(
-            "touchmove",
-            (e) => {
-              if (e.touches && e.touches[0]) onPointerMove(e.touches[0].clientX, e.touches[0].clientY);
-            },
-            { passive: true }
-          );
-          stage.addEventListener("touchend", onPointerUp);
+          stage.addEventListener("mousedown", (e) => onDown(e.clientX, e.clientY));
+          window.addEventListener("mousemove", (e) => onMove(e.clientX, e.clientY), { passive: true });
+          window.addEventListener("mouseup", onUp);
+          stage.addEventListener("touchstart", (e) => e.touches[0] && onDown(e.touches[0].clientX, e.touches[0].clientY), { passive: true });
+          stage.addEventListener("touchmove", (e) => e.touches[0] && onMove(e.touches[0].clientX, e.touches[0].clientY), { passive: true });
+          stage.addEventListener("touchend", onUp);
 
           let isVisible = true;
           let rafId = null;
@@ -4062,16 +4331,14 @@
               return;
             }
 
-            const p = scroll3DState.progress; // 0 -> 1 driven by ScrollTrigger scrub
+            const p = scroll3DState.progress;
             const idle = prefersReducedMotion ? 0 : time * 0.00035;
 
             dragRotY += (targetDragY - dragRotY) * 0.09;
             dragRotX += (targetDragX - dragRotX) * 0.09;
 
-            // Coordinate 3D instrument orientation smoothly with scroll progress + drag
             instrument.rotation.y = p * Math.PI * 1.45 + idle + dragRotY;
             instrument.rotation.x = 0.24 + Math.sin(p * Math.PI) * 0.42 + dragRotX;
-
             midRing.rotation.x = p * Math.PI * 1.1;
             innerRing.rotation.z = -p * Math.PI * 1.6 - idle * 0.8;
             prismCore.rotation.y = -p * Math.PI * 2.1;
@@ -4085,10 +4352,7 @@
             }
 
             renderer.render(scene, camera);
-
-            if (!prefersReducedMotion) {
-              rafId = requestAnimationFrame(render3D);
-            }
+            if (!prefersReducedMotion) rafId = requestAnimationFrame(render3D);
           }
 
           if ("IntersectionObserver" in window) {
@@ -4103,17 +4367,13 @@
           }
 
           let resizeTimer = null;
-          window.addEventListener(
-            "resize",
-            () => {
-              clearTimeout(resizeTimer);
-              resizeTimer = setTimeout(() => {
-                resize3D();
-                renderer.render(scene, camera);
-              }, 140);
-            },
-            { passive: true }
-          );
+          window.addEventListener("resize", () => {
+            clearTimeout(resizeTimer);
+            resizeTimer = setTimeout(() => {
+              resize3D();
+              renderer.render(scene, camera);
+            }, 140);
+          }, { passive: true });
 
           rafId = requestAnimationFrame(render3D);
         } catch (err) {
@@ -4123,14 +4383,12 @@
       }
 
       /* =======================================================================
-         10. SCROLL-DRIVEN CINEMATIC STORYTELLING ENGINE (GSAP + SCROLLTRIGGER)
-         Controls Hero Film Sequence, Kinetic Word Illumination, Print Band,
-         Education Axis, Masked Image Reveals & Pinned Case Study Reel.
+         10. ALIGHT MOTION-INSPIRED NULL-OBJECT MOTION ENGINE (GSAP + SCROLLTRIGGER)
+         Parent Null Objects drive coordinated children (zoom, rotation, parallax,
+         masked reveals & subtle velocity-reactive blur on capable desktop GPUs).
          ======================================================================= */
-      function initScrollStorytelling() {
+      function initNullObjectMotionEngine() {
         if (prefersReducedMotion || typeof window.gsap === "undefined" || typeof window.ScrollTrigger === "undefined") {
-          // Ensure all interactive pills work cleanly in non-pinned mode too
-          initReelPillFallback();
           return;
         }
 
@@ -4141,7 +4399,17 @@
           ScrollTrigger.config({ ignoreMobileResize: true });
 
           // -------------------------------------------------------------------
-          // A. SPLIT KINETIC STATEMENT INTO WORDS FOR SCROLL-SCRUBBED ILLUMINATION
+          // A. SUBTLE VELOCITY-REACTIVE DIRECTIONAL BLUR (DESKTOP FINE POINTER ONLY)
+          // Never runs on Samsung Galaxy M35 / mobile to protect frame rate.
+          // -------------------------------------------------------------------
+          const applyVelocityBlur = (el, velocity, maxPx = 2.2) => {
+            if (!isFinePointer || isLowPowerDevice || !el) return;
+            const blurVal = Math.min(Math.abs(velocity) / 1400, maxPx);
+            el.style.filter = blurVal > 0.15 ? `blur(${blurVal.toFixed(2)}px)` : "";
+          };
+
+          // -------------------------------------------------------------------
+          // B. SCENE 03 — WORD-BY-WORD KINETIC STATEMENT ILLUMINATION
           // -------------------------------------------------------------------
           const kineticEl = $("#kinetic-statement");
           if (kineticEl && !kineticEl.dataset.splitDone) {
@@ -4173,7 +4441,7 @@
             if (words.length) {
               gsap.fromTo(
                 words,
-                { opacity: 0.2, y: 8 },
+                { opacity: 0.2, y: 10 },
                 {
                   opacity: 1,
                   y: 0,
@@ -4181,8 +4449,8 @@
                   ease: "none",
                   scrollTrigger: {
                     trigger: kineticEl,
-                    start: "top 82%",
-                    end: "bottom 42%",
+                    start: "top 84%",
+                    end: "bottom 46%",
                     scrub: 0.65
                   }
                 }
@@ -4190,9 +4458,7 @@
             }
           }
 
-          // -------------------------------------------------------------------
-          // B. LINK ABOUT SECTION SCROLL TO THREE.JS 3D INSTRUMENT
-          // -------------------------------------------------------------------
+          // Link About Scene scroll directly to Three.js 3D Instrument
           ScrollTrigger.create({
             trigger: "#about",
             start: "top bottom",
@@ -4204,43 +4470,22 @@
           });
 
           // -------------------------------------------------------------------
-          // C. SCROLL-DRIVEN ARCHIVAL PRINT BAND (HORIZONTAL GLIDE)
-          // -------------------------------------------------------------------
-          const printTrack = $("#print-band-track");
-          if (printTrack) {
-            gsap.fromTo(
-              printTrack,
-              { xPercent: 0 },
-              {
-                xPercent: -24,
-                ease: "none",
-                scrollTrigger: {
-                  trigger: ".print-band",
-                  start: "top bottom",
-                  end: "bottom top",
-                  scrub: 0.8
-                }
-              }
-            );
-          }
-
-          // -------------------------------------------------------------------
-          // D. MASKED PORTRAIT CONTACT SHEET REVEAL & PARALLAX (ABOUT SECTION)
+          // C. MASKED EDITORIAL ARTWORK & CONTACT SHEET REVEALS
           // -------------------------------------------------------------------
           const contactFrame = $("#about-contact-frame");
           const contactImg = $("#about-portrait-img");
           if (contactFrame) {
             gsap.fromTo(
               contactFrame,
-              { clipPath: "inset(18% 0% 18% 0%)" },
+              { clipPath: "inset(16% 0% 16% 0%)" },
               {
                 clipPath: "inset(0% 0% 0% 0%)",
                 ease: "none",
                 scrollTrigger: {
                   trigger: contactFrame,
                   start: "top 88%",
-                  end: "top 38%",
-                  scrub: 0.7
+                  end: "top 40%",
+                  scrub: 0.65
                 }
               }
             );
@@ -4248,7 +4493,7 @@
           if (contactImg) {
             gsap.fromTo(
               contactImg,
-              { yPercent: -8, scale: 1.08 },
+              { yPercent: -8, scale: 1.09 },
               {
                 yPercent: 6,
                 scale: 1,
@@ -4263,9 +4508,61 @@
             );
           }
 
-          // -------------------------------------------------------------------
-          // E. EDUCATION VERTICAL BENCHMARK AXIS DRAWING
-          // -------------------------------------------------------------------
+          // Scenes 05, 06, 08 Masked SVG Plates + Scroll-Drawn Engineering Paths
+          $$(".scroll-mask-art").forEach((art) => {
+            gsap.fromTo(
+              art,
+              { clipPath: "inset(12% 0% 12% 0%)" },
+              {
+                clipPath: "inset(0% 0% 0% 0%)",
+                ease: "none",
+                scrollTrigger: {
+                  trigger: art,
+                  start: "top 88%",
+                  end: "top 38%",
+                  scrub: 0.65
+                }
+              }
+            );
+          });
+
+          const ltPipe = $("#lt-pipeline-path");
+          if (ltPipe) {
+            gsap.fromTo(
+              ltPipe,
+              { strokeDashoffset: 760 },
+              {
+                strokeDashoffset: 0,
+                ease: "none",
+                scrollTrigger: {
+                  trigger: "#lt-story",
+                  start: "top 75%",
+                  end: "center 42%",
+                  scrub: 0.7
+                }
+              }
+            );
+          }
+
+          const canalLine = $("#canal-profile-path");
+          if (canalLine) {
+            gsap.fromTo(
+              canalLine,
+              { strokeDashoffset: 880 },
+              {
+                strokeDashoffset: 0,
+                ease: "none",
+                scrollTrigger: {
+                  trigger: "#canal-story",
+                  start: "top 75%",
+                  end: "center 42%",
+                  scrub: 0.7
+                }
+              }
+            );
+          }
+
+          // Scene 04 Vertical Benchmark Axis
           const eduAxisFill = $("#edu-axis-fill");
           if (eduAxisFill) {
             gsap.fromTo(
@@ -4276,29 +4573,27 @@
                 ease: "none",
                 scrollTrigger: {
                   trigger: "#edu-wrap",
-                  start: "top 75%",
-                  end: "bottom 55%",
+                  start: "top 76%",
+                  end: "bottom 56%",
                   scrub: 0.6
                 }
               }
             );
           }
 
-          // -------------------------------------------------------------------
-          // F. EDITORIAL SECTION REVEALS (MASKED & WEIGHTED)
-          // -------------------------------------------------------------------
+          // Editorial Weighted Entrances
           $$(".reveal-editorial").forEach((el) => {
             gsap.fromTo(
               el,
-              { y: 30, opacity: 0 },
+              { y: 28, opacity: 0 },
               {
                 y: 0,
                 opacity: 1,
-                duration: 0.9,
+                duration: 0.85,
                 ease: "power3.out",
                 scrollTrigger: {
                   trigger: el,
-                  start: "top 86%",
+                  start: "top 87%",
                   once: true
                 }
               }
@@ -4306,191 +4601,167 @@
           });
 
           // -------------------------------------------------------------------
-          // G. RESPONSIVE PINNED CINEMA SCENES VIA ScrollTrigger.matchMedia()
-          // Desktop: Full Pinned Hero + Pinned Case Study Filmstrip Reel.
-          // Mobile: Touch-tuned short Hero pin + Smooth Stacked Masked Projects.
+          // D. RESPONSIVE NULL-OBJECT CAMERA RIGS VIA ScrollTrigger.matchMedia()
+          // Desktop (>= 1024px): Selected Pinned Scenes (Scene 01 + Scene 02)
+          // Mobile (< 1024px): Smooth Touch-Scrubbed Rigs (Zero Pin Hijacking)
           // -------------------------------------------------------------------
           const mm = gsap.matchMedia();
 
           // DESKTOP CINEMA (>= 1024px)
           mm.add("(min-width: 1024px)", () => {
-            // 1. PINNED SCROLL-DRIVEN HERO FILM
             const heroReelFill = $("#hero-reel-fill");
             const heroReelText = $("#hero-reel-text");
             const heroBeatCaption = $("#hero-beat-caption");
+            const heroBgTop = $("#hero-bg-top");
+            const heroBgBottom = $("#hero-bg-bottom");
+            const heroPortraitPlate = $("#hero-portrait-plate");
+            const heroPortraitImg = $("#hero-portrait-img");
+            const heroPortraitFrame = $("#hero-portrait-frame");
+            const heroCopy = $("#hero-copy");
+            const heroTitle1 = $("#hero-title-1");
+            const heroTitle2 = $("#hero-title-2");
 
-            const heroTl = gsap.timeline({
+            // SCENE 01 NULL OBJECT CONTROLLER (Shared Camera State)
+            const heroNull = { zoom: 1.08, tilt: -1.6, panX: 0, reveal: 0 };
+
+            const syncHeroChildren = () => {
+              if (heroPortraitPlate) {
+                gsap.set(heroPortraitPlate, {
+                  scale: heroNull.zoom,
+                  rotation: heroNull.tilt,
+                  y: (heroNull.reveal - 0.5) * -18
+                });
+              }
+              if (heroPortraitImg) {
+                gsap.set(heroPortraitImg, {
+                  scale: 1.14 - heroNull.reveal * 0.12,
+                  yPercent: -5 + heroNull.reveal * 9
+                });
+              }
+              if (heroPortraitFrame) {
+                const inset = (heroNull.reveal * 3.5).toFixed(2);
+                heroPortraitFrame.style.clipPath = `inset(${inset}% ${inset}% ${inset}% ${inset}%)`;
+              }
+              if (heroBgTop) {
+                gsap.set(heroBgTop, { xPercent: -7 + heroNull.reveal * 14, rotation: heroNull.tilt * 0.35 });
+              }
+              if (heroBgBottom) {
+                gsap.set(heroBgBottom, { xPercent: 7 - heroNull.reveal * 14, rotation: -heroNull.tilt * 0.35 });
+              }
+              if (heroTitle1) {
+                gsap.set(heroTitle1, { x: -24 * (1 - heroNull.reveal) });
+              }
+              if (heroTitle2) {
+                gsap.set(heroTitle2, { x: 26 * (1 - heroNull.reveal) });
+              }
+              if (heroCopy) {
+                gsap.set(heroCopy, { y: 22 * (1 - heroNull.reveal) });
+              }
+            };
+
+            syncHeroChildren();
+
+            gsap.timeline({
               scrollTrigger: {
                 trigger: "#hero",
                 start: "top top",
-                end: "+=155%",
+                end: "+=115%",
                 pin: "#hero-stage",
-                scrub: 0.85,
+                scrub: 0.75,
                 anticipatePin: 1,
                 onUpdate: (self) => {
-                  const pct = Math.round(self.progress * 100);
+                  const p = self.progress;
+                  const pct = Math.round(p * 100);
                   const frameNum = pct < 34 ? "01" : pct < 68 ? "02" : "03";
-                  if (heroReelFill) heroReelFill.style.transform = `scaleX(${Math.max(0.08, self.progress)})`;
+                  if (heroReelFill) heroReelFill.style.transform = `scaleX(${Math.max(0.08, p)})`;
                   if (heroReelText) heroReelText.textContent = `FRAME ${frameNum} // ${String(pct).padStart(2, "0")}%`;
                   if (heroBeatCaption) {
                     heroBeatCaption.textContent =
                       pct < 34
-                        ? "01 // OPENING PORTRAIT"
+                        ? "01 // CAMERA LOCKED ON PORTRAIT"
                         : pct < 70
-                        ? "02 // OPTICAL CROP & FRAMING"
-                        : "03 // READY TO ENTER ARCHIVE";
+                        ? "02 // OPTICAL CROP & PARALLAX"
+                        : "03 // ENTERING MANIFESTO";
                   }
+                  applyVelocityBlur(heroBgTop, self.getVelocity(), 2.2);
+                  applyVelocityBlur(heroBgBottom, self.getVelocity(), 2.2);
                 }
+              }
+            }).to(heroNull, {
+              zoom: 0.96,
+              tilt: 1.1,
+              reveal: 1,
+              ease: "none",
+              onUpdate: syncHeroChildren
+            });
+
+            // SCENE 02 NULL OBJECT CONTROLLER — "Learning. Creating. Becoming."
+            const manifestoNull = { p: 0, rot: -14, scale: 0.94 };
+            const manifestoOrbit = $("#manifesto-orbit");
+            const manifestoRig = $("#manifesto-rig");
+            const manifestoBar = $("#manifesto-bar-fill");
+            const manifestoLabel = $("#manifesto-phase-label");
+            const act1 = $("#manifesto-act-1");
+            const act2 = $("#manifesto-act-2");
+            const act3 = $("#manifesto-act-3");
+
+            const syncManifestoChildren = () => {
+              const p = manifestoNull.p;
+              if (manifestoOrbit) {
+                gsap.set(manifestoOrbit, { rotation: manifestoNull.rot, scale: 0.88 + p * 0.24 });
+              }
+              if (manifestoRig) {
+                gsap.set(manifestoRig, { scale: manifestoNull.scale });
+              }
+              if (manifestoBar) {
+                manifestoBar.style.transform = `scaleX(${Math.max(0.1, p)})`;
+              }
+              if (manifestoLabel) {
+                manifestoLabel.textContent =
+                  p < 0.34
+                    ? "ACT 01 / 03 — LEARNING"
+                    : p < 0.68
+                    ? "ACT 02 / 03 — CREATING"
+                    : "ACT 03 / 03 — BECOMING";
+              }
+            };
+
+            const manifestoTl = gsap.timeline({
+              scrollTrigger: {
+                trigger: "#manifesto",
+                start: "top top",
+                end: "+=125%",
+                pin: "#manifesto-stage",
+                scrub: 0.8,
+                anticipatePin: 1
               }
             });
 
-            // Start with portrait larger & more central, then gracefully scale, crop & settle right
-            heroTl
-              .fromTo(
-                "#hero-portrait-col",
-                { xPercent: -44, scale: 1.09, yPercent: 2 },
-                { xPercent: 0, scale: 0.96, yPercent: -1, ease: "power2.inOut", duration: 0.62 },
-                0
-              )
-              .fromTo(
-                "#hero-portrait-frame",
-                { clipPath: "inset(0% 0% 0% 0%)" },
-                { clipPath: "inset(4% 4% 4% 4%)", ease: "none", duration: 0.65 },
-                0.1
-              )
-              .fromTo(
-                "#hero-portrait-img",
-                { scale: 1.15, yPercent: -5 },
-                { scale: 1.01, yPercent: 4, ease: "none", duration: 1 },
-                0
-              )
-              .fromTo(
-                "#hero-bg-top",
-                { xPercent: -6 },
-                { xPercent: 8, ease: "none", duration: 1 },
-                0
-              )
-              .fromTo(
-                "#hero-bg-bottom",
-                { xPercent: 8 },
-                { xPercent: -7, ease: "none", duration: 1 },
-                0
-              )
-              .fromTo(
-                "#hero-copy",
-                { opacity: 0.16, y: 42 },
-                { opacity: 1, y: 0, ease: "power2.out", duration: 0.52 },
-                0.18
-              )
-              .fromTo(
-                "#hero-title-1",
-                { x: -32 },
-                { x: 0, ease: "power2.out", duration: 0.55 },
-                0.14
-              )
-              .fromTo(
-                "#hero-title-2",
-                { x: 36 },
-                { x: 0, ease: "power2.out", duration: 0.55 },
-                0.2
-              )
-              .fromTo(
-                ["#hero-tagline", "#hero-intro", "#hero-actions"],
-                { y: 26, opacity: 0 },
-                { y: 0, opacity: 1, stagger: 0.08, ease: "power2.out", duration: 0.42 },
-                0.34
-              );
+            manifestoTl
+              .to(manifestoNull, { p: 1, rot: 28, scale: 1.02, ease: "none", duration: 1, onUpdate: syncManifestoChildren }, 0)
+              .fromTo(act1, { opacity: 0.25, x: -34 }, { opacity: 1, x: 0, duration: 0.32, ease: "power2.out" }, 0.02)
+              .fromTo(act2, { opacity: 0.18, x: 38 }, { opacity: 1, x: 0, duration: 0.34, ease: "power2.out" }, 0.28)
+              .fromTo(act3, { opacity: 0.18, x: -34 }, { opacity: 1, x: 0, duration: 0.34, ease: "power2.out" }, 0.56);
 
-            // 2. PINNED SCROLL-CONTROLLED CASE STUDY FILMSTRIP REEL
-            const reelStage = $("#reel-stage");
-            const slides = $$(".reel-slide");
-            const pills = $$(".reel-pill");
-            const reelFill = $("#reel-progress-fill");
-
-            if (reelStage && slides.length === 3) {
-              reelStage.classList.add("is-pinned-mode");
-
-              // Prepare slides 2 & 3 masked beneath
-              gsap.set(slides[0], { zIndex: 1, opacity: 1 });
-              gsap.set(slides[1], { zIndex: 2, clipPath: "inset(100% 0% 0% 0%)" });
-              gsap.set(slides[2], { zIndex: 3, clipPath: "inset(100% 0% 0% 0%)" });
-
-              const setActiveReel = (idx) => {
-                slides.forEach((s, i) => s.classList.toggle("is-front", i === idx));
-                pills.forEach((p, i) => {
-                  const active = i === idx;
-                  p.classList.toggle("is-active", active);
-                  p.setAttribute("aria-selected", String(active));
-                });
-              };
-
-              const reelTl = gsap.timeline({
-                scrollTrigger: {
-                  trigger: "#reel-shell",
-                  start: "top top",
-                  end: "+=230%",
-                  pin: "#reel-stage",
-                  scrub: 0.85,
-                  anticipatePin: 1,
-                  onUpdate: (self) => {
-                    const p = self.progress;
-                    if (reelFill) reelFill.style.transform = `scaleX(${Math.max(0.06, p)})`;
-                    const activeIdx = p < 0.36 ? 0 : p < 0.72 ? 1 : 2;
-                    setActiveReel(activeIdx);
-                  }
-                }
-              });
-
-              // Transition Slide 0 -> Slide 1 via editorial vertical mask wipe + subtle zoom
-              reelTl
-                .to(slides[0].querySelector(".reel-art svg"), { scale: 1.07, duration: 0.45, ease: "none" }, 0)
-                .to(slides[1], { clipPath: "inset(0% 0% 0% 0%)", duration: 0.42, ease: "power2.inOut" }, 0.25)
-                .fromTo(
-                  slides[1].querySelector(".reel-art svg"),
-                  { scale: 1.12 },
-                  { scale: 1, duration: 0.48, ease: "none" },
-                  0.25
-                )
-                .to(slides[2], { clipPath: "inset(0% 0% 0% 0%)", duration: 0.42, ease: "power2.inOut" }, 0.65)
-                .fromTo(
-                  slides[2].querySelector(".reel-art svg"),
-                  { scale: 1.12 },
-                  { scale: 1, duration: 0.45, ease: "none" },
-                  0.65
-                );
-
-              // Allow clicking reel pills to scrub smoothly to that exact case study!
-              const st = reelTl.scrollTrigger;
-              pills.forEach((pill, idx) => {
-                pill.onclick = () => {
-                  if (!st) return;
-                  const stops = [0.02, 0.52, 0.96];
-                  const targetY = st.start + (st.end - st.start) * stops[idx];
-                  window.scrollTo({ top: targetY, behavior: "smooth" });
-                };
-              });
-
-              return () => {
-                reelStage.classList.remove("is-pinned-mode");
-                gsap.set(slides, { clearProps: "all" });
-              };
-            }
+            return () => {
+              if (heroBgTop) heroBgTop.style.filter = "";
+              if (heroBgBottom) heroBgBottom.style.filter = "";
+            };
           });
 
-          // MOBILE & TABLET TOUCH CINEMA (< 1024px)
+          // MOBILE & TABLET TOUCH CINEMA (< 1024px) — Natural Touch Momentum, Zero Pin Trap
           mm.add("(max-width: 1023px)", () => {
             const heroReelFill = $("#hero-reel-fill");
             const heroReelText = $("#hero-reel-text");
             const heroBeatCaption = $("#hero-beat-caption");
 
-            // Lightweight, buttery touch-scrubbed Hero transformation (No heavy trap pinning)
             gsap
               .timeline({
                 scrollTrigger: {
                   trigger: "#hero",
                   start: "top top",
                   end: "bottom top",
-                  scrub: 0.65,
+                  scrub: 0.6,
                   onUpdate: (self) => {
                     const pct = Math.round(self.progress * 100);
                     const frameNum = pct < 34 ? "01" : pct < 68 ? "02" : "03";
@@ -4503,88 +4774,48 @@
                   }
                 }
               })
-              .to("#hero-portrait-plate", { scale: 0.93, y: -18, ease: "none" }, 0)
-              .fromTo(
-                "#hero-portrait-frame",
-                { clipPath: "inset(0% 0% 0% 0%)" },
-                { clipPath: "inset(4% 3% 4% 3%)", ease: "none" },
-                0
-              )
-              .fromTo(
-                "#hero-portrait-img",
-                { scale: 1.09, yPercent: -4 },
-                { scale: 1, yPercent: 5, ease: "none" },
-                0
-              )
-              .to("#hero-bg-top", { xPercent: 10, ease: "none" }, 0)
-              .to("#hero-bg-bottom", { xPercent: -10, ease: "none" }, 0);
+              .to("#hero-portrait-plate", { scale: 0.94, rotation: 0.8, y: -16, ease: "none" }, 0)
+              .fromTo("#hero-portrait-frame", { clipPath: "inset(0% 0% 0% 0%)" }, { clipPath: "inset(3% 3% 3% 3%)", ease: "none" }, 0)
+              .fromTo("#hero-portrait-img", { scale: 1.09, yPercent: -4 }, { scale: 1, yPercent: 5, ease: "none" }, 0)
+              .to("#hero-bg-top", { xPercent: 9, ease: "none" }, 0)
+              .to("#hero-bg-bottom", { xPercent: -9, ease: "none" }, 0);
 
-            // Scrubbed masked editorial image reveals for mobile Case Studies
-            $$(".reel-slide").forEach((slide, idx) => {
-              const art = slide.querySelector(".reel-art");
-              if (art) {
-                gsap.fromTo(
-                  art,
-                  { clipPath: "inset(14% 0% 14% 0%)" },
-                  {
-                    clipPath: "inset(0% 0% 0% 0%)",
-                    ease: "none",
-                    scrollTrigger: {
-                      trigger: slide,
-                      start: "top 88%",
-                      end: "top 34%",
-                      scrub: 0.6
-                    }
+            // Scene 02 Smooth Scrubbed Acts on Mobile
+            const manifestoBar = $("#manifesto-bar-fill");
+            const manifestoLabel = $("#manifesto-phase-label");
+
+            gsap.timeline({
+              scrollTrigger: {
+                trigger: "#manifesto",
+                start: "top 78%",
+                end: "bottom 35%",
+                scrub: 0.65,
+                onUpdate: (self) => {
+                  const p = self.progress;
+                  if (manifestoBar) manifestoBar.style.transform = `scaleX(${Math.max(0.1, p)})`;
+                  if (manifestoLabel) {
+                    manifestoLabel.textContent =
+                      p < 0.34
+                        ? "ACT 01 / 03 — LEARNING"
+                        : p < 0.68
+                        ? "ACT 02 / 03 — CREATING"
+                        : "ACT 03 / 03 — BECOMING";
                   }
-                );
+                }
               }
-              ScrollTrigger.create({
-                trigger: slide,
-                start: "top 55%",
-                end: "bottom 45%",
-                onEnter: () => syncMobileReelPills(idx),
-                onEnterBack: () => syncMobileReelPills(idx)
-              });
-            });
-
-            initReelPillFallback();
+            })
+              .to("#manifesto-orbit", { rotation: 36, scale: 1.08, ease: "none", duration: 1 }, 0)
+              .fromTo("#manifesto-act-1", { opacity: 0.25, x: -18 }, { opacity: 1, x: 0, duration: 0.34 }, 0)
+              .fromTo("#manifesto-act-2", { opacity: 0.2, x: 18 }, { opacity: 1, x: 0, duration: 0.34 }, 0.28)
+              .fromTo("#manifesto-act-3", { opacity: 0.2, x: -18 }, { opacity: 1, x: 0, duration: 0.34 }, 0.56);
           });
         } catch (err) {
-          console.warn("ScrollTrigger fallback active:", err);
-          initReelPillFallback();
+          console.warn("Motion engine fallback active:", err);
         }
       }
 
-      function syncMobileReelPills(activeIdx) {
-        const pills = $$(".reel-pill");
-        const reelFill = $("#reel-progress-fill");
-        pills.forEach((p, i) => {
-          const active = i === activeIdx;
-          p.classList.toggle("is-active", active);
-          p.setAttribute("aria-selected", String(active));
-        });
-        if (reelFill) reelFill.style.transform = `scaleX(${(activeIdx + 1) / 3})`;
-      }
-
-      function initReelPillFallback() {
-        const pills = $$(".reel-pill");
-        const slides = $$(".reel-slide");
-        pills.forEach((pill, idx) => {
-          pill.onclick = () => {
-            syncMobileReelPills(idx);
-            if (slides[idx]) {
-              const top = slides[idx].getBoundingClientRect().top + window.scrollY - 84;
-              window.scrollTo({
-                top: Math.max(0, top),
-                behavior: prefersReducedMotion ? "auto" : "smooth"
-              });
-            }
-          };
-        });
-      }
-
       /* =======================================================================
-         11. CINEMATIC ANALOG FILM LEADER INTRO CURTAIN (NEVER TRAPS VISITOR)
+         11. CINEMATIC ANALOG FILM LEADER INTRO CURTAIN (FAILSAFE PROTECTED)
          ======================================================================= */
       function initIntroCurtain(onComplete) {
         const curtain = $("#intro-curtain");
@@ -4599,7 +4830,7 @@
 
         document.body.classList.add("is-locked");
 
-        const duration = 820;
+        const duration = 780;
         const start = performance.now();
         let closed = false;
 
@@ -4613,7 +4844,7 @@
             curtain.classList.add("is-done");
             document.body.classList.remove("is-locked");
             if (onComplete) onComplete();
-          }, 140);
+          }, 130);
         }
 
         function step(now) {
@@ -4629,15 +4860,15 @@
         }
 
         requestAnimationFrame(step);
-        setTimeout(finishIntro, 1900);
+        setTimeout(finishIntro, 1800);
       }
 
       /* =======================================================================
-         12. BOOTSTRAP SEQUENCE (SAFE FOR DEFERRED GSAP & THREE.JS)
+         12. BOOTSTRAP SEQUENCE (FONT-AWARE SCROLLTRIGGER REFRESH)
          ======================================================================= */
       window.addEventListener("DOMContentLoaded", () => {
         initPortraitImages();
-        initContactConfig();
+        initContactSection();
         initFieldNoteToggles();
         initCaseStudyModal();
         initEditorialCursor();
@@ -4646,10 +4877,16 @@
 
       window.addEventListener("load", () => {
         initIntroCurtain(() => {
-          initScrollStorytelling();
+          initNullObjectMotionEngine();
           initVintage3DInstrument();
-          if (window.ScrollTrigger) {
-            setTimeout(() => window.ScrollTrigger.refresh(), 180);
+
+          const safeRefresh = () => {
+            if (window.ScrollTrigger) window.ScrollTrigger.refresh();
+          };
+
+          setTimeout(safeRefresh, 160);
+          if (document.fonts && document.fonts.ready) {
+            document.fonts.ready.then(() => setTimeout(safeRefresh, 80));
           }
         });
       });
